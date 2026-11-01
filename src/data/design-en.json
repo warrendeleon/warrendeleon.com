@@ -53,23 +53,23 @@
     ],
     "foundationsHeading": "Foundations",
     "cardBlurbs": {
-      "colour": "One brand green, a neutral scale, and the token that keeps green readable.",
-      "typography": "One typeface, a role-based scale that steps down per screen.",
-      "layout": "Three columns, honest breakpoints, a four-pixel spacing ramp.",
-      "shape-elevation": "The radius scale, the themed shadows, the hairline rule.",
-      "iconography": "Feather-style line icons and solid brand marks.",
-      "motion": "Short, quiet transitions, and the reduced-motion switch."
+      "colour": "One brand green, a neutral scale, and the token that keeps green readable",
+      "typography": "One typeface, a role-based scale that steps down per screen",
+      "layout": "Three columns, honest breakpoints, a four-pixel spacing ramp",
+      "shape-elevation": "The radius scale, the themed shadows, the hairline rule",
+      "iconography": "Feather-style line icons and solid brand marks",
+      "motion": "Short, quiet transitions, and the reduced-motion switch"
     },
     "componentsHeading": "Components",
     "componentBlurbs": {
-      "buttons": "Two tiers, real states, and what to write on them.",
-      "tags-chips": "Badges that state a fact, tags that go somewhere.",
-      "cards": "From the base card to the blog's lead and series cards.",
-      "navigation": "One chrome set reshaping across three viewports.",
-      "sheets-overlays": "The bottom-sheet primitive behind every picker.",
-      "article-patterns": "Callouts, code, tables, contents: the long-form kit.",
-      "timeline": "The work-experience rail, logo dots and all.",
-      "media": "Post heroes, the photo carousel, the device frame, and placeholders."
+      "buttons": "Two tiers, real states, and what to write on them",
+      "tags-chips": "Badges that state a fact, tags that go somewhere",
+      "cards": "From the base card to the blog's lead and series cards",
+      "navigation": "One chrome set reshaping across three viewports",
+      "sheets-overlays": "The bottom-sheet primitive behind every picker",
+      "article-patterns": "Callouts, code, tables, contents: the long-form kit",
+      "timeline": "The work-experience rail, logo dots and all",
+      "media": "Post heroes, the photo carousel, the device frame, and placeholders"
     },
     "contentHeading": "Content",
     "contentBlurbs": {
@@ -251,7 +251,7 @@
       }
     ],
     "familyHeading": "Typeface",
-    "familyBody": "The interface is set in Inter, self-hosted rather than pulled from a font service so the first paint never waits on a third-party request. There is no display or heading font: weight and size carry the hierarchy. Headings run at 800, sub-headings and labels at 700, buttons and emphasis at 600, and body copy at 400.",
+    "familyBody": "The interface is set in Inter, self-hosted rather than pulled from a font service so the first paint never waits on a third-party request. There is no display or heading font: weight and size carry the hierarchy. Headings and emphasis run at 600, buttons and labels at 500, and body copy at 400.",
     "familyStackNote": "The full stack falls back to the system sans-serif if Inter has not loaded, so text is always readable.",
     "scaleHeading": "The scale",
     "scaleBody": "Sizes are **roles, not one-offs**. The same variable drives every page title, every section heading, and so on. The three columns are the desktop value and the two step-downs, applied at the tablet and mobile breakpoints on the Layout page.",
@@ -294,7 +294,7 @@
       "proseH2": "Article section heading, with the green underline."
     },
     "monoHeading": "Monospace",
-    "monoBody": "A monospace stack marks anything machine-set: meta lines and dates, tags and badges, table headers, code, and the small uppercase kickers. It signals “this is data, not prose”. The stack is SF Mono, Fira Code, Cascadia Code, then the system monospace.",
+    "monoBody": "A monospace stack marks anything machine-set: meta lines and dates, tags and badges, table headers, code, and the small kickers. It signals “this is data, not prose”. The stack is SF Mono, Fira Code, Cascadia Code, then the system monospace.",
     "mappingHeading": "In use",
     "mappingBody": "Where each role turns up:",
     "mapping": [
@@ -467,48 +467,28 @@
     },
     "radiusRows": [
       {
-        "radius": "5px",
-        "where": "Inline code chips"
-      },
-      {
         "radius": "6px",
-        "where": "Code copy button, WCAG criterion chips"
-      },
-      {
-        "radius": "7px",
-        "where": "Blog tag chips (.post-tag)"
+        "where": "Inline code chips, code copy button, WCAG criterion chips, blog tag chips (.post-tag)"
       },
       {
         "radius": "8px",
-        "where": "Buttons, badges (.badge)"
-      },
-      {
-        "radius": "9px",
-        "where": "Feed post thumbnails (mobile list)"
-      },
-      {
-        "radius": "10px",
-        "where": "Code blocks, blockquotes"
+        "where": "Buttons, badges (.badge), code blocks, blockquotes, feed post thumbnails (mobile list), search field, language picker"
       },
       {
         "radius": "12px",
-        "where": "Cards, feed posts"
-      },
-      {
-        "radius": "14px",
-        "where": "Compact surfaces, bespoke table cards"
+        "where": "Cards, feed posts, compact surfaces, bespoke table cards, dock tabs"
       },
       {
         "radius": "16px",
-        "where": "Lead post card, mobile role card"
+        "where": "Lead post card, mobile role card, article hero image"
       },
       {
         "radius": "20px",
-        "where": "Bottom sheets (top corners)"
+        "where": "Bottom sheets (top corners), floating docks"
       },
       {
-        "radius": "pill",
-        "where": "Hero CTAs, language pills, dock"
+        "radius": "50%",
+        "where": "Icon buttons, logo discs, carousel dots"
       }
     ],
     "radiusNote": "The tag chip and the badge sit a pixel apart, at 7 and 8 pixels. It is a small inconsistency worth either keeping on purpose or closing; for now the docs report both as they ship.",
@@ -523,7 +503,6 @@
     },
     "shadowsUsage": {
       "--shadow": "Legacy card lift, still on cards and feed posts.",
-      "--shadow-hover": "Legacy hover lift.",
       "--shadow-card": "Resting card elevation.",
       "--shadow-lift": "Raised surfaces and hover states.",
       "--shadow-dock": "The floating tab dock.",
@@ -653,8 +632,8 @@
         "value": "0.3s, up 8px"
       },
       {
-        "move": "Hover lift",
-        "value": "up 2px + shadow"
+        "move": "Hover",
+        "value": "border to green, 0.2s"
       },
       {
         "move": "Sheet spring",
@@ -755,7 +734,7 @@
     "badgeHeading": "Badge",
     "badgeBody": "Static metadata that is not a link: a technology on a work-experience card, a language on a post. Neutral fill, 8-pixel radius, no hover.",
     "tagHeading": "Post tag",
-    "tagBody": "A taxonomy link, one pixel tighter at the corners than a badge. It greens its border and text on hover because it takes you somewhere; a badge does not.",
+    "tagBody": "A taxonomy link, two pixels tighter at the corners than a badge. It greens its border and text on hover because it takes you somewhere; a badge does not.",
     "rulesHeading": "When to use",
     "dos": [
       "Use a badge for a fact that is not clickable.",
@@ -773,7 +752,7 @@
   },
   "cards": {
     "seoTitle": "Cards | Design system | Warren de Leon",
-    "seoDescription": "The card family on warrendeleon.com: the base card and the blog feed post, with the whole-surface link and hover-lift rules.",
+    "seoDescription": "The card family on warrendeleon.com: the base card and the blog feed post, with the whole-surface link and hover rules.",
     "title": "Cards",
     "intro": "A card groups a small unit of content behind a hairline border and a soft shadow. The blog feed post is the card doing its most-used job.",
     "toc": [
@@ -835,10 +814,10 @@
       }
     ],
     "baseHeading": "Base card",
-    "baseBody": "A rounded 12-pixel surface on the card background, framed by a hairline and lifted by a soft shadow. On hover it lifts a little more. It is the shell almost every other card is built on.",
+    "baseBody": "A rounded 12-pixel surface on the card background, framed by a hairline and lifted by a soft shadow. On hover its border turns green. It is the shell almost every other card is built on.",
     "feedHeading": "Feed post",
     "feedBody": "The blog listing card: the real FeedPostCard component, here with a placeholder where the hero image goes. On desktop it is a thumbnail beside a title, meta line and two-line summary; on phones it collapses to a compact row. Without artwork a feed post marks itself `data-no-thumb` and drops to one column, so the body never sits beside an empty image track.",
-    "wholeLinkNote": "The entire card is a single link, not a title link with a separate “read more”. Hover lifts the card and greens the title together.",
+    "wholeLinkNote": "The entire card is a single link, not a title link with a separate “read more”. Hover greens the border and the title together.",
     "rosterHeading": "Publication index",
     "rosterBody": "The feed post's dense sibling: one hairline row per post (mono date, title, series, reading time) grouped under a mono year marker. A feed card sells one post; the index proves a body of work, so artwork stays out of the flow. On a pointer at desktop widths, hovering a row floats the post's art in as a small rotated preview; touch and reduced-motion readers just get the rows. One implementation, the `roster` classes; it runs on the about page and is never paginated.",
     "seriesHeroHeading": "Series hero card",
@@ -849,7 +828,7 @@
     "dos": [
       "Make the whole card one link when it points at one place.",
       "Give only the newest post the larger lead card.",
-      "Let the hover lift and the green title move together."
+      "Let the green border and the green title change together."
     ],
     "donts": [
       "Put several competing links inside one card surface.",
@@ -873,7 +852,7 @@
     "statbandHeading": "Stat band",
     "statbandBody": "A mono line of counted facts between two hairlines: posts, series, minutes of reading. Green figures, muted labels. Every number is derived from the content at build time, never typed in, so the band cannot drift from what the site actually holds.",
     "pnHeading": "Prev / next tiles",
-    "pnBody": "Two tinted tiles at the foot of a detail page: a green uppercase direction label and the destination’s title, the next tile right-aligned. Articles and company pages share the `pn-nav` classes; on phones the tiles stack.",
+    "pnBody": "Two tinted tiles at the foot of a detail page: a green direction label and the destination’s title, the next tile right-aligned. Articles and company pages share the `pn-nav` classes; on phones the tiles stack.",
     "homeBlogNote": "The home page also composes two bespoke cards from these parts: a current-series card with its progress bar beside the latest post. On phones both give way to the standard feed rows."
   },
   "navigation": {
@@ -1201,7 +1180,7 @@
     "compareHeading": "Compare columns",
     "compareBody": "Two bordered columns, green-topped for the favoured side and neutral for the other: what translates against what stays verbatim, what a library does against what it costs. The `compare` classes, available to articles.",
     "minitableHeading": "Simple table",
-    "minitableBody": "The docs’ own light table: a mono uppercase header strip on the badge tint, hairline row dividers, wrapped in a rounded scrollable card. For token-and-value data that fits three or four columns; anything wider belongs to the bespoke table patterns above. The `table-mini` classes.",
+    "minitableBody": "The docs’ own light table: a mono header strip on the badge tint, hairline row dividers, wrapped in a rounded scrollable card. For token-and-value data that fits three or four columns; anything wider belongs to the bespoke table patterns above. The `table-mini` classes.",
     "listsHeading": "Dividers & dot lists",
     "listsBody": "A horizontal rule in an article renders as a short centred green bar, the section divider. And the green-dot list (the bullet used by role descriptions and the booking page) is available to articles as `dot-list`.",
     "codeFilenameNote": "A code block can also carry a file-path header: a mono strip above the code naming the file it belongs to. On phones a third control joins Copy and Expand: Wrap, which soft-wraps long lines instead of scrolling them.",
@@ -1242,7 +1221,7 @@
       }
     ],
     "carouselHeading": "Carousel",
-    "carouselBody": "The home hero's photo carousel, rendered live: arrows and a counter on the frame, a dot row beneath it from 700 pixels (the active dot stretches to a pill), swipe on touch, and autoplay that respects reduced motion and pauses from the control beside the dots. On a phone the dots give way to an overlay title on the photo.",
+    "carouselBody": "The home hero's photo carousel, rendered live. Below 1024 pixels an overlay title, arrows and a counter sit on the photo, since they are the only controls besides swiping. From 1024 pixels the photo stays clear and a dot row beneath it (the active dot stretches to a pill) carries navigation, with the pause control beside the dots. Autoplay respects reduced motion.",
     "carouselCaption": "The real HeroCarousel component.",
     "deviceHeading": "Device frame",
     "deviceBody": "App screenshots in articles sit inside a flat phone frame drawn in CSS: a brand-green rail, a thin black bezel, side buttons drawn just outside the rail, and a theme-aware shadow. It holds to the blog's flat aesthetic rather than a photoreal render.",
@@ -1264,11 +1243,11 @@
     "heroCaption": "A real post hero: a few of the shared palette on its series’ ground.",
     "heroMore": "The palette and the series grounds are documented with the rest of the colour system on",
     "heroMoreLink": "the Colour page",
-    "heroPageNote": "On an article page the hero sits on a blurred, enlarged copy of itself, a backdrop band that adapts to any aspect ratio; phones drop the blur and show the image plain. Tall screenshots in prose render at half width, capped at 340 pixels, so a phone-shaped image never towers over the text."
+    "heroPageNote": "On an article page the hero sits as a framed card with 16-pixel corners on the header band's own tint, so the artwork is never stretched past its edges; phones show it full width and plain. Tall screenshots in prose render at half width, capped at 340 pixels, so a phone-shaped image never towers over the text."
   },
   "timeline": {
     "seoTitle": "Timeline | Design system | Warren de Leon",
-    "seoDescription": "The work-experience timeline on warrendeleon.com: a vertical rail of logo dots and cards, with a Latest tag and a per-screen dot scale.",
+    "seoDescription": "The work-experience timeline on warrendeleon.com: a vertical rail of logo dots and cards, with a current-role tag and a per-screen dot scale.",
     "title": "Timeline",
     "intro": "The work-experience rail: a vertical line with a company logo riding it at each stop, and a card beside each logo. Below is the real component fed placeholder entries: on the live page it carries the real employment record.",
     "toc": [
@@ -1287,12 +1266,12 @@
     ],
     "specimenHeading": "The rail",
     "anatomyHeading": "Anatomy",
-    "anatomyBody": "A logo circle sits on the rail at each company, ringed in green: 120 pixels on desktop, 92 on tablet, 48 on a phone. A green “Latest” tag caps the top. Each card carries the company in green, a monospace date range, the role, a short summary and a row of tech chips; a chevron marks it as a link. On a phone the card compacts to logo, company, role and date.",
+    "anatomyBody": "A logo circle sits on the rail at each company, ringed in green: 120 pixels on desktop, 92 on tablet, 48 on a phone. A green tag caps the top while the newest role is still current. Each card carries the company in primary text, green on hover, a monospace date range, the role, a short summary and a row of tech chips; a chevron marks it as a link. On a phone the card compacts to logo, company, role and date.",
     "detailNote": "On a company's own page the logo dot anchors the page title directly: the one place a page heading drops its green bar, because the dot already marks it.",
     "rulesHeading": "When to use",
     "dos": [
       "Use the timeline for a sequence of dated entries on one rail.",
-      "Keep the newest at the top, under the Latest tag.",
+      "Keep the newest at the top.",
       "Let each card be one link to the full entry."
     ],
     "donts": [
@@ -1445,7 +1424,7 @@
     ],
     "crossHeading": "Cross-linking",
     "crossBody1": "Posts point at each other freely: a sentence that mentions the token-refresh post links to it, with the link text naming the destination as above. Links may even point at posts that have not shipped yet: the words **render as plain text**, so nothing ever 404s, and they become a link on their own when the target publishes. Forward references are written once and resolve themselves.",
-    "crossBody2": "Each post can hand-pick up to three related posts; posts without picks fall back to shared tags. A further-reading shelf tops that up with quieter posts the reader has probably not met, capped at nine in total, so it stays a recommendation rather than an archive.",
+    "crossBody2": "Each post can hand-pick up to three related posts; posts without picks fall back to shared tags. A further-reading shelf tops that up with quieter posts the reader has probably not met, capped at nine in total, so it stays a recommendation rather than an archive. Series posts skip the shelf: the part strip and previous and next already show the way on.",
     "crossBody3": "Inside a series, previous and next stay inside the series: part five points at parts four and six, never at an unrelated post that happened to publish next to it. Only at the ends of a series do the arrows fall back to the neighbouring post by date.",
     "sentencesHeading": "Sentences",
     "sentencesBody1": "The default sentence puts its subject first, then the verb, then the object, and stops. Most sentences on the site are built that way on purpose: the writing serves four languages, and many readers take it in a language that is not their first. A plain sentence asks nothing extra of them; the clever construction is saved for the one moment in a section where the argument peaks.",

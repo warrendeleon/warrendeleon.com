@@ -73,7 +73,7 @@ const pdfHref =
               <span class="wx-qual-inst">{e.institution}</span>
             </div>
             <span class="wx-qual-dates">
-              {e.endDate && e.endDate !== e.startDate ? `${e.startDate} — ${e.endDate}` : e.startDate}
+              {e.endDate && e.endDate !== e.startDate ? `${e.startDate} – ${e.endDate}` : e.startDate}
             </span>
             {e.certificateUrl && (
               <a class="wx-qual-cert" href={e.certificateUrl} target="_blank" rel="noopener">
@@ -106,12 +106,12 @@ const pdfHref =
     align-items: center;
     gap: 8px;
     height: 44px;
-    padding: 0 22px;
-    border-radius: 22px;
+    padding: 0 24px;
+    border-radius: 8px;
     border: 2px solid var(--color-green);
     color: var(--color-green-text);
-    font-size: 13.5px;
-    font-weight: 700;
+    font-size: var(--fs-sm);
+    font-weight: 500;
     white-space: nowrap;
     flex-shrink: 0;
     text-decoration: none;
@@ -120,19 +120,19 @@ const pdfHref =
   .wx-cv-pill:hover { background: rgba(109, 196, 2, 0.1); }
   .wx-cv-label-short { display: none; }
 
-  .wx-intro { margin: 0.75rem 0 0; font-size: 15px; line-height: 1.65; color: var(--text-secondary); max-width: 70ch; }
+  .wx-intro { margin: 0.75rem 0 0; font-size: var(--fs-md); line-height: 1.65; color: var(--text-secondary); max-width: 70ch; }
 
   /* The CTA band uses the shared .cta-band classes (global.css). */
 
   @media (max-width: 1279px) {
-    .wx-cv-pill { height: 42px; padding: 0 20px; font-size: 13px; }
-    .wx-intro { font-size: 14px; }
+    .wx-cv-pill { height: 42px; padding: 0 20px; font-size: var(--fs-sm); }
+    .wx-intro { font-size: var(--fs-ui); }
   }
 
   @media (max-width: 699px) {
-    .wx-cv-pill { height: 38px; padding: 0 14px; gap: 6px; border-width: 1.5px; font-size: 12.5px; }
+    .wx-cv-pill { height: 38px; padding: 0 16px; gap: 8px; border-width: 1.5px; font-size: var(--fs-sm); }
     .wx-cv-label-full { display: none; }
     .wx-cv-label-short { display: inline; }
-    .wx-intro { font-size: 13.5px; line-height: 1.6; }
+    .wx-intro { font-size: var(--fs-sm); line-height: 1.6; }
   }
 </style>

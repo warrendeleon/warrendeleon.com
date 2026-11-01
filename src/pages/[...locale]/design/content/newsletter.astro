@@ -85,15 +85,13 @@ const currentPath = getLocalePath(locale, '/design/content/newsletter/');
 
 <style>
   .ds-sources {
-    font-size: 0.85rem;
+    font-size: var(--fs-ui);
     line-height: 1.7;
     color: var(--color-text-muted, #8a8a93);
   }
   .ds-sources span {
     font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    font-size: 0.72rem;
+    font-size: var(--fs-xs);
     margin-right: 4px;
   }
   /* The email mock: the template's own literal values (600px card scaled to
@@ -103,39 +101,37 @@ const currentPath = getLocalePath(locale, '/design/content/newsletter/');
     width: 100%;
     max-width: 480px;
     background: #f5f5f7;
-    border-radius: 10px;
+    border-radius: 8px;
     padding: 20px;
   }
   .ds-mail-subject {
     margin: 0 0 12px;
-    font-size: 0.85rem;
+    font-size: var(--fs-ui);
     color: #0e0c19;
     font-weight: 600;
   }
   .ds-mail-subject span {
-    font-size: 0.68rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+    font-size: var(--fs-xs);
+    font-weight: 500;
     color: #666666;
-    margin-right: 6px;
+    margin-right: 8px;
   }
   .ds-mail-card {
     background: #ffffff;
     border: 1px solid #e0e0e0;
-    border-radius: 14px;
+    border-radius: 12px;
     overflow: hidden;
   }
   .ds-mail-accent { height: 4px; background: #6dc402; }
   .ds-mail-brand {
-    padding: 14px 20px 12px;
+    padding: 16px 20px 12px;
     border-bottom: 1px solid #e0e0e0;
     font-weight: 400;
     letter-spacing: -0.01em;
     color: #0e0c19;
-    font-size: 1rem;
+    font-size: var(--fs-base);
   }
-  .ds-mail-brand strong { font-weight: 800; }
+  .ds-mail-brand strong { font-weight: 600; }
   .ds-mail-brand-b { color: #6dc402; }
   /* Band mock: the post's real hero under the generator's own overlay values
      (newsletter-card.html: left-edge fade + left-to-right darkening), at the
@@ -143,7 +139,7 @@ const currentPath = getLocalePath(locale, '/design/content/newsletter/');
   .ds-mail-band {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 16px;
     aspect-ratio: 3 / 1;
     padding: 0 6.7%;
     background-image:
@@ -155,7 +151,7 @@ const currentPath = getLocalePath(locale, '/design/content/newsletter/');
   }
   .ds-mail-band-num {
     font-size: clamp(2.4rem, 13vw, 4.2rem);
-    font-weight: 800;
+    font-weight: 500;
     line-height: 1;
     letter-spacing: -0.028em;
     color: #6dc402;
@@ -164,7 +160,7 @@ const currentPath = getLocalePath(locale, '/design/content/newsletter/');
   .ds-mail-band-rule {
     width: 3px;
     height: 52%;
-    border-radius: 2px;
+    border-radius: 6px;
     background: #6dc402;
     opacity: 0.9;
     flex-shrink: 0;
@@ -173,52 +169,48 @@ const currentPath = getLocalePath(locale, '/design/content/newsletter/');
   .ds-mail-band-series {
     font-size: clamp(0.5rem, 1.9vw, 0.62rem);
     font-weight: 400;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
     color: #8fd640;
   }
   .ds-mail-band-title {
     font-size: clamp(0.7rem, 3vw, 1rem);
-    font-weight: 800;
+    font-weight: 600;
     line-height: 1.14;
     letter-spacing: -0.01em;
     color: #ffffff;
   }
-  .ds-mail-content { padding: 18px 20px; }
+  .ds-mail-content { padding: 20px 20px; }
   .ds-mail-eyebrow {
-    margin: 0 0 6px;
-    font-size: 0.72rem;
+    margin: 0 0 8px;
+    font-size: var(--fs-xs);
     font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
     color: #5aa302;
   }
   .ds-mail-title {
     margin: 0 0 8px;
-    font-size: 1.15rem;
-    font-weight: 800;
+    font-size: 18px;
+    font-weight: 600;
     line-height: 1.2;
     color: #0e0c19;
   }
   .ds-mail-desc {
-    margin: 0 0 14px;
-    font-size: 0.88rem;
+    margin: 0 0 16px;
+    font-size: var(--fs-ui);
     line-height: 1.65;
     color: #444444;
   }
   .ds-mail-btn {
     display: inline-block;
-    margin: 0 0 14px;
+    margin: 0 0 16px;
     background: #4a8601;
     color: #ffffff;
-    font-weight: 700;
-    font-size: 0.88rem;
-    padding: 11px 18px;
-    border-radius: 10px;
+    font-weight: 500;
+    font-size: var(--fs-ui);
+    padding: 12px 20px;
+    border-radius: 8px;
   }
   .ds-mail-nav {
     margin: 0;
-    font-size: 0.78rem;
+    font-size: var(--fs-sm);
     line-height: 1.6;
     color: #666666;
   }

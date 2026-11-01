@@ -143,10 +143,10 @@ const pageGraph = buildPageGraph({
     <link rel="alternate" type="application/rss+xml" title="Warren de Leon" href="/rss.xml" />
 
     {/* Inter is self-hosted (see @font-face in global.css). Preload the two
-        display-critical weights — body (400) and headings (800) — so the
+        display-critical weights — body (400) and headings (600) — so the
         above-the-fold text swaps in fast without a third-party request. */}
     <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-400-normal.woff2" crossorigin />
-    <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-800-normal.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-600-normal.woff2" crossorigin />
 
     <script type="application/ld+json" set:html={JSON.stringify(pageGraph)} />
 

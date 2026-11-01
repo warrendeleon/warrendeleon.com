@@ -175,7 +175,7 @@ const blogJsonLd = {
   /* Prose keeps a readable measure; the index below runs the full container. */
   .about-bio { max-width: 62ch; }
   .about-bio p { color: var(--text-secondary); line-height: 1.7; margin-bottom: 1rem; }
-  .about-ctas { display: flex; gap: 0.9rem; flex-wrap: wrap; margin-top: 1.6rem; }
+  .about-ctas { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
   .about-portrait {
     width: 230px;
     height: 230px;
@@ -198,5 +198,11 @@ const blogJsonLd = {
     .about-hero-text { text-align: left; width: 100%; }
     .about-portrait { width: 140px; height: 140px; }
     .about-ctas .hero-cta { flex: 1; text-align: center; }
+  }
+
+  /* Three buttons do not fit one phone row: the primary takes its own line,
+     the two secondaries share the next. */
+  @media (max-width: 699px) {
+    .about-ctas .hero-cta-solid { flex-basis: 100%; }
   }
 </style>

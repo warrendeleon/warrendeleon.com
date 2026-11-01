@@ -161,7 +161,6 @@ const shareUrlCopy = `${shareUrl}?utm_source=copy&utm_medium=share${campaignPara
 
   {post.data.heroImage && (
     <div class="post-hero-image">
-      <div class="post-hero-image-bg" style={`background-image: url(${post.data.heroImage})`}></div>
       <img src={post.data.heroImage} alt={post.data.heroAlt || post.data.title} />
       <div class="post-hero-image-overlay"></div>
     </div>
@@ -295,7 +294,9 @@ const shareUrlCopy = `${shareUrl}?utm_source=copy&utm_medium=share${campaignPara
 
   <section class="section">
     <div class="container">
-      {furtherReading.length > 0 && (
+      {/* A series post already offers the way on twice: the part strip above the body and
+          Previous/Next below it. The further-reading shelf is for standalone posts only. */}
+      {!post.data.series && furtherReading.length > 0 && (
         <section class="related-posts more-from-blog" aria-label={i18n.blog.moreFromBlog}>
           <Shelf heading={i18n.blog.moreFromBlog} labelPrev={i18n.blog.previous} labelNext={i18n.blog.next}>
             {furtherReading.map(rp => (
@@ -946,18 +947,18 @@ var RQ = {
 
   /* .reading-progress styles live in ReadingProgress.astro (shared with the
      design docs). */
-  .post-hero-image { position: relative; width: 100vw; height: 420px; overflow: hidden; margin-left: calc(-50vw + 50%); }
-  .post-hero-image-bg { position: absolute; inset: -60px; background-size: cover; background-position: center; filter: blur(24px) saturate(1.4) brightness(0.9); z-index: 0; }
-  .post-hero-image img { position: relative; max-width: 1080px; width: 100%; height: 420px; object-fit: cover; display: block; margin: 0 auto; z-index: 1; }
+  /* The illustration sits as a framed card on the header band's own colour, so the page never
+     pretends the artwork is wider than it is. */
+  .post-hero-image { position: relative; width: 100vw; margin-left: calc(-50vw + 50%); padding: 24px 24px 0; background: var(--bg-secondary); }
+  .post-hero-image img { max-width: 1080px; width: 100%; height: 420px; object-fit: cover; display: block; margin: 0 auto; border-radius: 16px; }
   .post-hero-image-overlay { display: none; }
-  .post-hero-image::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 100%; background: linear-gradient(to bottom, transparent 90%, var(--bg-secondary)); pointer-events: none; z-index: 2; }
   .post-hero { padding: 2rem 0 1.5rem; background: var(--bg-secondary); margin-bottom: 0; }
   .post-content-section { padding-top: 1.5rem; }
   /* Post title (design): 26px mobile · 30px tablet · 38px desktop. */
   .post-hero h1 { font-size: 38px; line-height: 1.2; margin-bottom: 1.25rem; letter-spacing: -0.02em; }
-  .post-meta { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; font-size: 0.9rem; color: var(--text-muted); }
+  .post-meta { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; font-size: var(--fs-ui); color: var(--text-muted); }
   .post-meta-separator { color: var(--text-muted); opacity: 0.4; }
-  .post-meta-reading { display: inline-flex; align-items: center; gap: 0.35rem; }
+  .post-meta-reading { display: inline-flex; align-items: center; gap: 0.25rem; }
   .post-meta-reading svg { opacity: 0.6; }
   /* Tag chips: shared .post-tag primitive in global.css. */
   .post-layout { display: grid; grid-template-columns: 1fr 280px; gap: 2rem; align-items: start; }
@@ -970,21 +971,21 @@ var RQ = {
      the .post-layout grid rules for it stay here. */
   /* .author-card styles live in AuthorCard.astro (shared with the design docs). */
   .share-links { display: flex; align-items: center; gap: 0.75rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color); flex-wrap: wrap; }
-  .share-links > span { font-size: 0.9rem; color: var(--text-muted); font-weight: 600; }
-  .share-btn { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.95rem; padding: 0.45rem 0.85rem; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-secondary); cursor: pointer; text-decoration: none; font-weight: 500; transition: border-color 0.2s ease, color 0.2s ease, transform 0.15s ease; font-family: inherit; }
-  .share-btn:hover { border-color: var(--color-green); color: var(--color-green-text); transform: translateY(-1px); }
+  .share-links > span { font-size: var(--fs-ui); color: var(--text-muted); font-weight: 600; }
+  .share-btn { display: inline-flex; align-items: center; gap: 0.5rem; font-size: var(--fs-md); padding: 0.5rem 0.75rem; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-secondary); cursor: pointer; text-decoration: none; font-weight: 500; transition: border-color 0.2s ease, color 0.2s ease, transform 0.15s ease; font-family: inherit; }
+  .share-btn:hover { border-color: var(--color-green); color: var(--color-green-text); }
   .share-btn svg { flex-shrink: 0; }
   .related-posts { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border-color); }
   /* .related-card styles live in RelatedCard.astro (shared with the design docs). */
   /* prev/next tiles: shared .pn-nav classes (global.css). */
   .pn-link { display: flex; flex-direction: column; gap: 0.5rem; padding: 1.25rem 1.5rem; border: 1px solid var(--border-color); border-radius: 12px; background: var(--bg-secondary); text-decoration: none; transition: border-color 0.2s ease, transform 0.2s ease; }
-  .pn-link:hover { border-color: var(--color-green); transform: translateY(-2px); }
-  .pn-label { display: flex; align-items: center; gap: 0.35rem; font-size: 0.9rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--color-green-text); }
-  .pn-title { font-size: 0.95rem; font-weight: 500; color: var(--text-primary); line-height: 1.35; }
+  .pn-link:hover { border-color: var(--color-green); }
+  .pn-label { display: flex; align-items: center; gap: 0.25rem; font-size: var(--fs-ui); font-weight: 600;   color: var(--color-green-text); }
+  .pn-title { font-size: var(--fs-md); font-weight: 500; color: var(--text-primary); line-height: 1.35; }
   .pn-next { text-align: right; }
   .pn-next .pn-label { justify-content: flex-end; }
   .scroll-to-top { position: fixed; bottom: 2rem; right: 2rem; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-secondary); cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow); transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease, opacity 0.2s ease; z-index: 50; }
-  .scroll-to-top:hover { border-color: var(--color-green); color: var(--color-green-text); transform: translateY(-2px); }
+  .scroll-to-top:hover { border-color: var(--color-green); color: var(--color-green-text); }
   .scroll-to-top[hidden] { display: none; }
 
   /* ===== Mobile reading bar =====
@@ -1003,11 +1004,11 @@ var RQ = {
   .code-viewer[hidden] { display: none; }
   .code-viewer.is-open { opacity: 1; }
   .code-viewer-head { display: flex; align-items: center; gap: 8px; min-height: 54px; padding: calc(var(--safe-top) + 4px) 8px 4px 16px; border-bottom: 1px solid var(--border-color); background: var(--bg-secondary); }
-  .code-viewer-title { flex: 1; min-width: 0; font-size: 0.78rem; font-weight: 600; font-family: 'SF Mono', 'Fira Code', ui-monospace, monospace; color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .code-viewer-btn { border: 1px solid var(--border-color); background: transparent; color: var(--text-secondary); font-size: 0.74rem; font-weight: 700; font-family: inherit; cursor: pointer; padding: 6px 12px; border-radius: 14px; min-height: 34px; }
+  .code-viewer-title { flex: 1; min-width: 0; font-size: var(--fs-sm); font-weight: 600; font-family: 'SF Mono', 'Fira Code', ui-monospace, monospace; color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .code-viewer-btn { border: 1px solid var(--border-color); background: transparent; color: var(--text-secondary); font-size: var(--fs-xs); font-weight: 500; font-family: inherit; cursor: pointer; padding: 8px 12px; border-radius: 12px; min-height: 34px; }
   .code-viewer-btn[aria-pressed="true"] { border-color: var(--color-green); color: var(--color-green-text); }
   .code-viewer-close { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: none; border-radius: 22px; background: transparent; color: var(--text-primary); cursor: pointer; }
-  .code-viewer-pre { flex: 1; margin: 0; padding: 16px 16px calc(16px + var(--safe-bottom)); overflow: auto; font-size: 0.74rem; line-height: 1.75; font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace; color: var(--text-primary); background: var(--code-bg); white-space: pre; }
+  .code-viewer-pre { flex: 1; margin: 0; padding: 16px 16px calc(16px + var(--safe-bottom)); overflow: auto; font-size: var(--fs-xs); line-height: 1.75; font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace; color: var(--text-primary); background: var(--code-bg); white-space: pre; }
   .code-viewer-pre[data-wrap] { white-space: pre-wrap; overflow-wrap: break-word; }
 
   /* ===== Layout: sidebar TOC ≥1024, sheet below ===== */
@@ -1046,9 +1047,9 @@ var RQ = {
       max-width: none;
       border: 1px solid var(--border-color);
       border-top: 1px solid var(--border-color);
-      border-radius: 32px;
+      border-radius: 20px;
       box-shadow: var(--shadow-dock);
-      padding: 7px 8px;
+      padding: 8px 8px;
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
     }
@@ -1058,7 +1059,7 @@ var RQ = {
       height: 44px;
       border: none;
       background: transparent;
-      padding: 0 14px 0 6px;
+      padding: 0 16px 0 8px;
     }
 
     .prb-labels { width: 280px; flex: none; }
@@ -1081,10 +1082,8 @@ var RQ = {
   @media (max-width: 699px) {
     /* Design mobile hero: plain 230px image, no blur backdrop; title and
        meta sit below on the page background. */
-    .post-hero-image { height: 230px; }
-    .post-hero-image img { height: 230px; max-width: none; }
-    .post-hero-image-bg { display: none; }
-    .post-hero-image::after { display: none; }
+    .post-hero-image { padding: 0; }
+    .post-hero-image img { height: 230px; max-width: none; border-radius: 0; }
     .post-hero { background: var(--bg-primary); }
     .post-content-section { padding-top: 0.5rem; }
   }

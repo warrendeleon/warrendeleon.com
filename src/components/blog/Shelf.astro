@@ -72,15 +72,15 @@ const { heading, labelPrev, labelNext, class: className } = Astro.props;
   }
 
   .shelf-heading {
-    font-size: 1.6rem;
-    font-weight: 700;
+    font-size: 26px;
+    font-weight: 600;
     letter-spacing: -0.015em;
     line-height: 1.2;
     color: var(--text-primary);
     margin: 0;
   }
 
-  .shelf-nav { display: flex; gap: 0.6rem; flex: none; }
+  .shelf-nav { display: flex; gap: 0.5rem; flex: none; }
   .shelf-nav[hidden] { display: none; }
 
   .shelf-arrow {
@@ -108,5 +108,5 @@ const { heading, labelPrev, labelNext, class: className } = Astro.props;
   }
 
   .shelf::-webkit-scrollbar { display: none; }
-  .shelf-track { display: flex; gap: 1.4rem; width: max-content; }
+  .shelf-track { display: flex; gap: 1.5rem; width: max-content; }
 </style>

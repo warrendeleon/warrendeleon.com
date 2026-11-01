@@ -145,14 +145,14 @@ const relatedSeries = [...new Set(posts.map((p: any) => p.data.series).filter(Bo
 <style is:global>
   .tag-page-header { margin-bottom: 2rem; }
 
-  .tag-page-count { font-size: 1rem; color: var(--text-muted); margin-top: 0.75rem; }
+  .tag-page-count { font-size: var(--fs-base); color: var(--text-muted); margin-top: 0.75rem; }
 
   /* Detail-page title (design): 26px mobile, 30px from tablet up. */
   .tag-page-title { font-size: 30px; }
   @media (max-width: 699px) {
     .tag-page-title { font-size: 26px; }
   }
-  .tag-page-series { margin-top: 0.6rem; display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: baseline; color: var(--text-muted); font-size: 0.95rem; }
+  .tag-page-series { margin-top: 0.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; color: var(--text-muted); font-size: var(--fs-md); }
   /* Post list reuses the shared .feed-post row card (global.css) */
-  .blog-empty { text-align: center; color: var(--text-muted); font-size: 1rem; margin-top: 2rem; }
+  .blog-empty { text-align: center; color: var(--text-muted); font-size: var(--fs-base); margin-top: 2rem; }
 </style>

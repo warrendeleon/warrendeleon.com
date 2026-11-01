@@ -198,14 +198,14 @@ const privacyHref = getLocalePath(locale, '/privacy/');
     padding: 1rem 1.25rem;
     background: var(--bg-card);
     border: 1px solid var(--border-color);
-    border-radius: 14px;
+    border-radius: 12px;
     box-shadow: var(--shadow, 0 8px 30px rgba(0, 0, 0, 0.18));
   }
 
   .cc-msg {
     flex: 1;
     margin: 0;
-    font-size: 0.92rem;
+    font-size: var(--fs-md);
     line-height: 1.55;
     color: var(--text-secondary);
   }
@@ -218,13 +218,13 @@ const privacyHref = getLocalePath(locale, '/privacy/');
 
   .cc-actions {
     display: flex;
-    gap: 0.6rem;
+    gap: 0.5rem;
     flex-shrink: 0;
   }
 
   .cc-btn {
-    padding: 0.55rem 1.1rem;
-    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+    font-size: var(--fs-ui);
     min-height: 40px;
   }
 
@@ -260,14 +260,14 @@ const privacyHref = getLocalePath(locale, '/privacy/');
   }
 
   .cc-modal-card h2 {
-    font-size: 1.35rem;
+    font-size: 24px;
     margin: 0 0 0.5rem;
     color: var(--text-primary);
   }
 
   .cc-modal-intro {
     margin: 0 0 1.25rem;
-    font-size: 0.9rem;
+    font-size: var(--fs-ui);
     line-height: 1.6;
     color: var(--text-muted);
   }
@@ -292,7 +292,7 @@ const privacyHref = getLocalePath(locale, '/privacy/');
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    margin-bottom: 0.4rem;
+    margin-bottom: 0.5rem;
   }
 
   .cc-cat-name {
@@ -302,16 +302,14 @@ const privacyHref = getLocalePath(locale, '/privacy/');
 
   .cc-cat-body {
     margin: 0;
-    font-size: 0.88rem;
+    font-size: var(--fs-ui);
     line-height: 1.55;
     color: var(--text-secondary);
   }
 
   .cc-pill {
-    font-size: 0.72rem;
+    font-size: var(--fs-xs);
     font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
     color: var(--color-green-text);
     white-space: nowrap;
   }
@@ -384,7 +382,7 @@ const privacyHref = getLocalePath(locale, '/privacy/');
   .cc-modal-privacy {
     display: inline-block;
     margin: 0 0 1.25rem;
-    font-size: 0.88rem;
+    font-size: var(--fs-ui);
     color: var(--color-green-text);
     text-decoration: underline;
   }
@@ -401,7 +399,7 @@ const privacyHref = getLocalePath(locale, '/privacy/');
     .cc-bar {
       flex-direction: column;
       align-items: stretch;
-      gap: 0.85rem;
+      gap: 0.75rem;
     }
 
     /* Stack the buttons full-width — three across don't fit at phone widths

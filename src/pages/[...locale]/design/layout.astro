@@ -222,10 +222,10 @@ const bandLabel = (name: string) => {
   .ds-band-cells {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
+    gap: 12px;
     align-items: start;
   }
-  .ds-band-cell { display: flex; flex-direction: column; gap: 0.35rem; }
+  .ds-band-cell { display: flex; flex-direction: column; gap: 0.25rem; }
   .ds-band-cell .ds-gap-label { white-space: normal; }
 
   /* Card padding ring: four hatch strips sized by the card's real 1.5rem
@@ -295,7 +295,7 @@ const bandLabel = (name: string) => {
     position: relative;
     z-index: 1;
     background: var(--bg-card);
-    border-radius: 3px;
+    border-radius: 6px;
   }
   .ds-target-pad { position: absolute; inset: 0; border: none; }
 
@@ -313,7 +313,7 @@ const bandLabel = (name: string) => {
   /* The mark slot uses the component's real letter fallback (what
      .timeline-logo-fallback renders when a company has no logo file). */
   .ds-logo-letter {
-    font-weight: 700;
+    font-weight: 500;
     color: var(--color-green-text);
     line-height: 1;
   }

@@ -22,6 +22,9 @@ const eventTypeRow: EventTypeRow = {
   question: '{"en":"What is the role?","es":"¿Qué puesto es?"}',
   question_required: 1,
   allow_guests: 1,
+  provider: 'google',
+  calendly_event_type: null,
+  audience: 'public',
 };
 
 describe('event type rows', () => {

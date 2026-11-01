@@ -16,7 +16,7 @@ const currentPath = getLocalePath(locale, '/design/shape-elevation/');
 const shadows = getDesignTokens().shadows;
 
 // A visual sample of the radius scale (values are literals from the CSS).
-const radiusChips = [5, 8, 12, 16, 20];
+const radiusChips = [6, 8, 12, 16, 20];
 ---
 
 <DesignLayout
@@ -84,7 +84,7 @@ const radiusChips = [5, 8, 12, 16, 20];
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 0.4rem;
+    gap: 0.5rem;
   }
   .ds-radius-box {
     display: block;
@@ -95,7 +95,7 @@ const radiusChips = [5, 8, 12, 16, 20];
     box-shadow: var(--shadow-card);
   }
   .ds-radius-val {
-    font-size: 0.72rem;
+    font-size: var(--fs-xs);
     font-family: 'SF Mono', 'Fira Code', ui-monospace, monospace;
     color: var(--text-muted);
   }

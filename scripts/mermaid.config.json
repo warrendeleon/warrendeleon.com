@@ -3,7 +3,7 @@
   "htmlLabels": false,
   "flowchart": { "htmlLabels": false },
   "themeVariables": {
-    "fontFamily": "sans-serif",
+    "fontFamily": "Inter, sans-serif",
     "fontSize": "15px",
     "primaryColor": "#ffffff",
     "primaryBorderColor": "#6dc402",

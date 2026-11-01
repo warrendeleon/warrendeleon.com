@@ -52,7 +52,7 @@ const roleIsCurrent = !latestPosition.endDate?.trim();
           </a>
         </div>
         <div class="hero-social">
-          <SocialLinks locale={locale} />
+          <SocialLinks locale={locale} only={['linkedin', 'github']} />
         </div>
       </div>
       <div class="hero-carousel">
@@ -163,10 +163,8 @@ const roleIsCurrent = !latestPosition.endDate?.trim();
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    font-size: var(--fs-ui);
+    font-weight: 500;
     color: var(--color-green-text);
     margin: 0;
   }
@@ -228,15 +226,15 @@ const roleIsCurrent = !latestPosition.endDate?.trim();
   .about-toggle {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 8px;
     margin-top: 0.5rem;
     border: none;
     background: transparent;
     padding: 8px 0;
     color: var(--color-green-text);
     font-family: inherit;
-    font-size: 0.82rem;
-    font-weight: 700;
+    font-size: var(--fs-sm);
+    font-weight: 500;
     cursor: pointer;
   }
   .about-toggle[hidden] { display: none; }
@@ -269,7 +267,7 @@ const roleIsCurrent = !latestPosition.endDate?.trim();
     /* Design says 14px, but its artboard is 390px wide — at 375px the long
        label wraps at that size. 0.82rem is the largest verified single-line
        fit across real phone widths. */
-    .hero-ctas .hero-cta { flex: 1; padding: 0 4px; font-size: 0.82rem; }
+    .hero-ctas .hero-cta { flex: 1; padding: 0 4px; font-size: var(--fs-sm); }
     .hero-social { display: flex; justify-content: center; align-self: stretch; }
 
     /* About: first two paragraphs visible, the rest behind Read more. */
@@ -284,7 +282,7 @@ const roleIsCurrent = !latestPosition.endDate?.trim();
   /* The artboard's one-row social maths assumes 390px of content; tighten
      the gap below that so the seven circles keep to a single row. */
   @media (max-width: 389px) {
-    .hero-social .social-links { gap: 5px; flex-wrap: nowrap; }
+    .hero-social .social-links { gap: 4px; flex-wrap: nowrap; }
     .hero-social .social-links a { width: 40px; height: 40px; min-width: 40px; min-height: 40px; }
   }
 </style>

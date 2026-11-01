@@ -21,6 +21,7 @@ const i18n = t(locale);
   data-open-diagram={i18n.a11y.openDiagram}
   data-diagram={i18n.a11y.diagram}
   data-image={i18n.a11y.image}
+  data-close={i18n.a11y.close}
 ></span>
 
 <script is:inline>
@@ -33,7 +34,13 @@ const i18n = t(locale);
       openDiagram: (cfg && cfg.dataset.openDiagram) || 'Open diagram full screen',
       diagram: (cfg && cfg.dataset.diagram) || 'Diagram',
       image: (cfg && cfg.dataset.image) || 'Image',
+      close: (cfg && cfg.dataset.close) || 'Close',
     };
+    const CLOSE_ICON =
+      '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>';
+    // Mermaid sets labels at 15px. Below this scale they drop under ~13px, so a diagram that
+    // would have to shrink further is shown at this scale and panned instead of squeezed.
+    const MIN_DIAGRAM_SCALE = 0.85;
 
     const EXPAND_ICON =
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>';
@@ -61,7 +68,7 @@ const i18n = t(locale);
       });
     }
 
-    function openOverlay(label, buildInner) {
+    function openOverlay(label, buildInner, afterOpen) {
       // Remember what had focus, to restore it when the lightbox closes.
       const trigger = document.activeElement;
       const overlay = document.createElement('div');
@@ -88,21 +95,69 @@ const i18n = t(locale);
       overlay.addEventListener('click', close);
       document.addEventListener('keydown', onKey);
       document.body.style.overflow = 'hidden';
+      // A diagram can fill a phone screen and leave no backdrop to tap, so there is always a
+      // visible way out besides Escape.
+      const closeBtn = document.createElement('button');
+      closeBtn.type = 'button';
+      closeBtn.className = 'media-lightbox-close';
+      closeBtn.setAttribute('aria-label', LABELS.close);
+      closeBtn.innerHTML = CLOSE_ICON;
+      closeBtn.addEventListener('click', (e) => { e.stopPropagation(); close(); });
+      overlay.appendChild(closeBtn);
       overlay.appendChild(inner);
       document.body.appendChild(overlay);
       overlay.focus();
+      if (afterOpen) afterOpen(inner);
     }
 
     function openDiagram(pre) {
       const svg = pre.querySelector('svg');
       if (!svg) return;
+      let sheet;
+      let clone;
       openOverlay(LABELS.diagram, (inner) => {
-        inner.innerHTML = svg.outerHTML;
-        const clone = inner.querySelector('svg');
+        // The diagram sits on its own card in the page colour: its SVG is transparent, and on
+        // the dimmed backdrop its lines and labels would otherwise compete with the article.
+        sheet = document.createElement('div');
+        sheet.className = 'media-lightbox-sheet';
+        sheet.innerHTML = svg.outerHTML;
+        clone = sheet.querySelector('svg');
         if (clone) {
           clone.removeAttribute('width');
           clone.removeAttribute('height');
         }
+        inner.appendChild(sheet);
+      }, (inner) => {
+        const box = clone && clone.viewBox && clone.viewBox.baseVal;
+        if (!box || !box.width) return;
+        const pad = parseFloat(getComputedStyle(sheet).paddingLeft) * 2;
+        const fit = Math.min((inner.clientWidth - pad) / box.width, (inner.clientHeight - pad) / box.height, 1);
+        const scale = Math.max(fit, MIN_DIAGRAM_SCALE);
+        clone.style.width = `${Math.ceil(box.width * scale)}px`;
+        clone.style.height = `${Math.ceil(box.height * scale)}px`;
+        clone.style.maxWidth = 'none';
+        clone.style.maxHeight = 'none';
+        if (scale <= fit) return;
+        // Too big to fit legibly: keep the readable size and pan, opening at the top-left where
+        // the diagram starts. Clicks on the diagram no longer close it, and a mouse can drag
+        // it; touch scrolls natively.
+        inner.classList.add('is-pannable');
+        sheet.addEventListener('click', (e) => e.stopPropagation());
+        let drag = null;
+        sheet.addEventListener('pointerdown', (e) => {
+          if (e.pointerType !== 'mouse' || e.button !== 0) return;
+          drag = { x: e.clientX, y: e.clientY, left: inner.scrollLeft, top: inner.scrollTop };
+          sheet.setPointerCapture(e.pointerId);
+          sheet.classList.add('is-dragging');
+        });
+        sheet.addEventListener('pointermove', (e) => {
+          if (!drag) return;
+          inner.scrollLeft = drag.left - (e.clientX - drag.x);
+          inner.scrollTop = drag.top - (e.clientY - drag.y);
+        });
+        const end = () => { drag = null; sheet.classList.remove('is-dragging'); };
+        sheet.addEventListener('pointerup', end);
+        sheet.addEventListener('pointercancel', end);
       });
     }
 
@@ -200,34 +255,55 @@ const i18n = t(locale);
   }
   .media-lightbox-inner {
     display: flex;
-    align-items: center;
-    justify-content: center;
     width: 100%;
     height: 100%;
-    /* On phones the full-screen view must actually enlarge the diagram:
-       let it render wider than the viewport and pan. */
+    /* margin:auto on the child centres it when it fits and still lets every edge scroll
+       into view when it does not; align/justify-content: center would cut off the left and
+       top of an oversized diagram. */
     overflow: auto;
     -webkit-overflow-scrolling: touch;
   }
-  .media-lightbox-inner svg,
-  .media-lightbox-inner img {
+  .media-lightbox-inner > img,
+  .media-lightbox-sheet {
+    margin: auto;
+    flex: none;
+  }
+  .media-lightbox-inner > img {
     max-width: 100%;
     max-height: 100%;
     object-fit: contain;
   }
-
-  /* On touch phones the full-screen view must actually enlarge the diagram:
-     render it wider than the viewport and let the overlay pan. */
-  @media (hover: none) and (max-width: 768px) {
-    .media-lightbox-inner {
-      align-items: flex-start;
-      justify-content: flex-start;
-    }
-
-    .media-lightbox-inner svg {
-      min-width: 720px;
-      max-width: none;
-      max-height: none;
-    }
+  .media-lightbox-sheet {
+    padding: 16px;
+    border-radius: 12px;
+    background: var(--bg-primary);
+    cursor: zoom-out;
+  }
+  .media-lightbox-sheet svg {
+    display: block;
+  }
+  .media-lightbox-inner.is-pannable .media-lightbox-sheet {
+    cursor: grab;
+  }
+  .media-lightbox-sheet.is-dragging {
+    cursor: grabbing;
+    user-select: none;
+  }
+  .media-lightbox-close {
+    position: fixed;
+    top: max(12px, var(--safe-top));
+    right: 12px;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(17, 17, 17, 0.75);
+    color: #fff;
+    cursor: pointer;
   }
 </style>

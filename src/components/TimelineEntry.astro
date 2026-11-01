@@ -77,9 +77,9 @@ const chips = tech ? [...(tech.languages ?? []), ...(tech.frameworks ?? [])].sli
     display: flex;
     align-items: flex-start;
     gap: 20px;
-    padding: 22px 26px;
+    padding: 24px 28px;
     border: 1px solid var(--border-color);
-    border-radius: 14px;
+    border-radius: 12px;
     background: var(--bg-card);
     box-shadow: var(--shadow-card);
     color: var(--text-primary);
@@ -120,7 +120,7 @@ const chips = tech ? [...(tech.languages ?? []), ...(tech.frameworks ?? [])].sli
 
   .timeline-logo-fallback {
     font-size: 1.8rem;
-    font-weight: 700;
+    font-weight: 500;
     color: var(--color-green-text);
   }
 
@@ -142,13 +142,16 @@ const chips = tech ? [...(tech.languages ?? []), ...(tech.frameworks ?? [])].sli
 
   .timeline-card-header h2 {
     font-size: 18px;
-    font-weight: 700;
+    font-weight: 600;
     letter-spacing: -0.01em;
-    color: var(--color-green-text);
+    color: var(--text-primary);
+    transition: color 0.2s ease;
   }
 
+  .timeline-card:hover .timeline-card-header h2 { color: var(--color-green-text); }
+
   .timeline-date {
-    font-size: 12px;
+    font-size: var(--fs-xs);
     color: var(--text-muted);
     font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace;
     white-space: nowrap;
@@ -156,64 +159,64 @@ const chips = tech ? [...(tech.languages ?? []), ...(tech.frameworks ?? [])].sli
 
   .timeline-title {
     font-weight: 600;
-    font-size: 14.5px;
+    font-size: var(--fs-ui);
     line-height: 1.4;
   }
 
   .timeline-desc {
     color: var(--text-secondary);
-    font-size: 13.5px;
+    font-size: var(--fs-sm);
     line-height: 1.65;
   }
 
   .timeline-chips {
     display: flex;
-    gap: 6px;
+    gap: 8px;
     flex-wrap: wrap;
-    padding-top: 6px;
+    padding-top: 8px;
   }
 
   .timeline-chip {
-    font-size: 11px;
+    font-size: var(--fs-xs);
     font-weight: 600;
     color: var(--badge-text);
     background: var(--badge-bg);
     border: 1px solid var(--border-color);
-    padding: 3px 9px;
+    padding: 4px 8px;
     border-radius: 6px;
   }
 
   .timeline-chevron {
     flex-shrink: 0;
-    margin-top: 6px;
+    margin-top: 8px;
     color: var(--text-muted);
   }
 
   /* Tablet band (design): 92px dots, tighter card. */
   @media (max-width: 1279px) {
-    .timeline-card { gap: 18px; padding: 18px 22px; }
+    .timeline-card { gap: 20px; padding: 20px 24px; }
     .timeline-logo-col { left: -122px; }
     .timeline-logo { width: 92px; height: 92px; }
-    .timeline-card-header h2 { font-size: 16.5px; }
-    .timeline-date { font-size: 11.5px; }
-    .timeline-title { font-size: 13.5px; }
-    .timeline-desc { font-size: 12.5px; line-height: 1.6; }
-    .timeline-chips { gap: 5px; padding-top: 5px; }
-    .timeline-chip { font-size: 10.5px; padding: 3px 8px; }
+    .timeline-card-header h2 { font-size: var(--fs-base); }
+    .timeline-date { font-size: var(--fs-xs); }
+    .timeline-title { font-size: var(--fs-sm); }
+    .timeline-desc { font-size: var(--fs-sm); line-height: 1.6; }
+    .timeline-chips { gap: 4px; padding-top: 4px; }
+    .timeline-chip { font-size: var(--fs-xs); padding: 4px 8px; }
     .timeline-chevron { margin-top: 4px; }
   }
 
   /* Mobile band (design): 48px dots, compact row — company, headline, range
      stacked (the date drops below the title), no description or chips. */
   @media (max-width: 699px) {
-    .timeline-card { align-items: center; gap: 10px; padding: 14px; box-shadow: none; }
+    .timeline-card { align-items: center; gap: 12px; padding: 16px; box-shadow: none; }
     .timeline-logo-col { left: -66px; top: 6px; }
     .timeline-logo { width: 48px; height: 48px; border-width: 2px; }
     .timeline-content-col { gap: 2px; }
     .timeline-card-header { display: contents; }
-    .timeline-card-header h2 { order: 1; font-size: 14.5px; }
-    .timeline-title { order: 2; font-size: 12.5px; line-height: 1.35; }
-    .timeline-date { order: 3; font-size: 11px; }
+    .timeline-card-header h2 { order: 1; font-size: var(--fs-ui); }
+    .timeline-title { order: 2; font-size: var(--fs-sm); line-height: 1.35; }
+    .timeline-date { order: 3; font-size: var(--fs-xs); }
     .timeline-desc,
     .timeline-chips { display: none; }
     .timeline-chevron { width: 15px; height: 15px; margin-top: 0; }

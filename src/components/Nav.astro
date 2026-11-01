@@ -38,7 +38,7 @@ const navLinks = [
       </div>
     )}
     <a href={getLocalePath(locale, '/')} class="nav-logo" aria-label={`Warren de Leon, ${i18n.nav.home.toLowerCase()}`}>
-      <img src="/images/logo.gif" alt="Warren de Leon" class="nav-logo-img" />
+      <img src="/images/logo-nav.gif" alt="Warren de Leon" class="nav-logo-img" />
     </a>
 
     <div class="nav-spacer" aria-hidden="true"></div>
@@ -105,7 +105,7 @@ const navLinks = [
   .nav-inner {
     display: flex;
     align-items: center;
-    gap: 26px;
+    gap: 28px;
     height: 64px;
     padding: 0 40px;
     max-width: 100%;
@@ -130,7 +130,7 @@ const navLinks = [
   .nav-links {
     display: flex;
     list-style: none;
-    gap: 26px;
+    gap: 28px;
     margin: 0;
     padding: 0;
   }
@@ -138,7 +138,7 @@ const navLinks = [
   .nav-link {
     color: var(--text-secondary);
     font-weight: 500;
-    font-size: 0.9rem;
+    font-size: var(--fs-ui);
     padding: 0.25rem 0;
     transition: color 0.2s ease;
   }
@@ -158,12 +158,12 @@ const navLinks = [
     align-items: center;
     gap: 8px;
     height: 36px;
-    padding: 0 14px;
+    padding: 0 16px;
     border: 1px solid var(--border-color);
-    border-radius: 18px;
+    border-radius: 8px;
     background: var(--bg-secondary);
     color: var(--text-muted);
-    font-size: 13px;
+    font-size: var(--fs-sm);
     font-family: inherit;
     cursor: pointer;
     flex-shrink: 0;
@@ -176,11 +176,11 @@ const navLinks = [
   }
 
   .nav-search-kbd {
-    font-size: 10.5px;
+    font-size: var(--fs-xs);
     font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace;
     border: 1px solid var(--border-color);
-    border-radius: 4px;
-    padding: 1px 5px;
+    border-radius: 6px;
+    padding: 1px 4px;
   }
 
   /* Content-page variant: back chevron + collapsing title (mobile only). */
@@ -219,10 +219,8 @@ const navLinks = [
     }
 
     .nav-back-eyebrow {
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
+      font-size: var(--fs-xs);
+      font-weight: 500;
       color: var(--color-green-text);
       white-space: nowrap;
       overflow: hidden;
@@ -230,7 +228,7 @@ const navLinks = [
     }
 
     .nav-back-heading {
-      font-size: 13px;
+      font-size: var(--fs-sm);
       font-weight: 600;
       color: var(--text-primary);
       white-space: nowrap;
@@ -272,7 +270,7 @@ const navLinks = [
       justify-content: center;
       gap: 0;
       border: none;
-      border-radius: 19px;
+      border-radius: 8px;
       background: transparent;
       color: var(--text-primary);
     }
@@ -361,7 +359,8 @@ const navLinks = [
     const logo = document.querySelector('.nav-logo-img') as HTMLImageElement;
     if (!logo) return;
     const theme = document.documentElement.getAttribute('data-theme') || 'light';
-    logo.src = theme === 'dark' ? '/images/logo-white.gif' : '/images/logo.gif';
+    // The nav copies play once and hold the last frame; logo.gif itself still loops for the email signatures.
+    logo.src = theme === 'dark' ? '/images/logo-nav-white.gif' : '/images/logo-nav.gif';
   }
 
   updateNavLogo();

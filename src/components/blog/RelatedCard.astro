@@ -28,13 +28,12 @@ const hasImageSlot = Astro.slots.has('image');
 <style is:global>
   /* Cards ride the shared Shelf (Shelf.astro): fixed width, no shrink. */
   .related-card { width: 280px; flex: none; border: 1px solid var(--border-color); border-radius: 12px; text-decoration: none; color: var(--text-primary); background: var(--bg-card); transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease; display: flex; flex-direction: column; overflow: hidden; }
-  .related-card:hover { border-color: var(--color-green); transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+  .related-card:hover { border-color: var(--color-green); }
   .related-card-image { width: 100%; height: 140px; overflow: hidden; }
   .related-card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
-  .related-card:hover .related-card-image img { transform: scale(1.03); }
   .related-card-content { padding: 1.25rem; }
-  .related-card time { font-size: 0.9rem; color: var(--text-muted); }
-  .related-card h3 { font-size: 1rem; margin-top: 0.35rem; line-height: 1.35; transition: color 0.2s ease; }
+  .related-card time { font-size: var(--fs-ui); color: var(--text-muted); }
+  .related-card h3 { font-size: var(--fs-base); margin-top: 0.25rem; line-height: 1.35; transition: color 0.2s ease; }
   .related-card:hover h3 { color: var(--color-green-text); }
   @media (max-width: 760px) {
     .related-card { width: 230px; }

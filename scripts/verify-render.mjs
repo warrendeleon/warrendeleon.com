@@ -95,11 +95,16 @@ for (const p of mdFiles(contentDir)) {
   const slug = parts[parts.length - 1].replace(/\.md$/, '');
   const fm = frontmatter(readFileSync(p, 'utf8'));
   if (fm.draft === 'true') continue;
-  // Translations inherit the English master's date; resolve it for the slot check.
+  // Translations inherit the English master's date and its draft flag; the site holds back a
+  // translation whose master is still a draft, so the slot check must too.
   let dateStr = fm.publishDate;
-  if (!dateStr && locale) {
+  if (locale) {
     const master = join(contentDir, `${slug}.md`);
-    if (existsSync(master)) dateStr = frontmatter(readFileSync(master, 'utf8')).publishDate;
+    if (existsSync(master)) {
+      const mfm = frontmatter(readFileSync(master, 'utf8'));
+      if (mfm.draft === 'true') continue;
+      if (!dateStr) dateStr = mfm.publishDate;
+    }
   }
   if (!dateStr) continue;
   if (new Date(`${dateStr}T08:30:00`) > now) continue;
@@ -186,6 +191,29 @@ for (const p of mdFiles(contentDir)) {
       `${emptyBlocks} prerendered mermaid block(s) carry no inline <svg> — the SVG exists on disk ` +
         'but was not inserted into the page',
     );
+  }
+}
+
+// A number and its unit must keep their space. Astro drops the whitespace between two adjacent
+// expressions in some templates, and the home page shipped "17parts" and "26min read" that way.
+for (const locale of locales) {
+  const page = join(root, 'dist', locale, 'index.html');
+  if (!existsSync(page)) continue;
+  const text = readFileSync(page, 'utf8').replace(/<[^>]+>/g, ' ');
+  const glued = text.match(/\b\d+(parts|partes|bahagi|min\b)/g);
+  if (glued) failures.push(`${locale || 'en'}/: number glued to its unit (${[...new Set(glued)].join(', ')})`);
+}
+
+// The timeline's "Present" tag belongs only to a role with no end date.
+{
+  const workxp = JSON.parse(readFileSync(join(root, 'src/data/workxp-en.json'), 'utf8'));
+  const current = workxp[0]?.positions.some((p) => !p.endDate?.trim());
+  const page = join(root, 'dist', 'work-experience', 'index.html');
+  if (existsSync(page)) {
+    const tagged = /class="[^"]*\btimeline-present-tag\b/.test(readFileSync(page, 'utf8'));
+    if (tagged !== current) {
+      failures.push(`work-experience/: "Present" tag ${tagged ? 'shown' : 'missing'} but the newest role ${current ? 'is' : 'is not'} current`);
+    }
   }
 }
 

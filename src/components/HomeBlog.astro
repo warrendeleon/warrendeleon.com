@@ -66,7 +66,7 @@ const mobilePosts = posts.slice(0, 2);
               <div class="home-blog-card-art"><img src={seriesIntro.data.heroImage} alt={seriesIntro.data.heroAlt || currentSeriesName} loading="lazy" /></div>
             )}
             <div class="home-blog-card-body">
-              <span class="home-blog-card-kicker blog-mono">{i18n.blog.currentSeries} &middot; {totalParts} {i18n.blog.parts}</span>
+              <span class="home-blog-card-kicker blog-mono">{i18n.blog.currentSeries} &middot; {`${totalParts} ${i18n.blog.parts}`}</span>
               <span class="home-blog-card-title">{shortenSeriesName(getSeriesName(currentSeriesName, locale))}</span>
               {seriesDesc && <span class="home-blog-card-desc">{seriesDesc}</span>}
               <div class="home-blog-card-foot">
@@ -84,10 +84,10 @@ const mobilePosts = posts.slice(0, 2);
             <div class="home-blog-card-art"><img src={latestPost.data.heroImage} alt={latestPost.data.heroAlt || latestPost.data.title} loading="lazy" /></div>
           )}
           <div class="home-blog-card-body">
-            <span class="home-blog-card-kicker blog-mono muted">{i18n.blog.latestPost} &middot; {formatBlogDate(latestPost.data.publishDate, locale)} &middot; {getReadingTime(latestPost.body ?? '')} {i18n.blog.minRead}</span>
+            <span class="home-blog-card-kicker blog-mono muted">{i18n.blog.latestPost} &middot; {formatBlogDate(latestPost.data.publishDate, locale)} &middot; {`${getReadingTime(latestPost.body ?? '')} ${i18n.blog.minRead}`}</span>
             <span class="home-blog-card-title">{latestPost.data.title}</span>
             {latestPost.data.description && <span class="home-blog-card-desc">{latestPost.data.description}</span>}
-            <span class="home-blog-card-foot home-blog-card-cta">{i18n.home.readPost} <span aria-hidden="true">&rarr;</span></span>
+            <span class="home-blog-card-foot"><span class="home-blog-card-cta">{i18n.home.readPost} <span aria-hidden="true">&rarr;</span></span></span>
           </div>
         </a>
       </div>
@@ -101,7 +101,7 @@ const mobilePosts = posts.slice(0, 2);
             )}
             <div class="feed-post-body">
               <div class="feed-post-meta blog-mono">
-                <span>{formatBlogDate(post.data.publishDate, locale)} &middot; {getReadingTime(post.body ?? '')} {i18n.blog.minRead}</span>
+                <span>{formatBlogDate(post.data.publishDate, locale)} &middot; {`${getReadingTime(post.body ?? '')} ${i18n.blog.minRead}`}</span>
                 {post.data.series && <span class="feed-post-series">{shortenSeriesName(getSeriesName(post.data.series, locale))}</span>}
               </div>
               <h3 class="feed-post-title">{post.data.title}</h3>
@@ -124,7 +124,7 @@ const mobilePosts = posts.slice(0, 2);
     display: flex;
     flex-direction: column;
     border: 1px solid var(--border-color);
-    border-radius: 14px;
+    border-radius: 12px;
     overflow: hidden;
     background: var(--bg-card);
     color: inherit;
@@ -138,25 +138,23 @@ const mobilePosts = posts.slice(0, 2);
   .home-blog-card-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .home-blog-card-body { padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
   .home-blog-card-kicker {
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+    font-size: var(--fs-xs);
+    font-weight: 500;
     color: var(--color-green-text);
   }
   .home-blog-card-kicker.muted { color: var(--text-muted); }
-  .home-blog-card-title { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; color: var(--text-primary); }
-  .home-blog-card-desc { font-size: 13.5px; line-height: 1.55; color: var(--text-secondary); }
-  .home-blog-card-foot { margin-top: auto; display: flex; flex-direction: column; gap: 6px; padding-top: 10px; }
-  .home-blog-card-footrow { display: flex; justify-content: space-between; gap: 1rem; font-size: 11.5px; font-weight: 600; color: var(--text-muted); }
-  .home-blog-card-cta { font-size: 12.5px; font-weight: 700; color: var(--color-green-text); }
-  .home-blog-progress { height: 6px; border-radius: 3px; background: var(--badge-bg); overflow: hidden; }
-  .home-blog-progress-fill { height: 100%; border-radius: 3px; background: var(--color-green); }
+  .home-blog-card-title { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; color: var(--text-primary); }
+  .home-blog-card-desc { font-size: var(--fs-sm); line-height: 1.55; color: var(--text-secondary); }
+  .home-blog-card-foot { margin-top: auto; display: flex; flex-direction: column; gap: 8px; padding-top: 12px; }
+  .home-blog-card-footrow { display: flex; justify-content: space-between; gap: 1rem; font-size: var(--fs-xs); font-weight: 600; color: var(--text-muted); }
+  .home-blog-card-cta { font-size: var(--fs-sm); font-weight: 500; color: var(--color-green-text); }
+  .home-blog-progress { height: 6px; border-radius: 6px; background: var(--badge-bg); overflow: hidden; }
+  .home-blog-progress-fill { height: 100%; border-radius: 6px; background: var(--color-green); }
 
   .home-blog-rows { display: none; }
 
   @media (max-width: 699px) {
     .home-blog-grid { display: none; }
-    .home-blog-rows { display: flex; flex-direction: column; gap: 10px; }
+    .home-blog-rows { display: flex; flex-direction: column; gap: 12px; }
   }
 </style>

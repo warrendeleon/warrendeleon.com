@@ -37,18 +37,16 @@ const { label, code, lang = 'html', align = 'center', plain = false } = Astro.pr
   .ds-specimen {
     margin: 0 0 1.25rem;
     border: 1px solid var(--border-color);
-    border-radius: 14px;
+    border-radius: 12px;
     overflow: hidden;
     background: var(--bg-card);
   }
   .ds-specimen-label {
-    font-size: 0.68rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    font-size: var(--fs-xs);
+    font-weight: 500;
     color: var(--text-muted);
     font-family: 'SF Mono', 'Fira Code', ui-monospace, monospace;
-    padding: 0.6rem 1rem;
+    padding: 0.5rem 1rem;
     border-bottom: 1px solid var(--border-color);
     background: var(--badge-bg);
   }
@@ -68,10 +66,10 @@ const { label, code, lang = 'html', align = 'center', plain = false } = Astro.pr
   }
   .ds-specimen-code :global(pre.astro-code) {
     margin: 0;
-    padding: 0.85rem 1rem;
+    padding: 0.75rem 1rem;
     background: var(--code-bg) !important;
     overflow-x: auto;
-    font-size: 0.8rem;
+    font-size: var(--fs-sm);
     line-height: 1.5;
   }
   .ds-specimen-code :global(pre.astro-code code) {

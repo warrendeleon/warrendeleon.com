@@ -227,21 +227,21 @@ const calloutRows = [
   .ds-contrast-stage {
     display: inline-flex;
     align-items: center;
-    padding: 0.8rem 1.1rem;
+    padding: 0.75rem 1rem;
     border-radius: 8px;
     background: #ffffff;
     border: 1px solid #e0e0e0;
   }
-  .ds-plain-text { font-size: 0.9rem; color: var(--text-secondary); }
-  .ds-theme-pair { display: inline-flex; gap: 0.6rem; }
+  .ds-plain-text { font-size: var(--fs-ui); color: var(--text-secondary); }
+  .ds-theme-pair { display: inline-flex; gap: 0.5rem; }
   .ds-theme-chip {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     width: 52px;
     height: 52px;
-    border-radius: 10px;
-    font-weight: 700;
+    border-radius: 8px;
+    font-weight: 500;
   }
 </style>
 
@@ -257,12 +257,12 @@ const calloutRows = [
   }
   .ds-dodont-list {
     margin: 0;
-    padding-left: 1.1rem;
-    font-size: 0.9rem;
+    padding-left: 1rem;
+    font-size: var(--fs-ui);
     line-height: 1.5;
     color: var(--text-secondary);
   }
-  .ds-dodont-list li { margin-bottom: 0.45rem; }
+  .ds-dodont-list li { margin-bottom: 0.5rem; }
   .ds-dodont-list li:last-child { margin-bottom: 0; }
 
   /* Illustration colour: the shared hero pool and the harmony check (the
@@ -290,7 +290,7 @@ const calloutRows = [
   }
   .ds-palette-name {
     color: var(--text-secondary);
-    font-size: 0.8rem;
+    font-size: var(--fs-sm);
     font-weight: 600;
   }
   .ds-harmony-grid {
@@ -315,8 +315,8 @@ const calloutRows = [
   }
   .ds-harmony-name {
     color: #1a1a1a;
-    font-weight: 700;
-    font-size: 0.95rem;
+    font-weight: 600;
+    font-size: var(--fs-md);
   }
   .ds-harmony-dots {
     display: flex;

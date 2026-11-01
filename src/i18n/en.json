@@ -273,7 +273,7 @@
       "many_results": "[COUNT] results for [SEARCH_TERM]",
       "trigger": "Search"
     },
-    "authorBio": "Software Engineering Manager. Most recently led the Mobile Platform team at Hargreaves Lansdown. Writing about engineering leadership, React Native, and building great teams.",
+    "authorBio": "Software Engineering Manager. Most recently led the Mobile Platform team at Hargreaves Lansdown. Writing about React Native architecture, testing and hiring engineers.",
     "clientProjects": "Client projects",
     "pageTitle": "Blog — Page {n} | Warren de Leon",
     "seriesComplete": "Series complete",

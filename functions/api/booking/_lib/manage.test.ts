@@ -125,7 +125,7 @@ describe('GET a booking', () => {
   it('describes the booking in the asked language without the token', async () => {
     const response = await manageBooking(request('GET'), env(fakeD1(answers())), ID, deps());
     assert.equal(response.status, 200);
-    const body = await response.json();
+    const body = (await response.json()) as any;
     assert.equal(body.booking.type.name, 'Llamada inicial');
     assert.equal(body.booking.meetLink, 'https://meet.google.com/abc');
     assert.deepEqual(body.booking.guests, ['bo@example.org']);
@@ -147,7 +147,7 @@ describe('DELETE cancels', () => {
     const d = deps();
     const response = await manageBooking(request('DELETE'), env(db), ID, d);
     assert.equal(response.status, 200);
-    const body = await response.json();
+    const body = (await response.json()) as any;
     assert.equal(body.booking.status, 'cancelled');
     assert.deepEqual(body.calendar, { eventRemoved: true, alreadyCancelled: false, updatesSentTo: ['jane@example.com', 'bo@example.org'] });
     assert.deepEqual(d.deleted, [['evt1', 'interviews@group.calendar.google.com']]);
@@ -168,7 +168,7 @@ describe('DELETE cancels', () => {
     const d = deps();
     const response = await manageBooking(request('DELETE'), env(fakeD1(answers({ booking: { ...row, status: 'cancelled' } }))), ID, d);
     assert.equal(response.status, 200);
-    assert.equal((await response.json()).calendar.alreadyCancelled, true);
+    assert.equal(((await response.json()) as any).calendar.alreadyCancelled, true);
     assert.equal(d.deleted.length, 0);
   });
 });
@@ -181,7 +181,7 @@ describe('PATCH moves', () => {
     const d = deps();
     const response = await manageBooking(request('PATCH', { startUTC: target, timezone: 'Asia/Tokyo' }), env(db), ID, d);
     assert.equal(response.status, 200, JSON.stringify(await response.clone().json()));
-    const body = await response.json();
+    const body = (await response.json()) as any;
     assert.equal(body.booking.startUTC, target);
     assert.equal(body.booking.endUTC, '2026-09-08T10:30:00.000Z');
     assert.equal(body.booking.timezone, 'Asia/Tokyo');

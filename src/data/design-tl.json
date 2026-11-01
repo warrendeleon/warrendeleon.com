@@ -53,23 +53,23 @@
     ],
     "foundationsHeading": "Mga pundasyon",
     "cardBlurbs": {
-      "colour": "Isang brand green, isang neutral scale, at ang token na nagpapanatiling nababasa ang berde.",
-      "typography": "Isang typeface, isang role-based na scale na bumababa kada screen.",
-      "layout": "Tatlong column, tapat na mga breakpoint, isang four-pixel na spacing ramp.",
-      "shape-elevation": "Ang radius scale, ang mga naka-theme na shadow, ang hairline na rule.",
-      "iconography": "Mga line icon na Feather-style at solid na brand marks.",
-      "motion": "Maiikli, tahimik na mga transition, at ang reduced-motion na switch."
+      "colour": "Isang brand green, isang neutral scale, at ang token na nagpapanatiling nababasa ang berde",
+      "typography": "Isang typeface, isang role-based na scale na bumababa kada screen",
+      "layout": "Tatlong column, tapat na mga breakpoint, isang four-pixel na spacing ramp",
+      "shape-elevation": "Ang radius scale, ang mga naka-theme na shadow, ang hairline na rule",
+      "iconography": "Mga line icon na Feather-style at solid na brand marks",
+      "motion": "Maiikli, tahimik na mga transition, at ang reduced-motion na switch"
     },
     "componentsHeading": "Mga component",
     "componentBlurbs": {
-      "buttons": "Dalawang tier, totoong mga state, at kung ano ang isusulat sa mga ito.",
-      "tags-chips": "Mga badge na nagsasabi ng katotohanan, mga tag na may pupuntahan.",
-      "cards": "Mula sa base card hanggang sa lead at series card ng blog.",
-      "navigation": "Isang chrome set na nagbabago ng hugis sa tatlong viewport.",
-      "sheets-overlays": "Ang bottom-sheet primitive sa likod ng bawat picker.",
-      "article-patterns": "Mga callout, code, table, contents: ang long-form kit.",
-      "timeline": "Ang rail ng work experience, kasama ang mga logo dot.",
-      "media": "Mga post hero, ang photo carousel, ang device frame, at mga placeholder."
+      "buttons": "Dalawang tier, totoong mga state, at kung ano ang isusulat sa mga ito",
+      "tags-chips": "Mga badge na nagsasabi ng katotohanan, mga tag na may pupuntahan",
+      "cards": "Mula sa base card hanggang sa lead at series card ng blog",
+      "navigation": "Isang chrome set na nagbabago ng hugis sa tatlong viewport",
+      "sheets-overlays": "Ang bottom-sheet primitive sa likod ng bawat picker",
+      "article-patterns": "Mga callout, code, table, contents: ang long-form kit",
+      "timeline": "Ang rail ng work experience, kasama ang mga logo dot",
+      "media": "Mga post hero, ang photo carousel, ang device frame, at mga placeholder"
     },
     "contentHeading": "Nilalaman",
     "contentBlurbs": {
@@ -251,7 +251,7 @@
       }
     ],
     "familyHeading": "Typeface",
-    "familyBody": "Ang interface ay nakatakda sa Inter, self-hosted sa halip na kinuha mula sa isang font service kaya hindi kailanman naghihintay ang unang paint sa isang third-party na request. Walang display o heading font: ang weight at laki ang nagdadala ng hierarchy. Ang mga heading ay tumatakbo sa 800, ang mga sub-heading at label sa 700, ang mga button at diin sa 600, at ang body copy sa 400.",
+    "familyBody": "Ang interface ay nakatakda sa Inter, self-hosted sa halip na kinuha mula sa isang font service kaya hindi kailanman naghihintay ang unang paint sa isang third-party na request. Walang display o heading font: ang weight at laki ang nagdadala ng hierarchy. Ang mga heading at diin ay tumatakbo sa 600, ang mga button at label sa 500, at ang body copy sa 400.",
     "familyStackNote": "Ang buong stack ay bumabalik sa system sans-serif kung hindi pa na-load ang Inter, kaya laging nababasa ang text.",
     "scaleHeading": "Ang scale",
     "scaleBody": "Ang mga laki ay **mga role, hindi mga isahang gamit**. Ang parehong variable ang nagpapatakbo sa bawat title ng pahina, bawat section heading, at iba pa. Ang tatlong column ay ang desktop value at ang dalawang step-down, na inilalapat sa tablet at mobile breakpoint sa Layout page.",
@@ -294,7 +294,7 @@
       "proseH2": "Section heading ng artikulo, kasama ang green underline."
     },
     "monoHeading": "Monospace",
-    "monoBody": "Minamarkahan ng monospace stack ang anumang machine-set: mga meta line at petsa, mga tag at badge, table header, code, at ang maliliit na uppercase na kicker. Nagpapahiwatig ito ng “ito ay data, hindi prosa”. Ang stack ay SF Mono, Fira Code, Cascadia Code, pagkatapos ay ang system monospace.",
+    "monoBody": "Minamarkahan ng monospace stack ang anumang machine-set: mga meta line at petsa, mga tag at badge, table header, code, at ang maliliit na kicker. Nagpapahiwatig ito ng “ito ay data, hindi prosa”. Ang stack ay SF Mono, Fira Code, Cascadia Code, pagkatapos ay ang system monospace.",
     "mappingHeading": "Sa paggamit",
     "mappingBody": "Kung saan lumilitaw ang bawat role:",
     "mapping": [
@@ -467,48 +467,28 @@
     },
     "radiusRows": [
       {
-        "radius": "5px",
-        "where": "Mga inline code chip"
-      },
-      {
         "radius": "6px",
-        "where": "Copy button ng code, WCAG criterion chips"
-      },
-      {
-        "radius": "7px",
-        "where": "Mga blog tag chip (.post-tag)"
+        "where": "Mga inline code chip, copy button ng code, WCAG criterion chips, mga blog tag chip (.post-tag)"
       },
       {
         "radius": "8px",
-        "where": "Mga button, badge (.badge)"
-      },
-      {
-        "radius": "9px",
-        "where": "Thumbnails ng feed posts (mobile list)"
-      },
-      {
-        "radius": "10px",
-        "where": "Mga code block, blockquote"
+        "where": "Mga button, badge (.badge), code block, blockquote, thumbnails ng feed posts (mobile list), search field, language picker"
       },
       {
         "radius": "12px",
-        "where": "Mga card, feed post"
-      },
-      {
-        "radius": "14px",
-        "where": "Mga compact na surface, bespoke na table card"
+        "where": "Mga card, feed post, compact na surface, bespoke na table card, mga tab ng dock"
       },
       {
         "radius": "16px",
-        "where": "Lead post card, mobile role card"
+        "where": "Lead post card, mobile role card, hero image ng artikulo"
       },
       {
         "radius": "20px",
-        "where": "Mga bottom sheet (itaas na sulok)"
+        "where": "Mga bottom sheet (itaas na sulok), mga floating dock"
       },
       {
-        "radius": "pill",
-        "where": "Mga hero CTA, language pill, dock"
+        "radius": "50%",
+        "where": "Mga icon button, logo disc, carousel dot"
       }
     ],
     "radiusNote": "Ang tag chip at ang badge ay may isang pixel na pagitan, sa 7 at 8 pixel. Ito ay isang maliit na hindi pagkakatugma na sulit na panatilihin nang sinasadya o isara; sa ngayon, iniuulat ng mga dokumento ang dalawa ayon sa kung paano sila naka-ship.",
@@ -523,7 +503,6 @@
     },
     "shadowsUsage": {
       "--shadow": "Legacy na card lift, nasa mga card at feed post pa rin.",
-      "--shadow-hover": "Legacy na hover lift.",
       "--shadow-card": "Resting na card elevation.",
       "--shadow-lift": "Mga nakataas na surface at hover state.",
       "--shadow-dock": "Ang lumulutang na tab dock.",
@@ -653,8 +632,8 @@
         "value": "0.3s, up 8px"
       },
       {
-        "move": "Hover lift",
-        "value": "up 2px + shadow"
+        "move": "Hover",
+        "value": "berdeng border, 0.2s"
       },
       {
         "move": "Sheet spring",
@@ -755,7 +734,7 @@
     "badgeHeading": "Badge",
     "badgeBody": "Static na metadata na hindi isang link: isang teknolohiya sa isang work-experience card, isang wika sa isang post. Neutral na fill, 8-pixel na radius, walang hover.",
     "tagHeading": "Post tag",
-    "tagBody": "Isang link ng taksonomya, mas masikip nang isang pixel sa mga sulok kaysa sa isang badge. Ginagawa nitong berde ang border at teksto nito kapag hini-hover dahil dinadala ka nito sa ibang lugar; hindi ito ginagawa ng isang badge.",
+    "tagBody": "Isang link ng taksonomya, mas masikip nang dalawang pixel sa mga sulok kaysa sa isang badge. Ginagawa nitong berde ang border at teksto nito kapag hini-hover dahil dinadala ka nito sa ibang lugar; hindi ito ginagawa ng isang badge.",
     "rulesHeading": "Kailan gagamitin",
     "dos": [
       "Gumamit ng badge para sa isang katotohanan na hindi napipindot.",
@@ -773,7 +752,7 @@
   },
   "cards": {
     "seoTitle": "Mga card | Disenyo | Warren de Leon",
-    "seoDescription": "Ang pamilya ng card sa warrendeleon.com: ang base card at ang blog feed post, kasama ang mga panuntunan sa buong-ibabaw na link at hover-lift.",
+    "seoDescription": "Ang pamilya ng card sa warrendeleon.com: ang base card at ang blog feed post, kasama ang mga panuntunan sa buong-ibabaw na link at hover.",
     "title": "Mga card",
     "intro": "Pinagsasama-sama ng card ang isang maliit na yunit ng nilalaman sa likod ng manipis na border at malambot na anino. Ang blog feed post ang card na gumagawa ng pinakamadalas nitong trabaho.",
     "toc": [
@@ -835,17 +814,17 @@
       }
     ],
     "baseHeading": "Base card",
-    "baseBody": "Isang bilog na 12-pixel na ibabaw sa background ng card, nakabalangkas ng manipis na linya at itinaas ng malambot na anino. Kapag hini-hover, kaunti pa itong itinataas. Ito ang shell na pinagtatayuan ng halos lahat ng ibang card.",
+    "baseBody": "Isang bilog na 12-pixel na ibabaw sa background ng card, nakabalangkas ng manipis na linya at itinaas ng malambot na anino. Kapag hini-hover, nagiging berde ang border nito. Ito ang shell na pinagtatayuan ng halos lahat ng ibang card.",
     "feedHeading": "Feed post",
     "feedBody": "Ang card ng blog listing: ang totoong FeedPostCard component, dito may placeholder sa pwesto ng hero image. Sa desktop, ito ay thumbnail sa tabi ng pamagat, meta line, at dalawang-linyang buod; sa phone, lumiliit ito sa isang compact na row. Kapag walang artwork, minamarkahan ng feed post ang sarili ng `data-no-thumb` at bumabagsak sa isang column, para hindi tumabi ang body sa walang lamang image track.",
-    "wholeLinkNote": "Ang buong card ay isang link, hindi isang title link na may hiwalay na “read more”. Ang hover ay magkasabay na nagtataas ng card at nag-be-berde sa pamagat.",
+    "wholeLinkNote": "Ang buong card ay isang link, hindi isang title link na may hiwalay na “read more”. Ang hover ay magkasabay na nag-be-berde sa border at sa pamagat.",
     "rosterHeading": "Talaan ng publikasyon",
     "rosterBody": "Ang siksik na kapatid ng feed post: isang manipis na hilera bawat post (mono na petsa, pamagat, serye, oras ng pagbabasa), nakapangkat sa ilalim ng mono na year marker. Ang feed card ay nagbebenta ng isang post; ang index ay nagpapatunay ng katawan ng akda, kaya walang artwork sa daloy. Sa pointer sa desktop na lapad, ang pag-hover sa isang hilera ay nagpapalutang ng art ng post bilang maliit na nakatagilid na preview; sa touch at reduced-motion, mga hilera lang. Isang implementasyon, ang mga `roster` class; tumatakbo ito sa about page at hindi kailanman pina-paginate.",
     "rulesHeading": "Kailan gagamitin",
     "dos": [
       "Gawing isang link ang buong card kapag tumuturo ito sa isang lugar.",
       "Ibigay lang sa pinakabagong post ang mas malaking lead card.",
-      "Hayaang magkasabay na gumalaw ang hover lift at ang berdeng pamagat."
+      "Hayaang magkasabay na magbago ang berdeng border at ang berdeng pamagat."
     ],
     "donts": [
       "Maglagay ng ilang nagkukumpitensyang link sa loob ng isang ibabaw ng card.",
@@ -873,7 +852,7 @@
     "statbandHeading": "Stat band",
     "statbandBody": "Isang mono na linya ng mga bilang sa pagitan ng dalawang manipis na linya: mga post, serye, minuto ng pagbabasa. Berdeng numero, muted na label. Bawat numero ay hinango mula sa content sa build time, hindi kailanman tinatype, kaya hindi maaaring lumihis ang banda sa aktwal na laman ng site.",
     "pnHeading": "Prev / next tiles",
-    "pnBody": "Dalawang tinted tile sa paanan ng detail page: berdeng uppercase na direction label at title ng pupuntahan, naka-right-align ang next tile. Magkabahagi ang mga artikulo at company page sa mga `pn-nav` class; sa phone, nagsasalansan ang mga tile.",
+    "pnBody": "Dalawang tinted tile sa paanan ng detail page: berdeng direction label at title ng pupuntahan, naka-right-align ang next tile. Magkabahagi ang mga artikulo at company page sa mga `pn-nav` class; sa phone, nagsasalansan ang mga tile.",
     "homeBlogNote": "Ang home page ay bumubuo rin ng dalawang bespoke card mula sa mga pirasong ito: current-series card na may progress bar sa tabi ng pinakabagong post. Sa phone, kapwa sila nagbibigay-daan sa standard na feed rows."
   },
   "navigation": {
@@ -1201,7 +1180,7 @@
     "compareHeading": "Mga compare column",
     "compareBody": "Dalawang column na may border, berde ang tuktok ng pinapaboran at neutral ang kabila: kung ano ang isinasalin laban sa kung ano ang nananatili, kung ano ang bigay ng library laban sa halaga nito. Ang mga `compare` class, available sa mga artikulo.",
     "minitableHeading": "Simpleng table",
-    "minitableBody": "Ang magaan na table ng docs na ito: mono uppercase na header strip sa badge tint, napakanipis na row divider, nakabalot sa rounded na scrollable card. Para sa token-at-value na data na kasya sa tatlo o apat na column; ang mas malapad ay para sa mga bespoke table pattern sa itaas. Ang mga `table-mini` class.",
+    "minitableBody": "Ang magaan na table ng docs na ito: mono na header strip sa badge tint, napakanipis na row divider, nakabalot sa rounded na scrollable card. Para sa token-at-value na data na kasya sa tatlo o apat na column; ang mas malapad ay para sa mga bespoke table pattern sa itaas. Ang mga `table-mini` class.",
     "listsHeading": "Mga divider at dot list",
     "listsBody": "Ang horizontal rule sa isang artikulo ay lumalabas bilang maikling nakagitnang berdeng bar, ang section divider. At ang green-dot list (ang bullet ng mga role description at ng booking page) ay available sa mga artikulo bilang `dot-list`.",
     "codeFilenameNote": "Ang code block ay maaari ring may file-path header: mono strip sa itaas ng code na nagpapangalan sa file na kinabibilangan nito. Sa phone, may pangatlong control na sumasama sa Copy at Expand: Wrap, na nagti-tiklop ng mahahabang linya sa halip na i-scroll ang mga ito.",
@@ -1242,7 +1221,7 @@
       }
     ],
     "carouselHeading": "Carousel",
-    "carouselBody": "Ang photo carousel ng home hero, ni-render nang live: mga arrow at counter sa frame, isang hilera ng dots sa ilalim nito mula 700 pixels (humahaba ang aktibong dot para maging pill), swipe sa touch, at autoplay na gumagalang sa reduced motion at humihinto gamit ang control sa tabi ng mga dot. Sa phone, napapalitan ang mga dot ng overlay na pamagat sa ibabaw ng larawan.",
+    "carouselBody": "Ang photo carousel ng home hero, ni-render nang live. Sa ilalim ng 1024 pixels, may overlay na pamagat, mga arrow at counter sa larawan, dahil sila lang ang mga control bukod sa swipe. Mula 1024 pixels, malinis ang larawan at isang hilera ng dots sa ilalim nito (humahaba ang aktibong dot para maging pill) ang nagdadala ng navigation, kasama ang pause control sa tabi ng mga dot. Gumagalang ang autoplay sa reduced motion.",
     "carouselCaption": "Ang totoong HeroCarousel component.",
     "deviceHeading": "Device frame",
     "deviceBody": "Ang mga app screenshot sa mga artikulo ay nakalagay sa loob ng flat na phone frame na iginuhit sa CSS: isang brand-green na rail, isang manipis na itim na bezel, mga side button na iginuhit sa labas mismo ng rail, at isang shadow na sumusunod sa theme. Nananatili ito sa flat na estetika ng blog sa halip na photoreal na render.",
@@ -1264,11 +1243,11 @@
     "heroCaption": "Isang totoong post hero: ilang kulay mula sa shared palette sa background ng serye nito.",
     "heroMore": "Ang palette at ang mga background ng serye ay nakadokumento kasama ng buong colour system sa",
     "heroMoreLink": "Colour page",
-    "heroPageNote": "Sa artikulo, ang hero ay nakapatong sa blurred at pinalaking kopya ng sarili nito, backdrop band na umaangkop sa anumang aspect ratio; tinatanggal ng phone ang blur at ipinapakita ang imahe nang simple. Ang matataas na screenshot sa prose ay lumalabas sa kalahating lapad, hanggang 340 pixels, para hindi kailanman matabunan ng imaheng hugis-telepono ang teksto."
+    "heroPageNote": "Sa artikulo, ang hero ay nakaayos bilang framed card na may 16-pixel na sulok sa sariling tint ng header band, kaya hindi kailanman nababanat ang larawan lampas sa mga gilid nito; sa phone, ipinapakita ito nang buong lapad at simple. Ang matataas na screenshot sa prose ay lumalabas sa kalahating lapad, hanggang 340 pixels, para hindi kailanman matabunan ng imaheng hugis-telepono ang teksto."
   },
   "timeline": {
     "seoTitle": "Timeline | Disenyo | Warren de Leon",
-    "seoDescription": "Ang timeline ng karanasan sa trabaho sa warrendeleon.com: isang patayong rail ng mga logo dot at card, na may Latest na tag at isang scale ng dot bawat screen.",
+    "seoDescription": "Ang timeline ng karanasan sa trabaho sa warrendeleon.com: isang patayong rail ng mga logo dot at card, na may tag ng kasalukuyang role at isang scale ng dot bawat screen.",
     "title": "Timeline",
     "intro": "Ang work-experience rail: patayong linya na may logo ng kumpanya sa bawat hinto, at card sa tabi ng bawat logo. Nasa ibaba ang tunay na component na pinakain ng placeholder na entries: sa live na page, ang tunay na employment record ang dala nito.",
     "toc": [
@@ -1287,12 +1266,12 @@
     ],
     "specimenHeading": "Ang rail",
     "anatomyHeading": "Anatomya",
-    "anatomyBody": "Isang bilog na logo ang nakaupo sa rail sa bawat kompanya, napapalibutan ng berde: 120 pixel sa desktop, 92 sa tablet, 48 sa isang telepono. Isang berdeng “Latest” na tag ang tumatakip sa itaas. Ang bawat card ay nagdadala ng kompanya sa berde, isang monospace na saklaw ng petsa, ang role, isang maikling buod at isang hanay ng mga tech chip; isang chevron ang nagmamarka rito bilang isang link. Sa isang telepono ang card ay compact sa logo, kompanya, role at petsa.",
+    "anatomyBody": "Isang bilog na logo ang nakaupo sa rail sa bawat kompanya, napapalibutan ng berde: 120 pixel sa desktop, 92 sa tablet, 48 sa isang telepono. Isang berdeng tag ang tumatakip sa itaas habang kasalukuyan pa ang pinakabagong role. Ang bawat card ay nagdadala ng kompanya sa pangunahing kulay ng teksto, berde kapag hini-hover, isang monospace na saklaw ng petsa, ang role, isang maikling buod at isang hanay ng mga tech chip; isang chevron ang nagmamarka rito bilang isang link. Sa isang telepono ang card ay compact sa logo, kompanya, role at petsa.",
     "detailNote": "Sa sariling pahina ng isang kompanya ang logo dot ang direktang nag-aankla sa pamagat ng pahina: ang tanging lugar kung saan ang isang page heading ay iniiwan ang berdeng bar nito, dahil minamarkahan na ito ng dot.",
     "rulesHeading": "Kailan gagamitin",
     "dos": [
       "Gamitin ang timeline para sa isang pagkakasunod-sunod ng mga naka-petsang entry sa isang rail.",
-      "Panatilihin ang pinakabago sa itaas, sa ilalim ng Latest na tag.",
+      "Panatilihin ang pinakabago sa itaas.",
       "Hayaang ang bawat card ay isang link sa buong entry."
     ],
     "donts": [
@@ -1445,7 +1424,7 @@
     ],
     "crossHeading": "Cross-linking",
     "crossBody1": "Malayang nagtuturo ang mga post sa isa’t isa: ang pangungusap na bumabanggit sa token-refresh post ay naka-link doon, at pinapangalanan ng link text ang pupuntahan gaya sa itaas. Puwede pang tumuro ang mga link sa mga post na hindi pa lumalabas. Ang link sa hindi pa na-publish na post ay **lumalabas bilang plain text**, kaya walang kailanman nagre-404, at kusang nagiging link ang mga salitang iyon kapag na-publish ang pupuntahan. Ang mga forward reference ay isinusulat nang isang beses at nareresolba nang kusa.",
-    "crossBody2": "Bawat post ay maaaring pumili ng hanggang tatlong related post; ang mga walang pinili ay babagsak sa mga shared tag. May further-reading shelf na nagdadagdag ng mas tahimik na mga post na malamang hindi pa nakikita ng mambabasa, na may limit na siyam sa kabuuan, para manatili itong rekomendasyon at hindi archive.",
+    "crossBody2": "Bawat post ay maaaring pumili ng hanggang tatlong related post; ang mga walang pinili ay babagsak sa mga shared tag. May further-reading shelf na nagdadagdag ng mas tahimik na mga post na malamang hindi pa nakikita ng mambabasa, na may limit na siyam sa kabuuan, para manatili itong rekomendasyon at hindi archive. Walang shelf ang mga post sa isang series: ang part strip at ang previous at next ang nagtuturo na ng daan.",
     "crossBody3": "Sa loob ng isang serye, ang previous at next ay nananatili sa loob ng serye: ang part five ay tumuturo sa parts four at six, hindi kailanman sa walang kaugnayang post na nagkataong lumabas katabi nito. Sa mga dulo lang ng serye babagsak ang mga arrow sa katabing post ayon sa petsa.",
     "sentencesHeading": "Mga pangungusap",
     "sentencesBody1": "Ang default na pangungusap ay naglalagay muna ng subject, tapos ang verb, tapos ang object, at humihinto. Karamihan sa mga pangungusap sa site ay sadyang ganito ang pagkakabuo: apat na wika ang sineserbisyuhan ng pagsusulat, at maraming mambabasa ang bumabasa nito sa wikang hindi nila una. Walang extra na hinihingi ang isang simpleng pangungusap; ang magarbong konstruksyon ay inilalaan para sa iisang sandali sa bawat seksyon kung saan tumataas ang argumento.",

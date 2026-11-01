@@ -81,9 +81,9 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
     </div>
   </section>
 
+  {moreSeries.length > 0 && (
   <section class="section blog-after">
     <div class="container">
-      {moreSeries.length > 0 && (
         <Shelf class="series-shelf-block" heading={i18n.blog.moreSeries} labelPrev={i18n.blog.previous} labelNext={i18n.blog.next}>
           {moreSeries.map(s => (
             <SeriesCard
@@ -95,9 +95,9 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
             />
           ))}
         </Shelf>
-      )}
     </div>
   </section>
+  )}
 
   <section class="section blog-feed-section">
     <div class="container blog-feed-grid">
@@ -278,8 +278,8 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
 <style is:global>
 
   .blog-section-heading {
-    font-size: 1.6rem;
-    font-weight: 700;
+    font-size: 26px;
+    font-weight: 600;
     letter-spacing: -0.015em;
     line-height: 1.2;
     color: var(--text-primary);
@@ -287,15 +287,15 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
   }
 
   /* Current series hero — the card itself lives in SeriesHeroCard.astro */
-  .series-hero { margin-bottom: 3.6rem; }
+  .series-hero { margin-bottom: 3.5rem; }
 
   /* More series — the carousel shell lives in Shelf.astro and the card in
      SeriesCard.astro (shared with the design docs); this block only carries
      the section spacing. */
-  .series-shelf-block { margin-bottom: 3.6rem; }
+  .series-shelf-block { margin-bottom: 3.5rem; }
 
   /* All posts feed-card styles are shared in global.css */
-  .blog-empty { text-align: center; color: var(--text-muted); font-size: 1rem; margin-top: 2rem; }
+  .blog-empty { text-align: center; color: var(--text-muted); font-size: var(--fs-base); margin-top: 2rem; }
 
   /* Pagination */
   .blog-pagination {
@@ -311,10 +311,10 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
   .blog-pagination-link {
     display: inline-flex;
     align-items: center;
-    gap: 0.35rem;
+    gap: 0.25rem;
     padding: 0.5rem 1rem;
     border-radius: 8px;
-    font-size: 0.9rem;
+    font-size: var(--fs-ui);
     font-weight: 600;
     color: var(--text-secondary);
     text-decoration: none;
@@ -333,7 +333,7 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
     width: 40px;
     height: 40px;
     border-radius: 8px;
-    font-size: 0.9rem;
+    font-size: var(--fs-ui);
     font-weight: 600;
     color: var(--text-secondary);
     text-decoration: none;
@@ -346,7 +346,7 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
   .blog-pagination-current:hover { background: var(--color-green-dark); border-color: var(--color-green-dark); color: var(--color-on-green); }
 
   /* ===== Redesign: page head, eyebrow rows, load-more, sidebar ===== */
-  .blog-title { font-size: var(--fs-h1); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 1rem; }
+  .blog-title { font-size: var(--fs-h1); font-weight: 600; letter-spacing: -0.02em; margin-bottom: 1rem; }
 
   .blog-eyebrow-row {
     display: flex;
@@ -356,7 +356,7 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
     margin-bottom: 1rem;
   }
   .blog-eyebrow-row .blog-section-heading { margin-bottom: 0; }
-  .blog-eyebrow-links { display: inline-flex; gap: 1.1rem; }
+  .blog-eyebrow-links { display: inline-flex; gap: 1rem; }
 
   .blog-load-more {
     display: flex;
@@ -364,13 +364,13 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
     justify-content: center;
     width: 100%;
     min-height: 48px;
-    margin-top: 14px;
+    margin-top: 16px;
     border: 1px solid var(--border-color);
-    border-radius: 24px;
+    border-radius: 8px;
     background: var(--bg-card);
     color: var(--text-primary);
-    font-size: 0.85rem;
-    font-weight: 700;
+    font-size: var(--fs-ui);
+    font-weight: 500;
     text-decoration: none;
     transition: border-color 0.2s ease;
   }
@@ -391,18 +391,18 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
   }
   .blog-subscribe-inline .subscribe .container {
     max-width: none;
-    padding: 20px 18px;
+    padding: 20px 20px;
     background: var(--bg-secondary);
     border: 1px solid var(--border-color);
     border-radius: 16px;
   }
   .blog-subscribe-inline .subscribe-main { max-width: none; text-align: left; }
-  .blog-subscribe-inline .subscribe-copy h3 { font-size: 15.5px; }
-  .blog-subscribe-inline .subscribe-copy p { font-size: 12.5px; line-height: 1.5; margin-bottom: 0.75rem; }
+  .blog-subscribe-inline .subscribe-copy h3 { font-size: var(--fs-md); }
+  .blog-subscribe-inline .subscribe-copy p { font-size: var(--fs-sm); line-height: 1.5; margin-bottom: 0.75rem; }
   .blog-subscribe-inline .subscribe-form { max-width: none; }
   .blog-subscribe-inline .subscribe-row { flex-direction: column; }
   .blog-subscribe-inline .subscribe-btn { width: 100%; }
-  .blog-subscribe-inline .subscribe-note { font-size: 0.72rem; }
+  .blog-subscribe-inline .subscribe-note { font-size: var(--fs-xs); }
 
   @media (min-width: 1024px) {
     .blog-subscribe-inline { display: none; }
@@ -428,27 +428,25 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
 
     /* Compact the full-width subscribe band into a sidebar card. */
     .blog-sidebar .subscribe { padding: 0; margin: 0; background: none; }
-    .blog-sidebar .subscribe .container { padding: 22px; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 14px; }
+    .blog-sidebar .subscribe .container { padding: 24px; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 12px; }
     .blog-sidebar .subscribe-form { flex-direction: column; align-items: stretch; }
     .blog-sidebar .subscribe-row { flex-direction: column; }
     .blog-sidebar .subscribe-btn { width: 100%; }
 
     .blog-sidebar-tags {
-      padding: 22px;
+      padding: 24px;
       border: 1px solid var(--border-color);
-      border-radius: 14px;
+      border-radius: 12px;
       display: flex;
       flex-direction: column;
       gap: 12px;
     }
     .blog-sidebar-tags-head {
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
+      font-size: var(--fs-sm);
+      font-weight: 500;
       color: var(--text-muted);
     }
-    .blog-sidebar-tags-cloud { display: flex; gap: 6px; flex-wrap: wrap; }
+    .blog-sidebar-tags-cloud { display: flex; gap: 8px; flex-wrap: wrap; }
   }
 
   @media (max-width: 1023px) {
@@ -477,17 +475,17 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
       border-radius: 0;
     }
     [data-feed] .feed-post:first-child .feed-post-body {
-      padding: 16px 18px;
+      padding: 16px 20px;
     }
     [data-feed] .feed-post:first-child .feed-post-desc {
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
-      font-size: 0.8rem;
+      font-size: var(--fs-sm);
     }
     [data-feed] .feed-post:first-child .feed-post-title {
-      font-size: 1rem;
+      font-size: var(--fs-base);
       -webkit-line-clamp: unset;
       display: block;
     }
@@ -498,19 +496,19 @@ const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
   @media (max-width: 699px) {
     [data-feed] .feed-post:first-child { display: block; padding: 0; overflow: hidden; border-radius: 16px; }
     [data-feed] .feed-post:first-child .feed-post-thumb { width: 100%; height: auto; aspect-ratio: 16 / 8; border-radius: 0; }
-    [data-feed] .feed-post:first-child .feed-post-body { padding: 13px 16px 15px; gap: 5px; }
-    [data-feed] .feed-post:first-child .feed-post-title { font-size: 1rem; -webkit-line-clamp: unset; display: block; }
+    [data-feed] .feed-post:first-child .feed-post-body { padding: 12px 16px 16px; gap: 4px; }
+    [data-feed] .feed-post:first-child .feed-post-title { font-size: var(--fs-base); -webkit-line-clamp: unset; display: block; }
     [data-feed] .feed-post:first-child .feed-post-desc {
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
-      font-size: 0.78rem;
+      font-size: var(--fs-sm);
     }
   }
 
   @media (max-width: 760px) {
-    .blog-pagination-link { padding: 0.4rem 0.75rem; }
+    .blog-pagination-link { padding: 0.5rem 0.75rem; }
     .blog-pagination-num { width: 36px; height: 36px; }
   }
 

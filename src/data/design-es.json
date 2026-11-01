@@ -53,23 +53,23 @@
     ],
     "foundationsHeading": "Fundamentos",
     "cardBlurbs": {
-      "colour": "Un verde de marca, una escala neutra y el token que mantiene el verde legible.",
-      "typography": "Una tipografía y una escala por roles que se reduce según la pantalla.",
-      "layout": "Tres columnas, puntos de ruptura honestos y una escala de espaciado de cuatro píxeles.",
-      "shape-elevation": "La escala de radios, las sombras según el tema y la línea fina divisoria.",
-      "iconography": "Iconos de línea al estilo Feather y logotipos de marca sólidos.",
-      "motion": "Transiciones breves y discretas, y el interruptor de movimiento reducido."
+      "colour": "Un verde de marca, una escala neutra y el token que mantiene el verde legible",
+      "typography": "Una tipografía y una escala por roles que se reduce según la pantalla",
+      "layout": "Tres columnas, puntos de ruptura honestos y una escala de espaciado de cuatro píxeles",
+      "shape-elevation": "La escala de radios, las sombras según el tema y la línea fina divisoria",
+      "iconography": "Iconos de línea al estilo Feather y logotipos de marca sólidos",
+      "motion": "Transiciones breves y discretas, y el interruptor de movimiento reducido"
     },
     "componentsHeading": "Componentes",
     "componentBlurbs": {
-      "buttons": "Dos niveles, estados reales y qué escribir en ellos.",
-      "tags-chips": "Insignias que enuncian un hecho, etiquetas que llevan a algún sitio.",
-      "cards": "De la tarjeta base a las tarjetas de destacado y de serie del blog.",
-      "navigation": "Un mismo chrome que cambia de forma en tres viewports.",
-      "sheets-overlays": "La primitiva de bottom sheet que hay detrás de cada selector.",
-      "article-patterns": "Avisos, código, tablas, índice: el kit de los artículos largos.",
-      "timeline": "El raíl de la experiencia laboral, con sus puntos de logo incluidos.",
-      "media": "Las cabeceras de los posts, el carrusel de fotos, el marco de móvil y los placeholders."
+      "buttons": "Dos niveles, estados reales y qué escribir en ellos",
+      "tags-chips": "Insignias que enuncian un hecho, etiquetas que llevan a algún sitio",
+      "cards": "De la tarjeta base a las tarjetas de destacado y de serie del blog",
+      "navigation": "Un mismo chrome que cambia de forma en tres viewports",
+      "sheets-overlays": "La primitiva de bottom sheet que hay detrás de cada selector",
+      "article-patterns": "Avisos, código, tablas, índice: el kit de los artículos largos",
+      "timeline": "El raíl de la experiencia laboral, con sus puntos de logo incluidos",
+      "media": "Las cabeceras de los posts, el carrusel de fotos, el marco de móvil y los placeholders"
     },
     "contentHeading": "Contenido",
     "contentBlurbs": {
@@ -251,7 +251,7 @@
       }
     ],
     "familyHeading": "Tipografía",
-    "familyBody": "La interfaz usa Inter, alojada en el propio sitio en vez de tomarse de un servicio de fuentes, para que el primer pintado nunca espere a una petición de terceros. No hay fuente de titulares ni de display: el grosor y el tamaño llevan la jerarquía. Los títulos van a 800, los subtítulos y las etiquetas a 700, los botones y el énfasis a 600, y el texto de cuerpo a 400.",
+    "familyBody": "La interfaz usa Inter, alojada en el propio sitio en vez de tomarse de un servicio de fuentes, para que el primer pintado nunca espere a una petición de terceros. No hay fuente de titulares ni de display: el grosor y el tamaño llevan la jerarquía. Los títulos y el énfasis van a 600, los botones y las etiquetas a 500, y el texto de cuerpo a 400.",
     "familyStackNote": "La pila completa recurre a la sans-serif del sistema si Inter no se ha cargado, así el texto siempre es legible.",
     "scaleHeading": "La escala",
     "scaleBody": "Los tamaños son **roles, no casos sueltos**. La misma variable gobierna cada título de página, cada encabezado de sección, y así sucesivamente. Las tres columnas son el valor de escritorio y las dos reducciones, aplicadas en los puntos de ruptura de tableta y móvil de la página de Maquetación.",
@@ -294,7 +294,7 @@
       "proseH2": "Encabezado de sección de artículo, con el subrayado verde."
     },
     "monoHeading": "Monoespaciada",
-    "monoBody": "Una pila monoespaciada marca todo lo que la máquina compone: líneas de metadatos y fechas, etiquetas e insignias, cabeceras de tabla, código y los pequeños antetítulos en mayúsculas. Señala que «esto son datos, no prosa». La pila es SF Mono, Fira Code, Cascadia Code y, después, la monoespaciada del sistema.",
+    "monoBody": "Una pila monoespaciada marca todo lo que la máquina compone: líneas de metadatos y fechas, etiquetas e insignias, cabeceras de tabla, código y los pequeños antetítulos. Señala que «esto son datos, no prosa». La pila es SF Mono, Fira Code, Cascadia Code y, después, la monoespaciada del sistema.",
     "mappingHeading": "En uso",
     "mappingBody": "Dónde aparece cada rol:",
     "mapping": [
@@ -467,48 +467,28 @@
     },
     "radiusRows": [
       {
-        "radius": "5px",
-        "where": "Chips de código en línea"
-      },
-      {
         "radius": "6px",
-        "where": "Botón de copiar código, chips de criterios WCAG"
-      },
-      {
-        "radius": "7px",
-        "where": "Chips de etiqueta del blog (.post-tag)"
+        "where": "Chips de código en línea, botón de copiar código, chips de criterios WCAG, chips de etiqueta del blog (.post-tag)"
       },
       {
         "radius": "8px",
-        "where": "Botones, insignias (.badge)"
-      },
-      {
-        "radius": "9px",
-        "where": "Miniaturas de posts del feed (lista móvil)"
-      },
-      {
-        "radius": "10px",
-        "where": "Bloques de código, citas"
+        "where": "Botones, insignias (.badge), bloques de código, citas, miniaturas de posts del feed (lista móvil), buscador, selector de idioma"
       },
       {
         "radius": "12px",
-        "where": "Tarjetas, posts del feed"
-      },
-      {
-        "radius": "14px",
-        "where": "Superficies compactas, tarjetas de tabla a medida"
+        "where": "Tarjetas, posts del feed, superficies compactas, tarjetas de tabla a medida, pestañas del dock"
       },
       {
         "radius": "16px",
-        "where": "Tarjeta de post destacado, tarjeta de rol en móvil"
+        "where": "Tarjeta de post destacado, tarjeta de rol en móvil, imagen de cabecera del artículo"
       },
       {
         "radius": "20px",
-        "where": "Paneles inferiores (esquinas superiores)"
+        "where": "Paneles inferiores (esquinas superiores), docks flotantes"
       },
       {
-        "radius": "pill",
-        "where": "CTA principales, píldoras de idioma, dock"
+        "radius": "50%",
+        "where": "Botones de icono, discos de logotipo, puntos del carrusel"
       }
     ],
     "radiusNote": "El chip de etiqueta y la insignia están a un píxel de distancia, a 7 y 8 píxeles. Es una pequeña inconsistencia que conviene mantener a propósito o cerrar; por ahora la documentación refleja ambos tal como se publican.",
@@ -523,7 +503,6 @@
     },
     "shadowsUsage": {
       "--shadow": "Elevación de tarjeta heredada, todavía en tarjetas y posts del feed.",
-      "--shadow-hover": "Elevación heredada al pasar el cursor.",
       "--shadow-card": "Elevación de tarjeta en reposo.",
       "--shadow-lift": "Superficies elevadas y estados al pasar el cursor.",
       "--shadow-dock": "El dock flotante de pestañas.",
@@ -653,8 +632,8 @@
         "value": "0.3s, up 8px"
       },
       {
-        "move": "Elevación al pasar el cursor",
-        "value": "up 2px + shadow"
+        "move": "Al pasar el cursor",
+        "value": "borde a verde, 0.2s"
       },
       {
         "move": "Muelle del panel",
@@ -755,7 +734,7 @@
     "badgeHeading": "Insignia",
     "badgeBody": "Metadatos estáticos que no son un enlace: una tecnología en una tarjeta de experiencia laboral, un idioma en un post. Relleno neutro, radio de 8 píxeles, sin hover.",
     "tagHeading": "Etiqueta de post",
-    "tagBody": "Un enlace de taxonomía, un píxel más cerrado en las esquinas que una insignia. Vuelve verdes su borde y su texto al hacer hover porque te lleva a algún sitio; una insignia no.",
+    "tagBody": "Un enlace de taxonomía, dos píxeles más cerrado en las esquinas que una insignia. Vuelve verdes su borde y su texto al hacer hover porque te lleva a algún sitio; una insignia no.",
     "rulesHeading": "Cuándo usarlo",
     "dos": [
       "Usar una insignia para un hecho en el que no se puede hacer clic.",
@@ -773,7 +752,7 @@
   },
   "cards": {
     "seoTitle": "Tarjetas | Sistema de diseño | Warren de Leon",
-    "seoDescription": "La familia de tarjetas en warrendeleon.com: la tarjeta base y el post del feed del blog, con las reglas del enlace de superficie completa y la elevación al hacer hover.",
+    "seoDescription": "La familia de tarjetas en warrendeleon.com: la tarjeta base y el post del feed del blog, con las reglas del enlace de superficie completa y del hover.",
     "title": "Tarjetas",
     "intro": "Una tarjeta agrupa una pequeña unidad de contenido tras un borde muy fino y una sombra suave. El post del feed del blog es la tarjeta haciendo su trabajo más habitual.",
     "toc": [
@@ -835,17 +814,17 @@
       }
     ],
     "baseHeading": "Tarjeta base",
-    "baseBody": "Una superficie redondeada de 12 píxeles sobre el fondo de la tarjeta, enmarcada por una línea muy fina y elevada por una sombra suave. Al hacer hover se eleva un poco más. Es el armazón sobre el que se construye casi cualquier otra tarjeta.",
+    "baseBody": "Una superficie redondeada de 12 píxeles sobre el fondo de la tarjeta, enmarcada por una línea muy fina y elevada por una sombra suave. Al hacer hover, su borde se vuelve verde. Es el armazón sobre el que se construye casi cualquier otra tarjeta.",
     "feedHeading": "Post del feed",
     "feedBody": "La tarjeta del listado del blog, el componente FeedPostCard real, aquí con un marcador de posición donde va la imagen hero. En escritorio es una miniatura junto a un título, una línea de metadatos y un resumen de dos líneas; en teléfonos se pliega a una fila compacta. Sin arte, un post del feed se marca `data-no-thumb` y pasa a una columna, para que el cuerpo nunca quede junto a una pista de imagen vacía.",
-    "wholeLinkNote": "Toda la tarjeta es un único enlace, no un enlace en el título con un «leer más» aparte. El hover eleva la tarjeta y vuelve verde el título a la vez.",
+    "wholeLinkNote": "Toda la tarjeta es un único enlace, no un enlace en el título con un «leer más» aparte. El hover vuelve verdes el borde y el título a la vez.",
     "rosterHeading": "Índice de publicaciones",
     "rosterBody": "El hermano denso del post del feed: una fila de línea fina por artículo (fecha en mono, título, serie, tiempo de lectura), agrupadas bajo un marcador de año en mono. Una tarjeta de feed vende un artículo; el índice demuestra una obra, así que el arte queda fuera del flujo. Con puntero en anchos de escritorio, pasar por una fila hace aparecer el arte del post como una pequeña vista previa girada; en táctil o con movimiento reducido solo están las filas. Una implementación, las clases `roster`; corre en la página about y nunca se pagina.",
     "rulesHeading": "Cuándo usarlo",
     "dos": [
       "Hacer que toda la tarjeta sea un único enlace cuando apunta a un solo sitio.",
       "Dar la tarjeta destacada más grande solo al post más reciente.",
-      "Dejar que la elevación al hacer hover y el título verde se muevan juntos."
+      "Dejar que el borde verde y el título verde cambien juntos."
     ],
     "donts": [
       "Poner varios enlaces que compiten dentro de una misma superficie de tarjeta.",
@@ -873,7 +852,7 @@
     "statbandHeading": "Banda de cifras",
     "statbandBody": "Una línea mono de cifras contadas entre dos líneas finas: artículos, series, minutos de lectura. Cifras en verde, etiquetas apagadas. Cada número se deriva del contenido al compilar, nunca se escribe a mano, así que la banda no puede desviarse de lo que el sitio realmente contiene.",
     "pnHeading": "Fichas anterior / siguiente",
-    "pnBody": "Dos fichas tintadas al pie de una página de detalle: una etiqueta verde de dirección en mayúsculas y el título del destino, con la ficha siguiente alineada a la derecha. Los artículos y las páginas de empresa comparten las clases `pn-nav`; en el móvil las fichas se apilan.",
+    "pnBody": "Dos fichas tintadas al pie de una página de detalle: una etiqueta verde de dirección y el título del destino, con la ficha siguiente alineada a la derecha. Los artículos y las páginas de empresa comparten las clases `pn-nav`; en el móvil las fichas se apilan.",
     "homeBlogNote": "La portada compone además dos tarjetas a medida con estas piezas: una tarjeta de serie en curso con su barra de progreso junto al último post. En el móvil ambas ceden el sitio a las filas estándar del feed."
   },
   "navigation": {
@@ -1201,7 +1180,7 @@
     "compareHeading": "Columnas comparadas",
     "compareBody": "Dos columnas con borde, la favorecida coronada en verde y la otra en neutro: qué se traduce frente a qué se conserva, qué da una librería frente a lo que cuesta. Las clases `compare`, disponibles para los artículos.",
     "minitableHeading": "Tabla sencilla",
-    "minitableBody": "La tabla ligera de esta documentación: una franja de cabecera en mono mayúsculas sobre el tinte de insignia, separadores muy finos y una tarjeta redondeada con desplazamiento. Para datos de token y valor que caben en tres o cuatro columnas; lo más ancho pertenece a los patrones de tabla a medida de arriba. Las clases `table-mini`.",
+    "minitableBody": "La tabla ligera de esta documentación: una franja de cabecera en mono sobre el tinte de insignia, separadores muy finos y una tarjeta redondeada con desplazamiento. Para datos de token y valor que caben en tres o cuatro columnas; lo más ancho pertenece a los patrones de tabla a medida de arriba. Las clases `table-mini`.",
     "listsHeading": "Separadores y listas de puntos",
     "listsBody": "Una regla horizontal en un artículo se dibuja como una barra verde corta y centrada, el separador de sección. Y la lista de puntos verdes, la viñeta de las descripciones de rol y la página de reservas, está disponible para los artículos como `dot-list`.",
     "codeFilenameNote": "Un bloque de código puede llevar además una cabecera con la ruta del archivo: una franja mono sobre el código que nombra el archivo al que pertenece. En el móvil, un tercer control se une a Copiar y Expandir: Ajustar, que pliega las líneas largas en vez de desplazarlas.",
@@ -1242,7 +1221,7 @@
       }
     ],
     "carouselHeading": "Carrusel",
-    "carouselBody": "El carrusel de fotos del hero de la portada, renderizado en vivo: flechas y un contador sobre el marco, una fila de puntos debajo a partir de 700 píxeles (el punto activo se estira hasta formar una píldora), deslizamiento táctil y reproducción automática que respeta la preferencia de movimiento reducido y se pausa desde el control junto a los puntos. En un teléfono los puntos dan paso a un título superpuesto sobre la foto.",
+    "carouselBody": "El carrusel de fotos del hero de la portada, renderizado en vivo. Por debajo de 1024 píxeles, un título superpuesto, flechas y un contador se colocan sobre la foto, porque son los únicos controles además del deslizamiento. A partir de 1024 píxeles la foto queda despejada y una fila de puntos debajo (el punto activo se estira hasta formar una píldora) lleva la navegación, con el control de pausa junto a los puntos. La reproducción automática respeta la preferencia de movimiento reducido.",
     "carouselCaption": "El componente HeroCarousel real.",
     "deviceHeading": "Marco de dispositivo",
     "deviceBody": "Las capturas de la app en los artículos van dentro de un marco de teléfono plano dibujado en CSS: un raíl verde de marca, un bisel negro fino, botones laterales dibujados justo fuera del raíl y una sombra que se adapta al tema. Mantiene la estética plana del blog en lugar de un render fotorrealista.",
@@ -1264,11 +1243,11 @@
     "heroCaption": "Una cabecera real: unos pocos colores de la paleta compartida sobre el fondo de su serie.",
     "heroMore": "La paleta y los fondos por serie están documentados con el resto del sistema de color en",
     "heroMoreLink": "la página de Color",
-    "heroPageNote": "En la página de un artículo, la cabecera se apoya sobre una copia ampliada y desenfocada de sí misma, una banda de fondo que se adapta a cualquier proporción; el móvil quita el desenfoque y muestra la imagen tal cual. Las capturas altas en la prosa se dibujan a mitad de ancho, con un tope de 340 píxeles, para que una imagen con forma de teléfono nunca domine el texto."
+    "heroPageNote": "En la página de un artículo, la cabecera se presenta como una tarjeta enmarcada con esquinas de 16 píxeles sobre el propio tinte de la banda de cabecera, para que la ilustración nunca se estire más allá de sus bordes; el móvil la muestra a todo el ancho y tal cual. Las capturas altas en la prosa se dibujan a mitad de ancho, con un tope de 340 píxeles, para que una imagen con forma de teléfono nunca domine el texto."
   },
   "timeline": {
     "seoTitle": "Cronología | Sistema de diseño | Warren de Leon",
-    "seoDescription": "La cronología de experiencia laboral en warrendeleon.com: un raíl vertical de puntos con logotipos y tarjetas, con una etiqueta «Reciente» y una escala de puntos por pantalla.",
+    "seoDescription": "La cronología de experiencia laboral en warrendeleon.com: un raíl vertical de puntos con logotipos y tarjetas, con una etiqueta de puesto actual y una escala de puntos por pantalla.",
     "title": "Cronología",
     "intro": "El raíl de experiencia laboral: una línea vertical con un logo de empresa en cada parada y una tarjeta junto a cada logo. Abajo está el componente real alimentado con entradas de relleno; en la página real lleva el historial de verdad.",
     "toc": [
@@ -1287,12 +1266,12 @@
     ],
     "specimenHeading": "El raíl",
     "anatomyHeading": "Anatomía",
-    "anatomyBody": "Un círculo con el logotipo se asienta sobre el raíl en cada empresa, rodeado de un anillo verde: 120 píxeles en escritorio, 92 en tableta, 48 en el móvil. Una etiqueta verde «Reciente» remata la parte superior. Cada tarjeta lleva la empresa en verde, un rango de fechas en monoespaciado, el puesto, un breve resumen y una fila de chips de tecnología; un chevrón la marca como enlace. En el móvil la tarjeta se compacta a logotipo, empresa, puesto y fecha.",
+    "anatomyBody": "Un círculo con el logotipo se asienta sobre el raíl en cada empresa, rodeado de un anillo verde: 120 píxeles en escritorio, 92 en tableta, 48 en el móvil. Una etiqueta verde remata la parte superior mientras el puesto más reciente sigue vigente. Cada tarjeta lleva la empresa en el color de texto principal, verde al hacer hover, un rango de fechas en monoespaciado, el puesto, un breve resumen y una fila de chips de tecnología; un chevrón la marca como enlace. En el móvil la tarjeta se compacta a logotipo, empresa, puesto y fecha.",
     "detailNote": "En la página propia de una empresa, el punto del logotipo ancla directamente el título de la página: el único lugar donde un encabezado de página prescinde de su barra verde, porque el punto ya lo marca.",
     "rulesHeading": "Cuándo usarlo",
     "dos": [
       "Usar la cronología para una secuencia de entradas fechadas en un solo raíl.",
-      "Mantener la más reciente arriba, bajo la etiqueta «Reciente».",
+      "Mantener la más reciente arriba.",
       "Dejar que cada tarjeta sea un único enlace a la entrada completa."
     ],
     "donts": [
@@ -1445,7 +1424,7 @@
     ],
     "crossHeading": "Enlaces cruzados",
     "crossBody1": "Los posts se apuntan entre sí con libertad: una frase que menciona el post del refresco de tokens enlaza con él, con el texto del enlace nombrando el destino como arriba. Los enlaces pueden incluso apuntar a posts que aún no han salido. Un enlace a un post sin publicar se **muestra como texto plano**, así que nada da nunca un 404, y esas palabras se convierten solas en enlace cuando el destino se publica. Las referencias hacia delante se escriben una vez y se resuelven solas.",
-    "crossBody2": "Cada post puede elegir a mano hasta tres posts relacionados; los que no eligen recurren a las etiquetas compartidas. Una estantería de lecturas adicionales completa eso con posts más discretos que el lector probablemente no conoce, con un tope de nueve en total, para que siga siendo una recomendación y no un archivo.",
+    "crossBody2": "Cada post puede elegir a mano hasta tres posts relacionados; los que no eligen recurren a las etiquetas compartidas. Una estantería de lecturas adicionales completa eso con posts más discretos que el lector probablemente no conoce, con un tope de nueve en total, para que siga siendo una recomendación y no un archivo. Los posts de una serie no la muestran: la tira de partes y los enlaces anterior y siguiente ya indican el camino.",
     "crossBody3": "Dentro de una serie, anterior y siguiente se quedan dentro de la serie: la parte cinco apunta a las partes cuatro y seis, nunca a un post sin relación que se publicó al lado. Solo en los extremos de una serie las flechas pasan al post vecino por fecha.",
     "sentencesHeading": "Frases",
     "sentencesBody1": "La frase por defecto pone primero el sujeto, luego el verbo, luego el objeto, y para. La mayoría de las frases del sitio se construyen así a propósito: la escritura sirve a cuatro idiomas, y muchos lectores la leen en una lengua que no es la suya. Una frase llana no les pide nada extra; la construcción ingeniosa se reserva para el momento de cada sección donde el argumento llega a su punto más alto.",

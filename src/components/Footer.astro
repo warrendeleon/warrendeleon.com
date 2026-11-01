@@ -73,11 +73,11 @@ const year = new Date().getFullYear();
   }
 
   .footer-nav a {
-    font-size: 0.82rem;
+    font-size: var(--fs-sm);
     font-weight: 500;
     color: var(--text-secondary);
     transition: color 0.2s ease;
-    padding: 0.35rem 0;
+    padding: 0.25rem 0;
     display: inline-flex;
     align-items: center;
   }
@@ -122,9 +122,9 @@ const year = new Date().getFullYear();
   }
 
   .footer-copy {
-    font-size: 0.72rem;
+    font-size: var(--fs-xs);
     color: var(--text-muted);
-    padding-bottom: 30px;
+    padding-bottom: 32px;
   }
 
   /* Tablet band: 960px column, slightly tighter spacing (design). */
@@ -132,11 +132,11 @@ const year = new Date().getFullYear();
     .footer-inner {
       max-width: 1008px;
       padding: 28px 24px 0;
-      gap: 14px;
+      gap: 16px;
     }
 
     .footer-nav ul {
-      gap: 22px;
+      gap: 24px;
     }
   }
 
@@ -144,7 +144,7 @@ const year = new Date().getFullYear();
   @media (max-width: 699px) {
     .footer-inner {
       max-width: 430px;
-      padding: 22px 20px 0;
+      padding: 24px 20px 0;
       gap: 12px;
     }
 
@@ -153,7 +153,7 @@ const year = new Date().getFullYear();
     }
 
     .footer-nav a {
-      font-size: 0.75rem;
+      font-size: var(--fs-xs);
     }
 
     .footer .social-links a,
@@ -163,7 +163,7 @@ const year = new Date().getFullYear();
     }
 
     .footer-copy {
-      font-size: 0.68rem;
+      font-size: var(--fs-xs);
     }
   }
 

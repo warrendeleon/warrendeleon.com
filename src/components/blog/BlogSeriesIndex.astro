@@ -87,10 +87,8 @@ const series = await Promise.all(seriesBase.map(async (s) => {
 
   .series-index-card:hover {
     border-color: var(--color-green);
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-hover);
     color: var(--text-primary);
-  }
+   }
 
   .series-index-art img {
     display: block;
@@ -100,28 +98,26 @@ const series = await Promise.all(seriesBase.map(async (s) => {
   }
 
   .series-index-body {
-    padding: 1.1rem 1.3rem 1.3rem;
+    padding: 1rem 1.25rem 1.25rem;
     display: flex;
     flex-direction: column;
-    gap: 0.4rem;
+    gap: 0.5rem;
   }
 
   .series-index-kicker {
-    font-size: 0.8rem;
+    font-size: var(--fs-sm);
     color: var(--color-green-text);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
   }
 
   .series-index-title {
-    font-size: 1.15rem;
-    font-weight: 700;
+    font-size: 18px;
+    font-weight: 600;
     line-height: 1.3;
   }
 
   .series-index-desc {
     color: var(--text-secondary);
-    font-size: 0.92rem;
+    font-size: var(--fs-md);
     line-height: 1.55;
   }
 </style>

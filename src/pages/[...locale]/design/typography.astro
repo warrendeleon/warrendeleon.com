@@ -18,11 +18,11 @@ const type = getDesignTokens().type;
 const findType = (name: string) => type.find((t) => t.name === name)!;
 
 const specimens = [
-  { name: '--fs-h1', sample: ty.samples.h1, weight: 800, note: ty.specimenNotes.h1, green: false },
-  { name: '--fs-h2', sample: ty.samples.h2, weight: 700, note: ty.specimenNotes.h2, green: false },
-  { name: '--fs-prose-h2', sample: ty.samples.proseH2, weight: 700, note: ty.specimenNotes.proseH2, green: false },
-  { name: '--fs-h3', sample: ty.samples.h3, weight: 700, note: ty.specimenNotes.h3, green: true },
-  { name: '--fs-h4', sample: ty.samples.h4, weight: 700, note: ty.specimenNotes.h4, green: false },
+  { name: '--fs-h1', sample: ty.samples.h1, weight: 600, note: ty.specimenNotes.h1, green: false },
+  { name: '--fs-h2', sample: ty.samples.h2, weight: 600, note: ty.specimenNotes.h2, green: false },
+  { name: '--fs-prose-h2', sample: ty.samples.proseH2, weight: 600, note: ty.specimenNotes.proseH2, green: false },
+  { name: '--fs-h3', sample: ty.samples.h3, weight: 600, note: ty.specimenNotes.h3, green: true },
+  { name: '--fs-h4', sample: ty.samples.h4, weight: 600, note: ty.specimenNotes.h4, green: false },
   { name: '--fs-body', sample: ty.samples.body, weight: 400, note: ty.specimenNotes.body, green: false },
   { name: '--fs-prose', sample: ty.samples.prose, weight: 400, note: ty.specimenNotes.prose, green: false },
 ];
@@ -115,7 +115,7 @@ const specimens = [
 <style>
   .ds-specimens {
     border: 1px solid var(--border-color);
-    border-radius: 14px;
+    border-radius: 12px;
     padding: 0.5rem 1.25rem;
     background: var(--bg-card);
   }
@@ -140,10 +140,10 @@ const specimens = [
   .ds-prose-inline h2,
   .ds-prose-inline h3 { margin: 0; }
   .ds-headmark figcaption {
-    padding: 0.55rem 1.25rem;
+    padding: 0.5rem 1.25rem;
     border-top: 1px solid var(--border-color);
     background: var(--badge-bg);
-    font-size: 0.72rem;
+    font-size: var(--fs-xs);
     font-family: 'SF Mono', 'Fira Code', ui-monospace, monospace;
     color: var(--text-muted);
   }

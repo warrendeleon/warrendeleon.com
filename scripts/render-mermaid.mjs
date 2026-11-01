@@ -19,9 +19,10 @@
 
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync, existsSync } from 'node:fs';
+import { mkdirSync, readFileSync, readdirSync, realpathSync, rmSync, writeFileSync, existsSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { join, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const contentDir = join(root, 'src/content/blog');
@@ -56,23 +57,41 @@ if (process.argv.includes('--check')) {
 mkdirSync(outDir, { recursive: true });
 const existing = new Set(readdirSync(outDir).filter((f) => f.endsWith('.svg')));
 
+// Labels are measured in the renderer's headless Chromium, which has no Inter of its own, and a
+// box sized for a fallback face clips once the page paints the label in Inter. The CLI cannot
+// load a font into its page, so this drives mermaid-cli's own renderMermaid() (from the same npx
+// copy, still not a dependency) with the site's Inter files as customFontCSS: mermaid-cli waits
+// for every page font before it measures. fontEmbed stays off; the page already serves Inter.
 let rendered = 0;
-for (const [hash, source] of blocks) {
-  const outFile = `${hash}.svg`;
-  if (existing.has(outFile)) continue;
-  const tmp = join(outDir, `${hash}.mmd`);
-  writeFileSync(tmp, source);
+const pending = [...blocks].filter(([hash]) => !existing.has(`${hash}.svg`));
+if (pending.length) {
+  const mmdc = realpathSync(execFileSync('npx', ['-y', '-p', '@mermaid-js/mermaid-cli', '-c', 'command -v mmdc'], { encoding: 'utf8' }).trim());
+  const cliDir = join(dirname(mmdc), '..');
+  const { renderMermaid } = await import(pathToFileURL(join(cliDir, 'src/index.js')).href);
+  const puppeteerModule = await import(pathToFileURL(createRequire(join(cliDir, 'package.json')).resolve('puppeteer')).href);
+  const puppeteer = puppeteerModule.default ?? puppeteerModule;
+
+  const fontCss = join(outDir, '.inter.css');
+  writeFileSync(fontCss, [400, 500, 600].map((w) => {
+    const data = readFileSync(join(root, `public/fonts/inter-latin-${w}-normal.woff2`)).toString('base64');
+    return `@font-face { font-family: 'Inter'; font-style: normal; font-weight: ${w}; src: url(data:font/woff2;base64,${data}) format('woff2'); }`;
+  }).join('\n'));
+
+  const browser = await puppeteer.launch({ headless: true });
   try {
-    execFileSync('npx', [
-      '-y', '@mermaid-js/mermaid-cli',
-      '-i', tmp,
-      '-o', join(outDir, outFile),
-      '--configFile', configPath,
-      '--backgroundColor', 'transparent',
-    ], { stdio: 'inherit' });
-    rendered += 1;
+    for (const [hash, source] of pending) {
+      const { data } = await renderMermaid(browser, source, 'svg', {
+        mermaidConfig: JSON.parse(configText),
+        backgroundColor: 'transparent',
+        customFontCSS: [{ cssUrl: pathToFileURL(fontCss), allowParentDirectoryLevel: 0 }],
+        fontEmbed: false,
+      });
+      writeFileSync(join(outDir, `${hash}.svg`), data);
+      rendered += 1;
+    }
   } finally {
-    rmSync(tmp, { force: true });
+    await browser.close();
+    rmSync(fontCss, { force: true });
   }
 }
 

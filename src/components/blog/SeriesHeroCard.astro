@@ -78,7 +78,7 @@ const nextLabel = progress.nextDate
     display: grid;
     grid-template-columns: 440px 1fr;
     border: 1px solid var(--border-color);
-    border-radius: 14px;
+    border-radius: 12px;
     overflow: hidden;
     background: var(--bg-card);
     box-shadow: var(--shadow-card);
@@ -106,15 +106,13 @@ const nextLabel = progress.nextDate
     padding: 24px 28px;
     display: flex;
     flex-direction: column;
-    gap: 11px;
+    gap: 12px;
     justify-content: center;
   }
 
   .series-hero-eyebrow {
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    font-size: var(--fs-xs);
+    font-weight: 500;
     color: var(--color-green-text);
   }
 
@@ -122,8 +120,8 @@ const nextLabel = progress.nextDate
   .series-hero-eyebrow-short { display: none; }
 
   .series-hero-title {
-    font-size: 22px;
-    font-weight: 800;
+    font-size: 24px;
+    font-weight: 600;
     letter-spacing: -0.015em;
     line-height: 1.25;
     color: var(--text-primary);
@@ -132,7 +130,7 @@ const nextLabel = progress.nextDate
 
   .series-hero-desc {
     margin: 0;
-    font-size: 14.5px;
+    font-size: var(--fs-ui);
     line-height: 1.6;
     color: var(--text-secondary);
   }
@@ -140,32 +138,32 @@ const nextLabel = progress.nextDate
   .series-hero-progress {
     display: flex;
     flex-direction: column;
-    gap: 6px;
-    margin-top: 6px;
+    gap: 8px;
+    margin-top: 8px;
   }
 
   .series-hero-progress-row {
     display: flex;
     justify-content: space-between;
-    gap: 10px;
-    font-size: 11.5px;
+    gap: 12px;
+    font-size: var(--fs-xs);
     font-weight: 600;
     color: var(--text-muted);
   }
 
-  .series-hero-hint { color: var(--color-green-text); font-weight: 700; }
+  .series-hero-hint { color: var(--color-green-text); font-weight: 500; }
   .series-hero-next { display: none; }
 
   .series-hero-progress-track {
     height: 6px;
-    border-radius: 3px;
+    border-radius: 6px;
     background: var(--badge-bg);
     overflow: hidden;
   }
 
   .series-hero-progress-fill {
     height: 100%;
-    border-radius: 3px;
+    border-radius: 6px;
     background: var(--color-green);
   }
 
@@ -180,10 +178,10 @@ const nextLabel = progress.nextDate
       box-shadow: none;
     }
     .series-hero-art { min-height: 200px; }
-    .series-hero-body { padding: 20px 24px; gap: 9px; }
-    .series-hero-eyebrow { font-size: 11px; letter-spacing: 0.07em; }
-    .series-hero-title { font-size: 19px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.3; }
-    .series-hero-desc { font-size: 13.5px; line-height: 1.55; }
+    .series-hero-body { padding: 20px 24px; gap: 8px; }
+    .series-hero-eyebrow { font-size: var(--fs-xs); letter-spacing: 0.07em; }
+    .series-hero-title { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; }
+    .series-hero-desc { font-size: var(--fs-sm); line-height: 1.55; }
     .series-hero-progress { max-width: 420px; margin-top: 0; }
   }
 
@@ -193,13 +191,13 @@ const nextLabel = progress.nextDate
     .series-hero-card { display: flex; flex-direction: column; }
     .series-hero-art { min-height: 0; aspect-ratio: 21 / 10; }
     .series-hero-art img { position: static; display: block; }
-    .series-hero-body { padding: 14px 16px 16px; gap: 6px; }
-    .series-hero-eyebrow { font-size: 10.5px; }
+    .series-hero-body { padding: 16px 16px 16px; gap: 8px; }
+    .series-hero-eyebrow { font-size: var(--fs-xs); }
     .series-hero-eyebrow-full { display: none; }
     .series-hero-eyebrow-short { display: inline; }
-    .series-hero-title { font-size: 18.4px; }
-    .series-hero-desc { font-size: 13px; }
-    .series-hero-progress { max-width: none; margin-top: 6px; }
+    .series-hero-title { font-size: 18px; }
+    .series-hero-desc { font-size: var(--fs-sm); }
+    .series-hero-progress { max-width: none; margin-top: 8px; }
     .series-hero-hint { display: none; }
     .series-hero-next { display: inline; }
 
@@ -209,11 +207,11 @@ const nextLabel = progress.nextDate
       justify-content: center;
       height: 44px;
       margin-top: 4px;
-      border-radius: 22px;
+      border-radius: 8px;
       background: var(--color-green);
       color: var(--color-on-green);
-      font-size: 13.5px;
-      font-weight: 700;
+      font-size: var(--fs-sm);
+      font-weight: 500;
     }
   }
 </style>

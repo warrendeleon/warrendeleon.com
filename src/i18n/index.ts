@@ -46,7 +46,7 @@ export function formatDateRange(startDate: string, endDate: string | null, local
   };
   const start = formatMonth(startDate);
   const end = endDate && endDate.trim() ? formatMonth(endDate) : i18n.workExperience.present;
-  return `${start} - ${end}`;
+  return `${start} – ${end}`;
 }
 
 // getStaticPaths for the [...locale] rest routes. English builds at the root

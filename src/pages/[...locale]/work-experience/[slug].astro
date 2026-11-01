@@ -448,7 +448,7 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
     z-index: 60;
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 8px;
     padding: 10px 12px calc(14px + var(--safe-bottom));
     background: var(--bg-nav);
     backdrop-filter: blur(14px);
@@ -470,9 +470,9 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
     justify-content: center;
     gap: 8px;
     height: 48px;
-    border-radius: 24px;
-    font-size: 13.5px;
-    font-weight: 700;
+    border-radius: 8px;
+    font-size: var(--fs-sm);
+    font-weight: 500;
     text-decoration: none;
   }
 
@@ -501,15 +501,15 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
       width: auto;
       max-width: none;
       border: 1px solid var(--border-color);
-      border-radius: 32px;
+      border-radius: 20px;
       box-shadow: var(--shadow-dock);
-      padding: 7px 8px;
+      padding: 8px 8px;
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
     }
 
     .wab-cv,
-    .wab-call { flex: none; padding: 0 18px; height: 44px; border-radius: 22px; }
+    .wab-call { flex: none; padding: 0 20px; height: 44px; border-radius: 8px; }
     .wab-top { width: 44px; height: 44px; border-radius: 22px; }
   }
 
@@ -536,9 +536,9 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
   .work-back-link {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
+    gap: 0.5rem;
     font-weight: 500;
-    font-size: 0.95rem;
+    font-size: var(--fs-md);
     color: var(--text-secondary);
     margin-bottom: 1.5rem;
     transition: color 0.2s ease, gap 0.2s ease;
@@ -546,7 +546,7 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
 
   .work-back-link:hover {
     color: var(--color-green-text);
-    gap: 0.6rem;
+    gap: 0.5rem;
   }
 
   /* Design: the in-body back link is desktop-only — mobile/tablet use the
@@ -582,19 +582,19 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
 
   .work-hero-logo-fallback {
     font-size: 2.2rem;
-    font-weight: 700;
+    font-weight: 500;
     color: var(--color-green-text);
   }
 
   .work-hero-info h1 {
     font-size: 2rem;
     line-height: 1.2;
-    margin-bottom: 0.35rem;
+    margin-bottom: 0.25rem;
     letter-spacing: -0.02em;
   }
 
   .work-hero-role {
-    font-size: 1.1rem;
+    font-size: 17px;
     color: var(--color-green-text);
     font-weight: 600;
     margin-bottom: 0.5rem;
@@ -603,8 +603,8 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
   .work-hero-date {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
-    font-size: 0.9rem;
+    gap: 0.5rem;
+    font-size: var(--fs-ui);
     color: var(--text-muted);
   }
 
@@ -614,8 +614,8 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
 
   /* Design section headings: short green bar underneath. */
   .work-h2 {
-    font-size: 1rem;
-    font-weight: 700;
+    font-size: var(--fs-base);
+    font-weight: 500;
     color: var(--text-primary);
     margin: 0 0 0.75rem;
   }
@@ -624,12 +624,12 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
     display: block;
     width: 32px;
     height: 2.5px;
-    border-radius: 2px;
+    border-radius: 6px;
     background: var(--color-green);
-    margin-top: 5px;
+    margin-top: 4px;
   }
   @media (min-width: 1024px) {
-    .work-h2 { font-size: 1.25rem; }
+    .work-h2 { font-size: 20px; }
     .work-h2::after { width: 38px; }
   }
 
@@ -674,7 +674,7 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
   }
 
   .work-position-header h2 {
-    font-size: 1.5rem;
+    font-size: 24px;
     color: var(--text-primary);
     margin-bottom: 0.5rem;
   }
@@ -682,8 +682,8 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
   .work-position-date {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
-    font-size: 0.9rem;
+    gap: 0.5rem;
+    font-size: var(--fs-ui);
     color: var(--text-muted);
   }
 
@@ -699,7 +699,7 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
   .work-description p {
     color: var(--text-secondary);
     line-height: 1.8;
-    font-size: 1.05rem;
+    font-size: 17px;
   }
 
   .work-description p + p,
@@ -712,7 +712,7 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
     padding: 0;
     display: flex;
     flex-direction: column;
-    gap: 0.6rem;
+    gap: 0.5rem;
   }
 
   .work-description li {
@@ -720,7 +720,7 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
     position: relative;
     color: var(--text-secondary);
     line-height: 1.7;
-    font-size: 1rem;
+    font-size: var(--fs-base);
   }
 
 
@@ -747,12 +747,12 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
     position: relative;
     color: var(--text-secondary);
     line-height: 1.7;
-    font-size: 0.95rem;
+    font-size: var(--fs-md);
   }
 
   .work-responsibilities li strong {
     color: var(--text-primary);
-    font-weight: 700;
+    font-weight: 600;
   }
 
 
@@ -769,11 +769,9 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
 
   /* Tech stack: plain label + pill groups under one heading (design). */
   .work-tech-category h3 {
-    font-size: 0.66rem;
+    font-size: var(--fs-xs);
     color: var(--text-muted);
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
+    font-weight: 600;
     margin-bottom: 0.5rem;
   }
 
@@ -782,7 +780,7 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    font-size: 1.15rem;
+    font-size: 18px;
     color: var(--text-primary);
     margin-bottom: 1.25rem;
   }
@@ -819,15 +817,13 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
 
   .work-client-card:hover {
     border-color: var(--color-green);
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-hover);
     color: var(--text-primary);
-  }
+   }
 
   .work-client-card-logo {
     width: 52px;
     height: 52px;
-    border-radius: 14px;
+    border-radius: 12px;
     background: #f5f5f7;
     display: flex;
     align-items: center;
@@ -851,19 +847,19 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
   }
 
   .work-client-card-name {
-    font-weight: 700;
-    font-size: 1.05rem;
+    font-weight: 600;
+    font-size: 17px;
     color: var(--color-green-text);
   }
 
   .work-client-card-title {
-    font-size: 0.9rem;
+    font-size: var(--fs-ui);
     color: var(--text-secondary);
-    margin-top: 0.15rem;
+    margin-top: 0.25rem;
   }
 
   .work-client-card-date {
-    font-size: 0.9rem;
+    font-size: var(--fs-ui);
     color: var(--text-muted);
     margin-top: 0.25rem;
   }
@@ -895,22 +891,19 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
 
   .pn-link:hover {
     border-color: var(--color-green);
-    transform: translateY(-2px);
-  }
+   }
 
   .pn-label {
     display: flex;
     align-items: center;
-    gap: 0.35rem;
-    font-size: 0.9rem;
+    gap: 0.25rem;
+    font-size: var(--fs-ui);
     font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
     color: var(--color-green-text);
   }
 
   .pn-title {
-    font-size: 0.95rem;
+    font-size: var(--fs-md);
     font-weight: 500;
     color: var(--text-primary);
     line-height: 1.35;
@@ -931,12 +924,10 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
     margin-left: 8px;
     background: var(--color-green);
     color: var(--color-on-green);
-    font-size: 0.62rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    padding: 3px 9px;
-    border-radius: 5px;
+    font-size: var(--fs-xs);
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 6px;
     white-space: nowrap;
   }
 
@@ -954,15 +945,15 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
     }
 
     .work-hero-info h1 {
-      font-size: 1.25rem;
+      font-size: 20px;
     }
 
     .work-hero-role {
-      font-size: 0.85rem;
+      font-size: var(--fs-ui);
     }
 
     .work-hero-date {
-      font-size: 0.78rem;
+      font-size: var(--fs-sm);
     }
 
     .work-tech-grid {

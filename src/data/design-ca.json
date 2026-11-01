@@ -53,23 +53,23 @@
     ],
     "foundationsHeading": "Fonaments",
     "cardBlurbs": {
-      "colour": "Un verd de marca, una escala neutra i el token que manté el verd llegible.",
-      "typography": "Un tipus de lletra, una escala basada en rols que baixa un graó segons la pantalla.",
-      "layout": "Tres columnes, punts de ruptura honestos, una escala d'espaiat de quatre píxels.",
-      "shape-elevation": "L'escala de radis, les ombres segons el tema, la línia fina.",
-      "iconography": "Icones de línia a l'estil Feather i símbols de marca sòlids.",
-      "motion": "Transicions curtes i discretes, i l'interruptor de moviment reduït."
+      "colour": "Un verd de marca, una escala neutra i el token que manté el verd llegible",
+      "typography": "Un tipus de lletra, una escala basada en rols que baixa un graó segons la pantalla",
+      "layout": "Tres columnes, punts de ruptura honestos, una escala d'espaiat de quatre píxels",
+      "shape-elevation": "L'escala de radis, les ombres segons el tema, la línia fina",
+      "iconography": "Icones de línia a l'estil Feather i símbols de marca sòlids",
+      "motion": "Transicions curtes i discretes, i l'interruptor de moviment reduït"
     },
     "componentsHeading": "Components",
     "componentBlurbs": {
-      "buttons": "Dos nivells, estats reals i què escriure-hi.",
-      "tags-chips": "Distintius que enuncien un fet, etiquetes que porten a algun lloc.",
-      "cards": "De la targeta base a les targetes de post destacat i de sèrie del blog.",
-      "navigation": "Un sol conjunt de chrome que canvia de forma en tres viewports.",
-      "sheets-overlays": "La primitiva de bottom sheet que hi ha darrere de cada selector.",
-      "article-patterns": "Avisos, codi, taules, sumari: el kit dels textos llargs.",
-      "timeline": "El rail de l'experiència laboral, amb punts de logo i tot.",
-      "media": "Les capçaleres dels posts, el carrusel de fotos, el marc de mòbil i els placeholders."
+      "buttons": "Dos nivells, estats reals i què escriure-hi",
+      "tags-chips": "Distintius que enuncien un fet, etiquetes que porten a algun lloc",
+      "cards": "De la targeta base a les targetes de post destacat i de sèrie del blog",
+      "navigation": "Un sol conjunt de chrome que canvia de forma en tres viewports",
+      "sheets-overlays": "La primitiva de bottom sheet que hi ha darrere de cada selector",
+      "article-patterns": "Avisos, codi, taules, sumari: el kit dels textos llargs",
+      "timeline": "El rail de l'experiència laboral, amb punts de logo i tot",
+      "media": "Les capçaleres dels posts, el carrusel de fotos, el marc de mòbil i els placeholders"
     },
     "contentHeading": "Contingut",
     "contentBlurbs": {
@@ -251,7 +251,7 @@
       }
     ],
     "familyHeading": "Tipus de lletra",
-    "familyBody": "La interfície està composta amb Inter, allotjada de forma pròpia en comptes de carregar-se des d'un servei de fonts perquè el primer pintat no esperi mai una petició de tercers. No hi ha cap tipus de lletra decoratiu ni de títol: el pes i la mida porten la jerarquia. Els títols van a 800, els subtítols i les etiquetes a 700, els botons i l'èmfasi a 600, i el text del cos a 400.",
+    "familyBody": "La interfície està composta amb Inter, allotjada de forma pròpia en comptes de carregar-se des d'un servei de fonts perquè el primer pintat no esperi mai una petició de tercers. No hi ha cap tipus de lletra decoratiu ni de títol: el pes i la mida porten la jerarquia. Els títols i l'èmfasi van a 600, els botons i les etiquetes a 500, i el text del cos a 400.",
     "familyStackNote": "La pila completa recorre a la sans-serif del sistema si Inter no s'ha carregat, de manera que el text sempre és llegible.",
     "scaleHeading": "L'escala",
     "scaleBody": "Les mides són **rols, no casos únics**. La mateixa variable governa cada títol de pàgina, cada capçalera de secció, etcètera. Les tres columnes són el valor d'escriptori i les dues reduccions, aplicades als punts de ruptura de tauleta i mòbil de la pàgina de Disposició.",
@@ -294,7 +294,7 @@
       "proseH2": "Capçalera de secció d'article, amb el subratllat verd."
     },
     "monoHeading": "Monoespai",
-    "monoBody": "Una pila monoespaiada marca tot el que és compost per màquina: línies de metadades i dates, etiquetes i distintius, capçaleres de taula, codi i els petits avanttítols en majúscules. Assenyala «això són dades, no prosa». La pila és SF Mono, Fira Code, Cascadia Code i, després, la monoespaiada del sistema.",
+    "monoBody": "Una pila monoespaiada marca tot el que és compost per màquina: línies de metadades i dates, etiquetes i distintius, capçaleres de taula, codi i els petits avanttítols. Assenyala «això són dades, no prosa». La pila és SF Mono, Fira Code, Cascadia Code i, després, la monoespaiada del sistema.",
     "mappingHeading": "En ús",
     "mappingBody": "On apareix cada rol:",
     "mapping": [
@@ -467,48 +467,28 @@
     },
     "radiusRows": [
       {
-        "radius": "5px",
-        "where": "Xips de codi en línia"
-      },
-      {
         "radius": "6px",
-        "where": "Botó de copiar codi, xips de criteris WCAG"
-      },
-      {
-        "radius": "7px",
-        "where": "Xips d'etiqueta de blog (.post-tag)"
+        "where": "Xips de codi en línia, botó de copiar codi, xips de criteris WCAG, xips d'etiqueta de blog (.post-tag)"
       },
       {
         "radius": "8px",
-        "where": "Botons, distintius (.badge)"
-      },
-      {
-        "radius": "9px",
-        "where": "Miniatures de posts del feed (llista mòbil)"
-      },
-      {
-        "radius": "10px",
-        "where": "Blocs de codi, cites en bloc"
+        "where": "Botons, distintius (.badge), blocs de codi, cites en bloc, miniatures de posts del feed (llista mòbil), cercador, selector d'idioma"
       },
       {
         "radius": "12px",
-        "where": "Targetes, publicacions del feed"
-      },
-      {
-        "radius": "14px",
-        "where": "Superfícies compactes, targetes de taula a mida"
+        "where": "Targetes, publicacions del feed, superfícies compactes, targetes de taula a mida, pestanyes del dock"
       },
       {
         "radius": "16px",
-        "where": "Targeta de publicació principal, targeta de rol per a mòbil"
+        "where": "Targeta de publicació principal, targeta de rol per a mòbil, imatge de capçalera de l'article"
       },
       {
         "radius": "20px",
-        "where": "Fulls inferiors (cantonades superiors)"
+        "where": "Fulls inferiors (cantonades superiors), docks flotants"
       },
       {
-        "radius": "pill",
-        "where": "CTA de portada, píndoles d'idioma, dock"
+        "radius": "50%",
+        "where": "Botons d'icona, discos de logotip, punts del carrusel"
       }
     ],
     "radiusNote": "El xip d'etiqueta i el distintiu queden separats per un píxel, a 7 i 8 píxels. És una petita incoherència que val la pena mantenir a propòsit o bé eliminar; de moment, la documentació informa dels dos tal com són.",
@@ -523,7 +503,6 @@
     },
     "shadowsUsage": {
       "--shadow": "Elevació de targeta antiga, encara a les targetes i les publicacions del feed.",
-      "--shadow-hover": "Elevació antiga en passar-hi per sobre.",
       "--shadow-card": "Elevació de targeta en repòs.",
       "--shadow-lift": "Superfícies elevades i estats de passar-hi per sobre.",
       "--shadow-dock": "El dock de pestanyes flotant.",
@@ -653,8 +632,8 @@
         "value": "0.3s, up 8px"
       },
       {
-        "move": "Elevació en passar-hi per sobre",
-        "value": "up 2px + shadow"
+        "move": "En passar-hi el cursor",
+        "value": "vora a verd, 0.2s"
       },
       {
         "move": "Elasticitat del full",
@@ -755,7 +734,7 @@
     "badgeHeading": "Distintiu",
     "badgeBody": "Metadades estàtiques que no són un enllaç: una tecnologia en una targeta d'experiència laboral, una llengua en una entrada. Fons neutre, radi de 8 píxels, sense efecte en passar-hi el cursor.",
     "tagHeading": "Etiqueta d'entrada",
-    "tagBody": "Un enllaç de taxonomia, amb les cantonades un píxel més tancades que un distintiu. En passar-hi el cursor, tenyeix de verd la vora i el text perquè et porta a algun lloc; un distintiu no ho fa.",
+    "tagBody": "Un enllaç de taxonomia, amb les cantonades dos píxels més tancades que un distintiu. En passar-hi el cursor, tenyeix de verd la vora i el text perquè et porta a algun lloc; un distintiu no ho fa.",
     "rulesHeading": "Quan utilitzar-ho",
     "dos": [
       "Fes servir un distintiu per a un fet que no es pot clicar.",
@@ -773,7 +752,7 @@
   },
   "cards": {
     "seoTitle": "Targetes | Sistema de disseny | Warren de Leon",
-    "seoDescription": "La família de targetes de warrendeleon.com: la targeta base i el post del feed del blog, amb les normes d'enllaç de tota la superfície i d'elevació en passar-hi el cursor.",
+    "seoDescription": "La família de targetes de warrendeleon.com: la targeta base i el post del feed del blog, amb les normes d'enllaç de tota la superfície i del hover.",
     "title": "Targetes",
     "intro": "Una targeta agrupa una petita unitat de contingut darrere d'una vora fina i una ombra suau. El post del feed del blog és la targeta fent la seva feina més habitual.",
     "toc": [
@@ -835,17 +814,17 @@
       }
     ],
     "baseHeading": "Targeta base",
-    "baseBody": "Una superfície arrodonida de 12 píxels sobre el fons de la targeta, emmarcada per una línia fina i elevada per una ombra suau. En passar-hi el cursor, s'eleva una mica més. És l'estructura sobre la qual es construeix gairebé qualsevol altra targeta.",
+    "baseBody": "Una superfície arrodonida de 12 píxels sobre el fons de la targeta, emmarcada per una línia fina i elevada per una ombra suau. En passar-hi el cursor, la vora es torna verda. És l'estructura sobre la qual es construeix gairebé qualsevol altra targeta.",
     "feedHeading": "Post del feed",
     "feedBody": "La targeta del llistat del blog: el component FeedPostCard real, aquí amb un marcador de posició on va la imatge hero. A escriptori és una miniatura al costat d'un títol, una línia de metadades i un resum de dues línies; en mòbils es replega en una fila compacta. Sense art, un post del feed es marca `data-no-thumb` i passa a una columna, perquè el cos mai quedi al costat d'una pista d'imatge buida.",
-    "wholeLinkNote": "Tota la targeta és un únic enllaç, no pas un enllaç al títol amb un «llegeix-ne més» a part. En passar-hi el cursor, s'eleva la targeta i el títol es torna verd alhora.",
+    "wholeLinkNote": "Tota la targeta és un únic enllaç, no pas un enllaç al títol amb un «llegeix-ne més» a part. En passar-hi el cursor, la vora i el títol es tornen verds alhora.",
     "rosterHeading": "Índex de publicacions",
     "rosterBody": "El germà dens del post del feed: una fila de línia fina per article (data en mono, títol, sèrie, temps de lectura), agrupades sota un marcador d'any en mono. Una targeta de feed ven un article; l'índex demostra una obra, així que l'art queda fora del flux. Amb punter en amples d'escriptori, passar per una fila fa aparèixer l'art del post com una petita previsualització girada; en tàctil o amb moviment reduït només hi ha les files. Una implementació, les classes `roster`; corre a la pàgina about i mai es pagina.",
     "rulesHeading": "Quan utilitzar-ho",
     "dos": [
       "Fes que tota la targeta sigui un únic enllaç quan apunti a un sol lloc.",
       "Dona la targeta destacada més gran només a l'entrada més recent.",
-      "Deixa que l'elevació en passar-hi el cursor i el títol verd es moguin alhora."
+      "Deixa que la vora verda i el títol verd canviïn alhora."
     ],
     "donts": [
       "Posar diversos enllaços que competeixen dins d'una mateixa superfície de targeta.",
@@ -873,7 +852,7 @@
     "statbandHeading": "Banda de xifres",
     "statbandBody": "Una línia mono de xifres comptades entre dues línies fines: articles, sèries, minuts de lectura. Xifres en verd, etiquetes apagades. Cada número es deriva del contingut en compilar, mai s'escriu a mà, així que la banda no pot desviar-se del que el lloc realment conté.",
     "pnHeading": "Fitxes anterior / següent",
-    "pnBody": "Dues fitxes tintades al peu d’una pàgina de detall: una etiqueta verda de direcció en majúscules i el títol de la destinació, amb la fitxa següent alineada a la dreta. Els articles i les pàgines d’empresa comparteixen les classes `pn-nav`; al mòbil les fitxes s’apilen.",
+    "pnBody": "Dues fitxes tintades al peu d’una pàgina de detall: una etiqueta verda de direcció i el títol de la destinació, amb la fitxa següent alineada a la dreta. Els articles i les pàgines d’empresa comparteixen les classes `pn-nav`; al mòbil les fitxes s’apilen.",
     "homeBlogNote": "La portada compon a més dues targetes a mida amb aquestes peces: una targeta de sèrie en curs amb la seva barra de progrés al costat de l’últim post. Al mòbil totes dues cedeixen el lloc a les files estàndard del feed."
   },
   "navigation": {
@@ -1201,7 +1180,7 @@
     "compareHeading": "Columnes comparades",
     "compareBody": "Dues columnes amb vora, l’afavorida coronada en verd i l’altra en neutre: què es tradueix davant de què es conserva, què dona una biblioteca davant del que costa. Les classes `compare`, disponibles per als articles.",
     "minitableHeading": "Taula senzilla",
-    "minitableBody": "La taula lleugera d’aquesta documentació: una franja de capçalera en mono majúscules sobre el tint de distintiu, separadors molt fins i una targeta arrodonida amb desplaçament. Per a dades de token i valor que caben en tres o quatre columnes; el que és més ample pertany als patrons de taula a mida de dalt. Les classes `table-mini`.",
+    "minitableBody": "La taula lleugera d’aquesta documentació: una franja de capçalera en mono sobre el tint de distintiu, separadors molt fins i una targeta arrodonida amb desplaçament. Per a dades de token i valor que caben en tres o quatre columnes; el que és més ample pertany als patrons de taula a mida de dalt. Les classes `table-mini`.",
     "listsHeading": "Separadors i llistes de punts",
     "listsBody": "Una regla horitzontal en un article es dibuixa com una barra verda curta i centrada, el separador de secció. I la llista de punts verds, el pic de les descripcions de rol i la pàgina de reserves, està disponible per als articles com a `dot-list`.",
     "codeFilenameNote": "Un bloc de codi pot portar a més una capçalera amb la ruta del fitxer: una franja mono sobre el codi que anomena el fitxer al qual pertany. Al mòbil, un tercer control s’uneix a Copiar i Expandir: Ajustar, que plega les línies llargues en comptes de desplaçar-les.",
@@ -1242,7 +1221,7 @@
       }
     ],
     "carouselHeading": "Carrusel",
-    "carouselBody": "El carrusel de fotos de l'hero de la pàgina d'inici, renderitzat en viu: fletxes i un comptador al marc, una fila de punts a sota a partir de 700 píxels (el punt actiu s'estira fins a fer de píndola), lliscament tàctil, i reproducció automàtica que respecta la reducció de moviment i es pausa amb el control del costat dels punts. En un mòbil els punts deixen pas a un títol superposat sobre la foto.",
+    "carouselBody": "El carrusel de fotos de l'hero de la pàgina d'inici, renderitzat en viu. Per sota de 1024 píxels, un títol superposat, fletxes i un comptador se situen sobre la foto, perquè són els únics controls a part del lliscament. A partir de 1024 píxels la foto queda neta i una fila de punts a sota (el punt actiu s'estira fins a fer de píndola) porta la navegació, amb el control de pausa al costat dels punts. La reproducció automàtica respecta la reducció de moviment.",
     "carouselCaption": "El component HeroCarousel real.",
     "deviceHeading": "Marc de dispositiu",
     "deviceBody": "Les captures d'app als articles van dins d'un marc de mòbil pla dibuixat amb CSS: un carril del verd de la marca, un bisell negre fi, botons laterals dibuixats just fora del carril i una ombra que s'adapta al tema. Es manté fidel a l'estètica plana del blog en lloc d'un render fotorealista.",
@@ -1264,11 +1243,11 @@
     "heroCaption": "Una capçalera real: uns quants colors de la paleta compartida sobre el fons de la seva sèrie.",
     "heroMore": "La paleta i els fons per sèrie estan documentats amb la resta del sistema de color a",
     "heroMoreLink": "la pàgina de Color",
-    "heroPageNote": "A la pàgina d’un article, la capçalera reposa sobre una còpia ampliada i desenfocada d’ella mateixa, una banda de fons que s’adapta a qualsevol proporció; el mòbil treu el desenfocament i mostra la imatge tal qual. Les captures altes a la prosa es dibuixen a mitja amplada, amb un topall de 340 píxels, perquè una imatge amb forma de telèfon mai domini el text."
+    "heroPageNote": "A la pàgina d’un article, la capçalera es presenta com una targeta emmarcada amb cantonades de 16 píxels sobre el tint de la mateixa banda de capçalera, perquè la il·lustració mai s’estiri més enllà de les seves vores; el mòbil la mostra a tota l’amplada i tal qual. Les captures altes a la prosa es dibuixen a mitja amplada, amb un topall de 340 píxels, perquè una imatge amb forma de telèfon mai domini el text."
   },
   "timeline": {
     "seoTitle": "Cronologia | Sistema de disseny | Warren de Leon",
-    "seoDescription": "La cronologia d'experiència laboral de warrendeleon.com: un carril vertical de punts de logotip i targetes, amb una etiqueta de «Recent» i una escala de punts per pantalla.",
+    "seoDescription": "La cronologia d'experiència laboral de warrendeleon.com: un carril vertical de punts de logotip i targetes, amb una etiqueta de càrrec actual i una escala de punts per pantalla.",
     "title": "Cronologia",
     "intro": "El rail d'experiència laboral: una línia vertical amb un logo d'empresa a cada parada i una targeta al costat de cada logo. A sota hi ha el component real alimentat amb entrades de mostra; a la pàgina real porta l'historial de veritat.",
     "toc": [
@@ -1287,12 +1266,12 @@
     ],
     "specimenHeading": "El carril",
     "anatomyHeading": "Anatomia",
-    "anatomyBody": "Un cercle de logotip se situa al carril a cada empresa, amb un anell verd: 120 píxels a l'escriptori, 92 en una tauleta, 48 en un telèfon. Una etiqueta verda de «Recent» corona la part superior. Cada targeta porta l'empresa en verd, un interval de dates monoespaiat, el càrrec, un breu resum i una fila de xips de tecnologia; un xebró indica que és un enllaç. En un telèfon, la targeta es compacta a logotip, empresa, càrrec i data.",
+    "anatomyBody": "Un cercle de logotip se situa al carril a cada empresa, amb un anell verd: 120 píxels a l'escriptori, 92 en una tauleta, 48 en un telèfon. Una etiqueta verda corona la part superior mentre el càrrec més recent continua vigent. Cada targeta porta l'empresa en el color de text principal, verd en passar-hi el cursor, un interval de dates monoespaiat, el càrrec, un breu resum i una fila de xips de tecnologia; un xebró indica que és un enllaç. En un telèfon, la targeta es compacta a logotip, empresa, càrrec i data.",
     "detailNote": "A la pàgina pròpia d'una empresa, el punt del logotip ancora el títol de la pàgina directament; és l'únic lloc on una capçalera de pàgina prescindeix de la seva barra verda, perquè el punt ja el marca.",
     "rulesHeading": "Quan utilitzar-ho",
     "dos": [
       "Fes servir la cronologia per a una seqüència d'entrades datades en un sol carril.",
-      "Mantén la més recent a dalt, sota l'etiqueta de «Recent».",
+      "Mantén la més recent a dalt.",
       "Deixa que cada targeta sigui un únic enllaç a l'entrada completa."
     ],
     "donts": [
@@ -1445,7 +1424,7 @@
     ],
     "crossHeading": "Enllaços creuats",
     "crossBody1": "Els posts s’apunten entre si amb llibertat: una frase que esmenta el post del refresc de tokens hi enllaça, amb el text de l’enllaç anomenant la destinació com més amunt. Els enllaços poden fins i tot apuntar a posts que encara no han sortit. Un enllaç a un post sense publicar es **mostra com a text pla**, així que res no dona mai un 404, i aquelles paraules es converteixen soles en enllaç quan la destinació es publica. Les referències endavant s’escriuen una vegada i es resolen soles.",
-    "crossBody2": "Cada post pot triar a mà fins a tres posts relacionats; els que no trien cauen a les etiquetes compartides. Una prestatgeria de lectures addicionals ho completa amb posts més discrets que el lector probablement no coneix, amb un topall de nou en total, perquè continuï sent una recomanació i no un arxiu.",
+    "crossBody2": "Cada post pot triar a mà fins a tres posts relacionats; els que no trien cauen a les etiquetes compartides. Una prestatgeria de lectures addicionals ho completa amb posts més discrets que el lector probablement no coneix, amb un topall de nou en total, perquè continuï sent una recomanació i no un arxiu. Els posts d'una sèrie no la mostren: la tira de parts i els enllaços anterior i següent ja indiquen el camí.",
     "crossBody3": "Dins d’una sèrie, anterior i següent es queden dins de la sèrie: la part cinc apunta a les parts quatre i sis, mai a un post sense relació que es va publicar al costat. Només als extrems d’una sèrie les fletxes cauen al post veí per data.",
     "sentencesHeading": "Frases",
     "sentencesBody1": "La frase per defecte posa primer el subjecte, després el verb, després l’objecte, i para. La majoria de frases del lloc es construeixen així a propòsit: l’escriptura serveix quatre idiomes, i molts lectors la llegeixen en una llengua que no és la seva. Una frase plana no els demana res extra; la construcció enginyosa es reserva per al moment de cada secció on l’argument arriba al punt més alt.",

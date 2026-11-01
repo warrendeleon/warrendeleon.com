@@ -294,9 +294,9 @@ const demoDesc =
 
 <style>
   .ds-card-demo { max-width: 360px; }
-  .ds-card-demo strong { display: block; margin-bottom: 0.4rem; color: var(--text-primary); }
-  .ds-card-demo p { margin: 0; font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; }
-  .ds-btn-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.8rem; }
+  .ds-card-demo strong { display: block; margin-bottom: 0.5rem; color: var(--text-primary); }
+  .ds-card-demo p { margin: 0; font-size: var(--fs-ui); color: var(--text-secondary); line-height: 1.5; }
+  .ds-btn-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
   .ds-feed-demo { width: 100%; max-width: 560px; }
   /* Inside a narrow guidance stage the desktop feed grid (240px thumb column)
      cannot fit; force the site's own compact phone variant regardless of the
@@ -304,8 +304,8 @@ const demoDesc =
   .ds-feed-compact :global(.feed-post) {
     display: flex;
     gap: 12px;
-    padding: 10px;
-    border-radius: 14px;
+    padding: 12px;
+    border-radius: 12px;
   }
   .ds-feed-compact :global(.feed-post-thumb) {
     width: 96px;
@@ -313,7 +313,7 @@ const demoDesc =
     min-height: 0;
     aspect-ratio: auto;
     flex-shrink: 0;
-    border-radius: 9px;
+    border-radius: 8px;
     overflow: hidden;
   }
   .ds-feed-compact :global(.feed-post-body) {
@@ -321,7 +321,7 @@ const demoDesc =
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 3px;
+    gap: 4px;
     padding: 0;
   }
   .ds-feed-compact :global(.feed-post-desc) { display: none; }
@@ -331,8 +331,8 @@ const demoDesc =
   .ds-author-demo :global(.author-card) { margin-top: 0; }
   .ds-role-demo { width: 100%; max-width: 560px; }
   .ds-role-letter {
-    font-size: 1.5rem;
-    font-weight: 700;
+    font-size: 24px;
+    font-weight: 500;
     color: var(--color-green-text);
   }
   .ds-frames {
@@ -346,24 +346,24 @@ const demoDesc =
   .ds-lead-mock {
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: 8px;
     width: 100%;
     max-width: 220px;
   }
   .ds-lead-big {
     height: 64px;
-    border-radius: 10px;
+    border-radius: 8px;
     border: 1px solid var(--border-color);
     background: var(--badge-bg);
   }
   .ds-lead-row {
     height: 26px;
-    border-radius: 7px;
+    border-radius: 6px;
     border: 1px solid var(--border-color);
     background: var(--bg-card);
   }
   .ds-iconcard-demo { width: 280px; }
-  .ds-card-blurb { font-size: 0.88rem; line-height: 1.5; color: var(--text-secondary); }
+  .ds-card-blurb { font-size: var(--fs-ui); line-height: 1.5; color: var(--text-secondary); }
   .ds-ctaband-demo, .ds-pn-demo { width: 100%; }
   .ds-pn-demo { margin-top: 0; }
 </style>
