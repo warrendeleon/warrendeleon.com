@@ -133,7 +133,7 @@ if (mounted) {
   const track = (event: string, extra: Record<string, unknown> = {}) => {
     if (typeof t !== 'function') return;
     const a = attribution();
-    t(event, { locale: LOCALE, source: a.source, medium: a.medium, from: a.content || '', ...extra });
+    t(event, { locale: LOCALE, source: a.source, medium: a.medium, ...(a.campaign ? { campaign: a.campaign } : {}), from: a.content || '', ...extra });
   };
 
   // ---- the stub and the steps ------------------------------------------
