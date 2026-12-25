@@ -1,6 +1,6 @@
 {
-  "role": "Software Engineering Manager",
-  "profile": "Engineering Manager con más de diez años en el ámbito móvil, especializado en React Native a gran escala. Recientemente lideré la plataforma móvil de la nueva aplicación de Hargreaves Lansdown y dirigí dos squads en el SAFe Release Train de Sky. Combino la dirección técnica práctica con la faceta humana del liderazgo: contratar, formar y hacer crecer a los ingenieros hasta convertirlos en profesionales seguros e independientes.",
+  "role": "Principal Engineer",
+  "profile": "Principal Engineer y antes Engineering Manager. Más de diez años de ingeniería de software en el ámbito móvil, especializado en React Native a gran escala. Gestiono ingenieros desde 2023. En News UK tengo a mi cargo a nueve desarrolladores y trabajo directamente en su plataforma de tecnología publicitaria. Anteriormente lideré la plataforma móvil de la nueva aplicación de Hargreaves Lansdown y dirigí dos squads en el SAFe Release Train de Sky. Combino la dirección técnica práctica con la faceta humana del liderazgo: contratar, formar y hacer crecer a los ingenieros hasta convertirlos en profesionales seguros e independientes.",
   "contact": {
     "email": "hi@warrendeleon.com",
     "phone": "+447510084239",
@@ -10,6 +10,18 @@
     "github": "github.com/warrendeleon"
   },
   "experience": [
+    {
+      "company": "News UK",
+      "role": "Principal Engineer — Commercial Technology",
+      "dates": "Sep 2026 – Presente",
+      "summary": "Principal Engineer en Commercial Technology para la plataforma de tecnología publicitaria que hay detrás de 22 sitios web y 4 apps de marcas de News UK como The Times, Times Radio, Virgin Radio UK y talkSPORT, con los nueve desarrolladores del equipo a mi cargo.",
+      "bullets": [
+        "Tengo a mi cargo a nueve desarrolladores, establecí una línea base de entrega con informes individuales al incorporarme y hago la criba de CVs en los procesos de selección, decidiendo con el recruiter quién pasa a la primera entrevista.",
+        "Reforcé las herramientas de release, migré varios repositorios de **Node 20 a Node 26** y creé herramientas compartidas para el equipo: un bot de Slack para pull requests, una wiki y un sitio de documentación de ingeniería y un plugin de revisión de código para GitHub Copilot.",
+        "Lideré una auditoría de código asistida por agentes de IA en **nueve repositorios** (un backlog de **81 tickets**) y publiqué funcionalidades de subasta y de configuración de partners en varias marcas, además de correcciones de consentimiento y privacidad."
+      ],
+      "tech": "TypeScript · Redux-Saga · Webpack · Prebid.js · Jest · Playwright · CircleCI · AWS"
+    },
     {
       "company": "Hargreaves Lansdown",
       "role": "Engineering Manager — Mobile Platform",
@@ -25,52 +37,22 @@
     {
       "company": "Sky",
       "role": "Software Engineering Manager",
-      "dates": "Jan 2023 – Dec 2025",
+      "dates": "Oct 2023 – Dec 2025",
       "summary": "Dirigí dos squads de ingeniería dentro del SAFe Release Train Join, Onboard & Engage, parte del portfolio Cross-Product Sales Experience de Sky, abarcando la responsabilidad de entrega, la supervisión técnica, la gestión de personas y la colaboración interfuncional.",
       "bullets": [
         "Gestioné a **10+ ingenieros** (de plantilla, contratados y junior) mediante 1:1 periódicos, feedback, mentoría y planes de desarrollo.",
         "Impulsé la planificación de PI, las sincronizaciones del ART y la alineación del roadmap, guiando la arquitectura tanto del stack de React Native como del de web.",
         "Desarrollé a varios ingenieros junior desde la incorporación como graduados hasta la promoción y la entrega autónoma."
-      ],
-      "subRole": {
-        "role": "Senior React Native Engineer",
-        "dates": "Jan 2023 – Oct 2023",
-        "summary": "Construí los nuevos flujos de eSIM en React Native (activación, instalación, conversión, reinstalación) para dispositivos solo eSIM, y mentoricé a desarrolladores junior y de nivel medio.",
-        "tech": "TypeScript · React Native · Apollo GraphQL · Redux Toolkit · WebdriverIO · CircleCI"
-      }
+      ]
     }
   ],
-  "experienceCompact": [
-    {
-      "company": "Stadion",
-      "role": "Lead React Native Developer",
-      "dates": "Sep 2022 – Nov 2022",
-      "summary": "Lideré el equipo que construyó la app Fifth Stand del Chelsea FC: mentoricé a los desarrolladores, definí los requisitos con el cliente y realicé POCs para validar nuevas funcionalidades.",
-      "tech": "TypeScript · React Native · Redux Toolkit · Detox · CircleCI"
-    },
-    {
-      "company": "Candide",
-      "role": "Senior Software Engineer",
-      "dates": "Apr 2022 – Jul 2022",
-      "summary": "Construí las nuevas apps de React Native para Babylonstoren y The Newt.",
-      "tech": "TypeScript · React Native · Redux Toolkit · Detox · CircleCI"
-    },
-    {
-      "company": "xDesign",
-      "role": "Lead React Native Developer",
-      "dates": "Sep 2021 – Apr 2022",
-      "summary": "Lideré un equipo de NodeJS / ReactJS / React Native para FanDuel y levanté el TPV en tablet de Zonal hasta un **MVP en 4 meses**, además de dar forma a la práctica de React Native de xDesign.",
-      "tech": "TypeScript · React Native · ReactJS · Redux · RxJS · Detox · Bitrise"
-    },
-    {
-      "company": "Concentrix TigerSpike",
-      "role": "Senior Software Engineer",
-      "dates": "Apr 2021 – Sep 2021",
-      "summary": "Lideré un squad de transformación que migró las apps Priority Pass, Mastercard Airport Experience y LoungeKey de iOS/Android nativo a React Native.",
-      "tech": "TypeScript · React Native · Redux Toolkit · Bitrise"
-    }
-  ],
+  "experienceCompact": [],
   "earlier": [
+    { "company": "Sky", "role": "Senior React Native Engineer", "stack": "", "dates": "Jan 2023 – Oct 2023" },
+    { "company": "Stadion", "role": "Lead React Native Developer", "stack": "", "dates": "Sep 2022 – Nov 2022" },
+    { "company": "Candide", "role": "Senior Software Engineer", "stack": "", "dates": "Apr 2022 – Jul 2022" },
+    { "company": "xDesign", "role": "Lead React Native Developer", "stack": "", "dates": "Sep 2021 – Apr 2022" },
+    { "company": "Concentrix TigerSpike", "role": "Senior Software Engineer", "stack": "", "dates": "Apr 2021 – Sep 2021" },
     { "company": "OpenHealth Group", "role": "Senior Software Engineer", "stack": "React Native", "dates": "Nov 2020 – Apr 2021" },
     { "company": "BP", "role": "Senior Software Engineer", "stack": "React Native platform", "dates": "Nov 2019 – May 2020" },
     { "company": "Shell", "role": "Software Engineer", "stack": "React Native", "dates": "Nov 2018 – Nov 2019" },

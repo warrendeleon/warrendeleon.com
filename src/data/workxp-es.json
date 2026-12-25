@@ -1,5 +1,38 @@
 [
   {
+    "id": "e7f222de-73ba-4953-b6f3-3bde1f382c53",
+    "company": "News UK",
+    "logo": "/images/logos/news-uk.svg",
+    "positions": [
+      {
+        "id": "bda4a19f-dfd6-45e2-831b-ae1db40430e9",
+        "title": "Principal Engineer — Commercial Technology",
+        "startDate": "2026-09",
+        "endDate": "",
+        "description": "Principal Engineer en el área de Commercial Technology de News UK, donde lidero a los desarrolladores que construyen la plataforma propia de tecnología publicitaria que hay detrás de 22 sitios web y 4 apps de las marcas de News UK, entre ellas The Times, Times Radio, Virgin Radio UK y talkSPORT, y soy su responsable directo. El puesto combina el liderazgo de personas con la dirección técnica práctica. Londres, híbrido.",
+        "responsibilities": [
+          "Liderazgo de Personas: Gestiono directamente a los desarrolladores del equipo, de web e iOS, y lo compagino con trabajo práctico de ingeniería.",
+          "Contratación: Hago la criba de CVs y decido con el recruiter qué candidatos pasan a entrevista.",
+          "Dirección Técnica: Lidero la dirección técnica de la plataforma y audito el código para detectar y priorizar lo que hay que arreglar.",
+          "Estándares de Ingeniería: Soy responsable de las prácticas de código, testing y releases, incluidas las herramientas de release, las actualizaciones de runtime y la accesibilidad.",
+          "Herramientas del Equipo: Construyo las herramientas con las que trabaja el equipo: automatización de pull requests en Slack, la wiki y el sitio de documentación de ingeniería y la revisión de código compartida asistida por IA.",
+          "Funcionalidades Multimarca: Publico funcionalidades publicitarias que se construyen una sola vez y se configuran marca por marca, con el consentimiento y la privacidad integrados."
+        ],
+        "technologies": {
+          "languages": ["TypeScript"],
+          "frameworks": ["Redux-Saga", "Prebid.js"],
+          "testing": {
+            "unit": ["Jest"],
+            "e2e": ["Playwright"]
+          },
+          "tools": ["Webpack", "AWS"],
+          "ci": ["CircleCI"],
+          "methodology": null
+        }
+      }
+    ]
+  },
+  {
     "id": "c8a1d2e3-f4b5-6789-abcd-0123456789ab",
     "company": "Hargreaves Lansdown",
     "logo": "/images/logos/hl.svg",

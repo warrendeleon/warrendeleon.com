@@ -682,6 +682,13 @@ h4 { font-size: var(--fs-h4); }
   object-fit: contain;
 }
 
+/* Wide wordmarks use more of the circle. */
+.current-role-logo img[src$="/news-uk.svg"],
+.current-role-logo img[src$="/stadion.svg"] {
+  width: 88%;
+  height: auto;
+}
+
 .current-role-content h3 {
   color: var(--color-green-text);
   font-size: 20px;

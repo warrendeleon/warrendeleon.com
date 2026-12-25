@@ -22,7 +22,11 @@ export const personNode = {
   '@id': PERSON_ID,
   name: 'Warren de Leon',
   alternateName: ['Warren de Leon Ofalla', 'Warren de Leon LTD', 'warren_deleon', 'warrendeleon', 'warren.deleon'],
-  jobTitle: 'Software Engineering Manager',
+  jobTitle: 'Principal Engineer',
+  worksFor: {
+    '@type': 'Organization',
+    name: 'News UK',
+  },
   url: SITE_URL,
   image: `${SITE_URL}/images/warren-deleon-headshot.webp`,
   // The author page: the one page that is about him and lists everything he

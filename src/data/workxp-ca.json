@@ -1,5 +1,38 @@
 [
   {
+    "id": "e7f222de-73ba-4953-b6f3-3bde1f382c53",
+    "company": "News UK",
+    "logo": "/images/logos/news-uk.svg",
+    "positions": [
+      {
+        "id": "bda4a19f-dfd6-45e2-831b-ae1db40430e9",
+        "title": "Principal Engineer — Commercial Technology",
+        "startDate": "2026-09",
+        "endDate": "",
+        "description": "Principal Engineer a Commercial Technology de News UK, on lidero i gestiono directament els desenvolupadors que construeixen la plataforma interna de tecnologia publicitària que hi ha darrere de 22 llocs web i 4 apps de les marques de News UK, entre les quals The Times, Times Radio, Virgin Radio UK i talkSPORT. El càrrec combina el lideratge de persones amb la direcció tècnica pràctica. Londres, híbrid.",
+        "responsibilities": [
+          "Lideratge de Persones: Gestiono directament els desenvolupadors de l'equip, tant de web com d'iOS, i alhora faig feina d'enginyeria.",
+          "Contractació: Reviso els CV i decideixo amb qui porta la selecció quins candidats passen a l'entrevista.",
+          "Direcció Tècnica: Lidero la direcció tècnica de la plataforma i audito el codi per detectar i prioritzar el que cal arreglar.",
+          "Estàndards d'Enginyeria: Soc responsable de les pràctiques de codi, testing i publicació, incloses les eines de release, les actualitzacions de runtime i l'accessibilitat.",
+          "Eines d'Equip: Construeixo les eines amb què treballa l'equip: l'automatització de pull requests a Slack, la wiki i el web de documentació d'enginyeria, i la revisió de codi compartida assistida per IA.",
+          "Funcionalitats Multimarca: Publico funcionalitats publicitàries que es construeixen una sola vegada i es configuren marca per marca, amb el consentiment i la privacitat integrats."
+        ],
+        "technologies": {
+          "languages": ["TypeScript"],
+          "frameworks": ["Redux-Saga", "Prebid.js"],
+          "testing": {
+            "unit": ["Jest"],
+            "e2e": ["Playwright"]
+          },
+          "tools": ["Webpack", "AWS"],
+          "ci": ["CircleCI"],
+          "methodology": null
+        }
+      }
+    ]
+  },
+  {
     "id": "c8a1d2e3-f4b5-6789-abcd-0123456789ab",
     "company": "Hargreaves Lansdown",
     "logo": "/images/logos/hl.svg",

@@ -1,5 +1,38 @@
 [
   {
+    "id": "e7f222de-73ba-4953-b6f3-3bde1f382c53",
+    "company": "News UK",
+    "logo": "/images/logos/news-uk.svg",
+    "positions": [
+      {
+        "id": "bda4a19f-dfd6-45e2-831b-ae1db40430e9",
+        "title": "Principal Engineer — Commercial Technology",
+        "startDate": "2026-09",
+        "endDate": "",
+        "description": "Principal Engineer sa Commercial Technology sa News UK, namumuno at line manager ng mga developer na bumubuo sa in-house advertising technology platform sa likod ng 22 website at 4 na app sa mga brand ng News UK, kabilang ang The Times, Times Radio, Virgin Radio UK at talkSPORT. Pinagsasama ng role ang people leadership at hands-on na teknikal na direksyon. London, hybrid.",
+        "responsibilities": [
+          "People Leadership: Line manager ako ng mga developer ng team, sa web at iOS, kasabay ng hands-on na engineering.",
+          "Hiring: Sina-screen ko ang mga CV at nagpapasya kami ng recruiter kung aling mga kandidato ang tutuloy sa interview.",
+          "Technical Direction: Pinamumunuan ko ang teknikal na direksyon ng platform, at ina-audit ang codebase para mahanap at ma-prioritise ang kailangang ayusin.",
+          "Engineering Standards: Hawak ko ang coding, testing at release practice, kabilang ang release tooling, runtime upgrades at accessibility.",
+          "Team Tooling: Binubuo ko ang mga tool na ginagamit ng team: pull request automation sa Slack, ang engineering wiki at documentation site, at shared na AI-assisted code review.",
+          "Multi-brand Features: Nagsi-ship ako ng mga advertising feature na isang beses binubuo at kino-configure kada brand, na may built-in na consent at privacy."
+        ],
+        "technologies": {
+          "languages": ["TypeScript"],
+          "frameworks": ["Redux-Saga", "Prebid.js"],
+          "testing": {
+            "unit": ["Jest"],
+            "e2e": ["Playwright"]
+          },
+          "tools": ["Webpack", "AWS"],
+          "ci": ["CircleCI"],
+          "methodology": null
+        }
+      }
+    ]
+  },
+  {
     "id": "c8a1d2e3-f4b5-6789-abcd-0123456789ab",
     "company": "Hargreaves Lansdown",
     "logo": "/images/logos/hl.svg",

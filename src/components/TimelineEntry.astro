@@ -118,6 +118,13 @@ const chips = tech ? [...(tech.languages ?? []), ...(tech.frameworks ?? [])].sli
     object-fit: contain;
   }
 
+  /* Wide wordmarks use more of the circle. */
+  .timeline-logo img[src$="/news-uk.svg"],
+  .timeline-logo img[src$="/stadion.svg"] {
+    width: 88%;
+    height: auto;
+  }
+
   .timeline-logo-fallback {
     font-size: 1.8rem;
     font-weight: 500;

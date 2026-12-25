@@ -1,5 +1,38 @@
 [
   {
+    "id": "e7f222de-73ba-4953-b6f3-3bde1f382c53",
+    "company": "News UK",
+    "logo": "/images/logos/news-uk.svg",
+    "positions": [
+      {
+        "id": "bda4a19f-dfd6-45e2-831b-ae1db40430e9",
+        "title": "Principal Engineer — Commercial Technology",
+        "startDate": "2026-09",
+        "endDate": "",
+        "description": "Principal Engineer in Commercial Technology at News UK, leading and line-managing the developers who build the in-house advertising technology platform behind 22 websites and 4 apps across News UK's brands, including The Times, Times Radio, Virgin Radio UK and talkSPORT. The role pairs people leadership with hands-on technical direction. London, hybrid.",
+        "responsibilities": [
+          "People Leadership: Line-manage the team's developers, across web and iOS, alongside hands-on engineering.",
+          "Hiring: Screen CVs and decide with the recruiter which candidates go forward to interview.",
+          "Technical Direction: Lead technical direction for the platform, and audit the codebase to find and prioritise what needs fixing.",
+          "Engineering Standards: Own coding, testing and release practice, including release tooling, runtime upgrades and accessibility.",
+          "Team Tooling: Build the tools the team works with: pull request automation in Slack, the engineering wiki and documentation site, and shared AI-assisted code review.",
+          "Multi-brand Features: Ship advertising features that are built once and configured brand by brand, with consent and privacy built in."
+        ],
+        "technologies": {
+          "languages": ["TypeScript"],
+          "frameworks": ["Redux-Saga", "Prebid.js"],
+          "testing": {
+            "unit": ["Jest"],
+            "e2e": ["Playwright"]
+          },
+          "tools": ["Webpack", "AWS"],
+          "ci": ["CircleCI"],
+          "methodology": null
+        }
+      }
+    ]
+  },
+  {
     "id": "c8a1d2e3-f4b5-6789-abcd-0123456789ab",
     "company": "Hargreaves Lansdown",
     "logo": "/images/logos/hl.svg",

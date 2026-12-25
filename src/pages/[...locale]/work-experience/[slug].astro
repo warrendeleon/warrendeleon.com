@@ -580,6 +580,13 @@ const metaDescription = truncateAtWord(metaBlurb ? `${metaLead} ${metaBlurb}` : 
     object-fit: contain;
   }
 
+  /* Wide wordmarks use more of the circle. */
+  .work-hero-logo img[src$="/news-uk.svg"],
+  .work-hero-logo img[src$="/stadion.svg"] {
+    width: 88%;
+    height: auto;
+  }
+
   .work-hero-logo-fallback {
     font-size: 2.2rem;
     font-weight: 500;
