@@ -3,6 +3,7 @@
 // Chrome (see scripts/generate-cv-pdfs.sh). Run after the CV copy changes so the
 // downloadable PDFs stay in sync with the web CV.
 import { readFileSync, writeFileSync } from 'node:fs';
+import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -12,21 +13,27 @@ const LOCALES = ['en', 'es', 'ca', 'tl'];
 const headshot = readFileSync(join(root, 'public/images/warren-deleon-headshot.jpg')).toString('base64');
 const avatar = `data:image/jpeg;base64,${headshot}`;
 
+// Static font files, embedded so Chrome writes selectable TrueType text. A
+// variable web font is written as Type 3, which breaks words in some PDF readers.
+const fontFace = (family, weight, file, format) =>
+  `@font-face { font-family:'${family}'; font-style:normal; font-weight:${weight}; src:url(data:font/${format};base64,${readFileSync(file).toString('base64')}) format('${format === 'ttf' ? 'truetype' : format}'); }`;
+const FONTS = [
+  ...[400, 500, 600, 700, 800].map((w) =>
+    fontFace('Inter', w, join(root, `public/fonts/inter-latin-${w}-normal.woff2`), 'woff2')),
+  fontFace('JetBrains Mono', 400, join(homedir(), 'Library/Fonts/JetBrainsMono-Regular.ttf'), 'ttf'),
+].join('\n');
+
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // Keep inline <strong> from **bold** markers; escape everything else.
 const rich = (s = '') =>
   esc(s).replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
 
-const labelsFor = (loc) => {
-  const cv = JSON.parse(readFileSync(join(root, `src/i18n/${loc}.json`), 'utf8')).cv;
-  return {
-    profile: cv.profile,
-    experience: cv.experience,
-    earlierCareer: cv.earlierCareer,
-    skills: cv.skills,
-    education: cv.education,
-    languages: cv.languages,
-  };
+// Section headings. These are only used by the PDF, so they live here.
+const LABELS = {
+  en: { profile: 'Profile', experience: 'Experience', earlierCareer: 'Earlier career', skills: 'Skills', education: 'Education', languages: 'Languages' },
+  es: { profile: 'Perfil', experience: 'Experiencia', earlierCareer: 'Trayectoria anterior', skills: 'Competencias', education: 'Formación', languages: 'Idiomas' },
+  ca: { profile: 'Perfil', experience: 'Experiència', earlierCareer: 'Trajectòria anterior', skills: 'Competències', education: 'Formació', languages: 'Idiomes' },
+  tl: { profile: 'Profile', experience: 'Karanasan', earlierCareer: 'Mga nakaraang trabaho', skills: 'Mga Kasanayan', education: 'Edukasyon', languages: 'Mga Wika' },
 };
 
 const ICON = {
@@ -91,8 +98,7 @@ const langRow = (l) => `
 const body = (cv, L) => `
 <main class="doc">
   <header class="hero">
-    <img src="${avatar}" alt="Warren de Leon" style="float:right; position:relative; z-index:1; width:104px; height:104px; margin:0.1rem 0 1rem 1.6rem; border-radius:50%; object-fit:cover; box-shadow:0 0 0 3px #6dc402, 0 0 0 9px rgba(109,196,2,0.18);">
-    <div class="hero-eyebrow">${esc(cv.role)}</div>
+    <img src="${avatar}" alt="Warren de Leon" style="float:right; width:104px; height:104px; margin:-0.35rem 0 0 1.6rem; border-radius:50%; object-fit:cover; box-shadow:0 0 0 3px #6dc402, 0 0 0 9px rgba(109,196,2,0.18);">
     <h1 class="hero-name">Warren <span>de Leon</span></h1>
     <div class="hero-divider"></div>
     <div class="contact" style="clear:right;">
@@ -154,18 +160,16 @@ const CSS = `
   a { color:inherit; text-decoration:none; }
   strong { color:var(--ink); font-weight:600; }
   .doc { background:#fff; }
-  .hero { position:relative; overflow:hidden; background:var(--ink); border-radius:18px; padding:2.1rem 2.4rem; color:#fff; break-inside:avoid; }
-  .hero::before { content:""; position:absolute; top:-80px; right:-50px; width:320px; height:320px; background:radial-gradient(circle, rgba(109,196,2,0.22), transparent 64%); pointer-events:none; }
-  .hero-eyebrow { font-size:0.72rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:var(--green); }
-  .hero-name { font-size:3rem; font-weight:800; line-height:1.04; letter-spacing:-0.03em; margin:0.5rem 0 0; }
+  .hero { overflow:hidden; background:radial-gradient(circle 226.27px at calc(100% - 110px) 80px, rgba(109,196,2,0.22), transparent 64%), var(--ink); border-radius:18px; padding:2.1rem 2.4rem; color:#fff; break-inside:avoid; }
+  .hero-name { font-size:3rem; font-weight:800; line-height:1.04; letter-spacing:-0.03em; word-spacing:0.06em; margin:0.4rem 0 0; }
   .hero-name span { color:var(--green-light); }
-  .hero-divider { height:1px; background:rgba(255,255,255,0.12); margin:1.3rem 0 1.05rem; }
+  .hero-divider { height:1px; background:rgba(255,255,255,0.12); margin:1.9rem 0 1.05rem; }
   .contact { display:grid; grid-auto-flow:column; grid-template-rows:repeat(3,auto); grid-template-columns:1fr 1fr; gap:0.62rem 2rem; font-size:0.8rem; color:#d7d7dd; }
   .contact a, .contact span { display:flex; align-items:center; gap:0.45rem; }
   .contact svg { flex:none; }
   section { margin-top:1.35rem; }
   .section-title { font-size:1.4rem; font-weight:700; letter-spacing:-0.02em; }
-  .rule { width:60px; height:3px; background:var(--green); border-radius:2px; margin:0.5rem 0 0.85rem; }
+  .rule { width:60px; height:3px; background:var(--green); border-radius:2px; margin:0.5rem 0 0.85rem; break-after:avoid; }
   .profile p { margin:0; font-size:0.95rem; line-height:1.65; color:var(--body); max-width:47rem; }
   .skills-grid { display:flex; flex-direction:column; gap:0.75rem; }
   .skill-row { display:grid; grid-template-columns:124px 1fr; gap:0.7rem; align-items:start; break-inside:avoid; }
@@ -181,8 +185,8 @@ const CSS = `
   .dates { font-size:0.78rem; color:var(--faint); white-space:nowrap; font-variant-numeric:tabular-nums; }
   .exp-summary { margin:0.55rem 0 0; font-size:0.88rem; line-height:1.6; color:var(--body); }
   .bullets { list-style:none; margin:0.7rem 0 0; padding:0; display:flex; flex-direction:column; gap:0.35rem; }
-  .bullets li { position:relative; padding-left:1.05rem; font-size:0.86rem; line-height:1.55; color:var(--body); }
-  .bullets li::before { content:""; position:absolute; left:0; top:0.5em; width:6px; height:6px; background:var(--green); border-radius:1px; }
+  .bullets li { padding-left:1.05rem; font-size:0.86rem; line-height:1.55; color:var(--body); }
+  .bullets li::before { content:""; display:inline-block; vertical-align:top; margin:0.5em calc(1.05rem - 6px) 0 -1.05rem; width:6px; height:6px; background:var(--green); border-radius:1px; }
   .tech { margin-top:0.7rem; font-family:'JetBrains Mono',ui-monospace,monospace; font-size:0.72rem; color:var(--muted); letter-spacing:0.01em; }
   .sub-role { margin-top:0.95rem; padding-top:0.85rem; border-top:1px dashed var(--line-dash); }
   .exp-mini { break-inside:avoid; padding-bottom:0.6rem; margin-bottom:0.6rem; border-bottom:1px solid var(--line); }
@@ -220,17 +224,15 @@ const page = (cv, L, lang) => `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <title>Warren de Leon — CV</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>${CSS}</style>
+<style>${FONTS}
+${CSS}</style>
 </head>
 <body>${body(cv, L)}</body>
 </html>`;
 
 for (const loc of LOCALES) {
   const cv = JSON.parse(readFileSync(join(root, `src/data/cv-${loc}.json`), 'utf8'));
-  const html = page(cv, labelsFor(loc), loc);
+  const html = page(cv, LABELS[loc], loc);
   const out = join(root, `.cv-pdf-build/cv-${loc}.html`);
   writeFileSync(out, html);
   console.log('wrote', out);
